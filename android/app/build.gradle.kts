@@ -10,7 +10,7 @@ plugins {
 
 // One version for every build: it comes from the Windows project, like the Mac app's.
 val appVersion: String = Regex("<Version>(.*)</Version>")
-    .find(rootDir.resolve("../src/AndroidTVDebloater/AndroidTVDebloater.csproj").readText())!!.groupValues[1]
+    .find(rootDir.resolve("../src/UnbloatMyTV/UnbloatMyTV.csproj").readText())!!.groupValues[1]
 
 // Release signing comes from keystore.properties (or the CI's environment); without it, release
 // builds are signed with the debug key so they still install.

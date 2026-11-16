@@ -141,14 +141,18 @@ The app has no account, no analytics and no server of its own. Besides your TV, 
 
 **Windows and Linux app** (`src/`, C# with Avalonia): [.NET 10 SDK](https://dotnet.microsoft.com/download).
 ```sh
-dotnet run --project src/AndroidTVDebloater                               # run it (any system)
-dotnet publish src/AndroidTVDebloater -c Release -r win-x64 -o publish    # single Windows exe
+dotnet run --project src/UnbloatMyTV                                      # run it (any system)
+windows/publish.sh                                                        # single Windows exe, in windows/build
 linux/build-appimage.sh                                                   # AppImage (on Linux)
 ```
 
-**Mac app** (`mac/`, Swift and SwiftUI, updates with [Sparkle](https://sparkle-project.org)): Xcode,
-then `mac/build-app.sh`. Its text comes from the Windows app's `Strings.cs`: after changing it, run
+**Mac app** (`macos/`, Swift and SwiftUI, updates with [Sparkle](https://sparkle-project.org)): Xcode,
+then `macos/build-app.sh`. Its text comes from the Windows app's `Strings.cs`: after changing it, run
 `python3 tools/gen-mac-strings.py`.
+
+**TV helper** (`helper/`): a few lines of Java that read app names and icons on the TV, built into
+`umtv-helper.dex` by `helper/build.sh`. The `.dex` is committed: building it needs the Android SDK, which
+the Windows, Linux and Mac builds don't have.
 
 **Android app** (`android/`, Kotlin and Jetpack Compose, ADB over the network with
 [dadb](https://github.com/mobile-dev-inc/dadb), Wireless debugging with

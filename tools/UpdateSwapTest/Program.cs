@@ -1,5 +1,5 @@
 using System.Security.Cryptography;
-using AndroidTVDebloater.Services;
+using UnbloatMyTV.Services;
 
 // Pretends to be version 0.9, "updates" to the latest release, then checks the running exe
 // was really replaced and the old one kept aside, exactly as the app does it.

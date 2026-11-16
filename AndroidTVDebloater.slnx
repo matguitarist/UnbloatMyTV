@@ -1,5 +1,0 @@
-<Solution>
-  <Project Path="src/AndroidTVDebloater/AndroidTVDebloater.csproj" />
-  <Project Path="tools/Screenshots/Screenshots.csproj" />
-  <Project Path="tools/UpdateSwapTest/UpdateSwapTest.csproj" />
-</Solution>

@@ -18,11 +18,12 @@ jobs:
         with:
           dotnet-version: "10.0.x"
       - name: Publish single-file exe
-        run: dotnet publish src/AndroidTVDebloater -c Release -r win-x64 -o publish
+        run: windows/publish.sh
+        shell: bash
       - uses: actions/upload-artifact@v4
         with:
           name: windows
-          path: publish/UnbloatMyTV.exe
+          path: windows/build/UnbloatMyTV.exe
 
   linux:
     runs-on: ubuntu-22.04
@@ -62,8 +63,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Sparkle tools
         run: |
-          mkdir -p mac/.tools/sparkle
-          curl -sL https://github.com/sparkle-project/Sparkle/releases/download/2.10.0/Sparkle-2.10.0.tar.xz | tar -xJ -C mac/.tools/sparkle
+          mkdir -p macos/.tools/sparkle
+          curl -sL https://github.com/sparkle-project/Sparkle/releases/download/2.10.0/Sparkle-2.10.0.tar.xz | tar -xJ -C macos/.tools/sparkle
       - name: Signing, notarization and update keys
         if: startsWith(github.ref, 'refs/tags/v')
         env:
@@ -102,7 +103,7 @@ jobs:
           git tag -l --format='%(contents:body)' "${GITHUB_REF_NAME}" > "$RUNNER_TEMP/notes.md"
           echo "NOTES_FILE=$RUNNER_TEMP/notes.md" >> "$GITHUB_ENV"
       - name: Build the app
-        run: ARCHS="arm64 x86_64" mac/build-app.sh
+        run: ARCHS="arm64 x86_64" macos/build-app.sh
       - name: Remove keys
         if: always()
         run: |
@@ -112,8 +113,8 @@ jobs:
         with:
           name: mac
           path: |
-            mac/build/UnbloatMyTV-mac.zip
-            mac/build/appcast.xml
+            macos/build/UnbloatMyTV-mac.zip
+            macos/build/appcast.xml
           if-no-files-found: ignore
 
   # Phone and tablet app (Android 8 and newer), signed with the project's own key on version tags.

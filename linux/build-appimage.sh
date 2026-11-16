@@ -9,7 +9,7 @@ APPDIR="build/AppDir"
 rm -rf "$APPDIR" build/*.AppImage build/*.zsync
 mkdir -p "$APPDIR/usr/bin" build
 
-dotnet publish ../src/AndroidTVDebloater -c Release -r linux-x64 -o build/publish
+dotnet publish ../src/UnbloatMyTV -c Release -r linux-x64 -o build/publish
 cp build/publish/UnbloatMyTV "$APPDIR/usr/bin/UnbloatMyTV"
 cp AppRun "$APPDIR/AppRun"
 chmod +x "$APPDIR/AppRun" "$APPDIR/usr/bin/UnbloatMyTV"

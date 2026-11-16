@@ -1,0 +1,59 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:l="using:UnbloatMyTV.Localization"
+             xmlns:vm="using:UnbloatMyTV.ViewModels"
+             xmlns:v="using:UnbloatMyTV.Views"
+             x:Class="UnbloatMyTV.Views.RestoreView">
+  <ScrollViewer>
+    <StackPanel Margin="44,38,44,40" MaxWidth="860" HorizontalAlignment="Left" Spacing="22">
+      <StackPanel Spacing="8">
+        <TextBlock Classes="h1" Text="{l:T Restore_Title}" />
+        <TextBlock Classes="lead" Text="{l:T Restore_Lead}" />
+      </StackPanel>
+
+      <ProgressBar IsIndeterminate="True" IsVisible="{Binding IsBusy}" />
+      <Border Classes="ok" IsVisible="{Binding Status, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"
+              Classes.err="{Binding StatusIsError}">
+        <TextBlock Text="{Binding Status}" TextWrapping="Wrap" />
+      </Border>
+
+      <StackPanel Spacing="10" IsEnabled="{Binding !IsBusy}">
+        <TextBlock Classes="h2" Text="{l:T Restore_RunsTitle}" />
+        <Border Classes="card" Padding="0" IsVisible="{Binding HasBackups}">
+          <ItemsControl Classes="rows" ItemsSource="{Binding Backups}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate DataType="vm:BackupItem">
+                <Border Classes="row">
+                  <DockPanel>
+                    <Button DockPanel.Dock="Right" Content="{l:T Restore_Undo}" VerticalAlignment="Center"
+                            Command="{Binding $parent[UserControl].DataContext.RestoreCommand}"
+                            CommandParameter="{Binding}" />
+                    <StackPanel Spacing="2">
+                      <TextBlock Text="{Binding When}" FontWeight="SemiBold" />
+                      <TextBlock Classes="muted" Text="{Binding Summary}" />
+                    </StackPanel>
+                  </DockPanel>
+                </Border>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+        </Border>
+        <Border Classes="card" IsVisible="{Binding !HasBackups}">
+          <TextBlock Classes="muted" Text="{l:T Restore_None}" />
+        </Border>
+      </StackPanel>
+
+      <Border Classes="card" IsEnabled="{Binding !IsBusy}">
+        <StackPanel Spacing="10">
+          <TextBlock Classes="h2" Text="{l:T Restore_AllTitle}" />
+          <TextBlock Classes="muted" Text="{l:T Restore_AllText}" />
+          <Button Content="{l:T Restore_AllButton}" Command="{Binding EnableAllCommand}" />
+        </StackPanel>
+      </Border>
+
+      <v:HomeScreenCard DataContext="{Binding HomeScreen}" IsVisible="{Binding HasPlayStore}" IsEnabled="{Binding !$parent[UserControl].DataContext.IsBusy}" />
+
+      <Button Content="{l:T Common_Back}" Command="{Binding BackCommand}" IsEnabled="{Binding !IsBusy}" />
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

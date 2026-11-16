@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/UnbloatMyTV/UnbloatMyTV.csproj" />
+  <Project Path="tools/Screenshots/Screenshots.csproj" />
+  <Project Path="tools/UpdateSwapTest/UpdateSwapTest.csproj" />
+</Solution>

@@ -9,8 +9,8 @@ import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SRC = ROOT / "src/AndroidTVDebloater/Localization/Strings.cs"
-OUT = ROOT / "mac/Resources"
+SRC = ROOT / "src/UnbloatMyTV/Localization/Strings.cs"
+OUT = ROOT / "macos/Resources"
 
 MAC_ONLY = {
     "en": {

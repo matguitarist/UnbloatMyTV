@@ -10,7 +10,7 @@ import re
 from xml.sax.saxutils import escape as xml_escape
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SRC = ROOT / "src/AndroidTVDebloater/Localization/Strings.cs"
+SRC = ROOT / "src/UnbloatMyTV/Localization/Strings.cs"
 OUT = ROOT / "android/app/src/main/res"
 
 ANDROID_ONLY = {

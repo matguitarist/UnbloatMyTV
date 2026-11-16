@@ -1,9 +1,9 @@
-using AndroidTVDebloater;
-using AndroidTVDebloater.Localization;
-using AndroidTVDebloater.Models;
-using AndroidTVDebloater.Services;
-using AndroidTVDebloater.ViewModels;
-using AndroidTVDebloater.Views;
+using UnbloatMyTV;
+using UnbloatMyTV.Localization;
+using UnbloatMyTV.Models;
+using UnbloatMyTV.Services;
+using UnbloatMyTV.ViewModels;
+using UnbloatMyTV.Views;
 using Avalonia;
 using Avalonia.Headless;
 using Avalonia.Styling;
