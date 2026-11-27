@@ -68,6 +68,30 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     var device by mutableStateOf<TvDevice?>(null)
         private set
 
+    enum class CatalogStatus { Idle, Checking, UpToDate, Updated, Failed }
+
+    var catalogVersion by mutableIntStateOf(Catalog.version); private set
+    var catalogCount by mutableIntStateOf(Catalog.packageCount); private set
+    var catalogStatus by mutableStateOf(CatalogStatus.Idle); private set
+
+    fun refreshCatalog(force: Boolean = true) {
+        if (catalogStatus == CatalogStatus.Checking) return
+        catalogStatus = CatalogStatus.Checking
+        viewModelScope.launch {
+            val res = Catalog.refreshFromGitHub(force = force)
+            catalogVersion = Catalog.version
+            catalogCount = Catalog.packageCount
+            catalogStatus = when (res) {
+                Catalog.RefreshResult.Updated -> CatalogStatus.Updated
+                Catalog.RefreshResult.UpToDate -> CatalogStatus.UpToDate
+                Catalog.RefreshResult.Failed -> CatalogStatus.Failed
+            }
+            if (res == Catalog.RefreshResult.Updated && screen == Screen.Choose && device != null) {
+                openChoose()
+            }
+        }
+    }
+
     fun go(s: Screen) {
         if (s == Screen.Connect) prefs.edit().putBoolean("welcomed", true).apply()
         screen = s
@@ -195,7 +219,11 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 device = dev
                 // Wireless debugging: the port too, as a first guess for next time.
                 remember(RecentTv(if (t.isWireless) t.serial else host, dev.displayName))
-                Catalog.refreshFromGitHub()
+                val res = Catalog.refreshFromGitHub()
+                catalogVersion = Catalog.version
+                catalogCount = Catalog.packageCount
+                if (res == Catalog.RefreshResult.Updated) catalogStatus = CatalogStatus.Updated
+                else if (res == Catalog.RefreshResult.UpToDate) catalogStatus = CatalogStatus.UpToDate
                 openChoose()
             } catch (e: Exception) {
                 hint.cancel()

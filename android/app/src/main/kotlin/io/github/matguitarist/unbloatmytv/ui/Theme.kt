@@ -54,15 +54,19 @@ fun UnbloatTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () 
     val c = if (dark) Dark else Light
     val scheme = if (dark) darkColorScheme(
         primary = c.accent, onPrimary = Color.White, primaryContainer = c.accentSoft, onPrimaryContainer = c.accentFg,
+        secondary = c.accent, onSecondary = Color.White, secondaryContainer = c.accentSoft, onSecondaryContainer = c.accentFg,
         background = c.bg, onBackground = c.text, surface = c.card, onSurface = c.text,
         surfaceVariant = c.idle, onSurfaceVariant = c.muted, outline = c.cardBorder, outlineVariant = c.divider,
-        surfaceContainer = c.card, surfaceContainerHigh = c.card, surfaceContainerLow = c.bg,
+        surfaceContainerLowest = Color(0xFF101215), surfaceContainerLow = c.bg,
+        surfaceContainer = c.card, surfaceContainerHigh = Color(0xFF262A32), surfaceContainerHighest = c.idle,
         error = c.errFg, errorContainer = c.errBg,
     ) else lightColorScheme(
         primary = c.accent, onPrimary = Color.White, primaryContainer = c.accentSoft, onPrimaryContainer = c.accentFg,
+        secondary = c.accent, onSecondary = Color.White, secondaryContainer = c.accentSoft, onSecondaryContainer = c.accentFg,
         background = c.bg, onBackground = c.text, surface = c.card, onSurface = c.text,
         surfaceVariant = c.idle, onSurfaceVariant = c.muted, outline = c.cardBorder, outlineVariant = c.divider,
-        surfaceContainer = c.card, surfaceContainerHigh = c.card, surfaceContainerLow = c.bg,
+        surfaceContainerLowest = Color.White, surfaceContainerLow = c.bg,
+        surfaceContainer = c.card, surfaceContainerHigh = Color(0xFFEAECEF), surfaceContainerHighest = c.idle,
         error = c.errFg, errorContainer = c.errBg,
     )
     val base = Typography()
@@ -73,7 +77,7 @@ fun UnbloatTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () 
         bodyMedium = base.bodyMedium.copy(fontSize = 14.sp, lineHeight = 20.sp),
         labelSmall = TextStyle(fontSize = 11.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 0.4.sp),
     )
-    val shapes = Shapes(small = RoundedCornerShape(8.dp), medium = RoundedCornerShape(14.dp), large = RoundedCornerShape(20.dp))
+    val shapes = Shapes(small = RoundedCornerShape(10.dp), medium = RoundedCornerShape(16.dp), large = RoundedCornerShape(24.dp))
     CompositionLocalProvider(LocalAppColors provides c) {
         MaterialTheme(colorScheme = scheme, typography = type, shapes = shapes, content = content)
     }

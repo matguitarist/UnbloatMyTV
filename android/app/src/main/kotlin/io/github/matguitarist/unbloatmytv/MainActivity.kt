@@ -1,5 +1,6 @@
 package io.github.matguitarist.unbloatmytv
 
+import android.content.Context
 import android.os.Bundle
 import android.Manifest
 import android.content.pm.PackageManager
@@ -15,6 +16,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -39,6 +42,8 @@ import androidx.compose.material.icons.outlined.SettingsRemote
 import androidx.compose.material.icons.outlined.SystemUpdate
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.Switch
 import androidx.compose.runtime.key
@@ -101,8 +106,13 @@ import io.github.matguitarist.unbloatmytv.ui.UnbloatTheme
 import io.github.matguitarist.unbloatmytv.ui.WelcomeScreen
 
 class MainActivity : ComponentActivity() {
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(Language.wrap(newBase))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        UnbloatApp.localizedContext = this
         enableEdgeToEdge()
         setContent { UnbloatTheme { App() } }
     }
@@ -238,7 +248,13 @@ private fun DrawerContent(vm: AppViewModel, close: () -> Unit) {
     val free = !vm.isBusy
     fun go(action: () -> Unit) { close(); action() }
 
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 12.dp, vertical = 16.dp)) {
+    Column(
+        Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .navigationBarsPadding()
+            .padding(horizontal = 12.dp, vertical = 16.dp),
+    ) {
         Row(Modifier.padding(start = 8.dp, bottom = 12.dp), verticalAlignment = Alignment.CenterVertically) {
             Logo(32.dp)
             Spacer(Modifier.width(10.dp))
@@ -292,6 +308,46 @@ private fun DrawerContent(vm: AppViewModel, close: () -> Unit) {
             }
         }
         Spacer(Modifier.height(12.dp))
+        HorizontalDivider(Modifier.padding(horizontal = 12.dp), color = c.divider)
+        Spacer(Modifier.height(12.dp))
+        DrawerLabel(stringResource(R.string.Side_Language))
+        LanguageChips()
+        Spacer(Modifier.height(12.dp))
+        HorizontalDivider(Modifier.padding(horizontal = 12.dp), color = c.divider)
+        Spacer(Modifier.height(8.dp))
+        Row(Modifier.fillMaxWidth().padding(start = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text(
+                    stringResource(R.string.Android_CatalogLabel, vm.catalogVersion, vm.catalogCount),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = c.muted,
+                )
+                val statusRes = when (vm.catalogStatus) {
+                    AppViewModel.CatalogStatus.Idle -> null
+                    AppViewModel.CatalogStatus.Checking -> R.string.Android_CatalogChecking
+                    AppViewModel.CatalogStatus.UpToDate -> R.string.Android_CatalogUpToDate
+                    AppViewModel.CatalogStatus.Updated -> R.string.Android_CatalogUpdated
+                    AppViewModel.CatalogStatus.Failed -> R.string.Android_CatalogFailed
+                }
+                if (statusRes != null) {
+                    Text(
+                        stringResource(statusRes),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = when (vm.catalogStatus) {
+                            AppViewModel.CatalogStatus.Updated, AppViewModel.CatalogStatus.UpToDate -> c.okFg
+                            AppViewModel.CatalogStatus.Failed -> c.errFg
+                            else -> c.faint
+                        },
+                    )
+                }
+            }
+            TextButton(
+                onClick = { vm.refreshCatalog(force = true) },
+                enabled = vm.catalogStatus != AppViewModel.CatalogStatus.Checking,
+            ) {
+                Text(stringResource(R.string.Android_CatalogCheck))
+            }
+        }
         val u = vm.update
         if (u != null) {
             DrawerItem(stringResource(R.string.Side_UpdateAvailable, u.version), selected = true, enabled = true,
@@ -313,6 +369,38 @@ private val TOOLS = listOf(
     Triple(Screen.Install, R.string.Side_Install, Icons.Outlined.InstallMobile),
     Triple(Screen.Restore, R.string.Side_Restore, Icons.AutoMirrored.Outlined.Undo),
 )
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun LanguageChips() {
+    val ctx = LocalContext.current
+    var language by remember { mutableStateOf(Language.current(ctx)) }
+    FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalArrangement = Arrangement.spacedBy(4.dp),
+        modifier = Modifier.padding(horizontal = 12.dp),
+    ) {
+        Language.all.forEach { tag ->
+            FilterChip(
+                selected = language == tag,
+                onClick = {
+                    language = tag
+                    Language.choose(ctx, tag)
+                },
+                // Languages name themselves, so they're never translated.
+                label = {
+                    Text(
+                        when (tag) {
+                            "en" -> "English"
+                            "fr" -> "Français"
+                            else -> stringResource(R.string.Android_LanguageSystem)
+                        },
+                    )
+                },
+            )
+        }
+    }
+}
 
 @Composable
 private fun DrawerLabel(text: String) =

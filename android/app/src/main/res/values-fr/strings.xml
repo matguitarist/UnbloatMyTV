@@ -367,6 +367,13 @@
     <string name="Android_Groups">%1$s sur %2$s cochés</string>
     <string name="Android_More">Plus</string>
     <string name="Android_Language">Langue : celle du téléphone</string>
+    <string name="Android_LanguageSystem">Comme le téléphone</string>
+    <string name="Android_CatalogLabel">Base v%1$s · %2$s applis</string>
+    <string name="Android_CatalogChecking">Vérification…</string>
+    <string name="Android_CatalogUpToDate">À jour</string>
+    <string name="Android_CatalogUpdated">Mise à jour effectuée</string>
+    <string name="Android_CatalogFailed">Vérification impossible</string>
+    <string name="Android_CatalogCheck">Vérifier</string>
     <string name="Android_Menu">Menu</string>
     <string name="Android_Steps">Étapes</string>
     <string name="Android_Tools">Outils</string>

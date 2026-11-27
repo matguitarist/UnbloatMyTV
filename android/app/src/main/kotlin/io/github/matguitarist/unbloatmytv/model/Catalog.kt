@@ -111,24 +111,30 @@ object Catalog {
         }
 
     val version: Int get() = file.version
+    val packageCount: Int get() = file.packages.size
+
+    enum class RefreshResult { Updated, UpToDate, Failed }
 
     private var lastRefresh = 0L
 
-    /** Fetch the latest list from GitHub; it is used from the next TV list on. At most once a minute. */
-    suspend fun refreshFromGitHub() = withContext(Dispatchers.IO) {
-        if (System.currentTimeMillis() - lastRefresh < 60_000) return@withContext
+    /** Fetch the latest list from GitHub; it is used from the next TV list on. Throttled to once a minute unless forced. */
+    suspend fun refreshFromGitHub(force: Boolean = false): RefreshResult = withContext(Dispatchers.IO) {
+        if (!force && System.currentTimeMillis() - lastRefresh < 60_000) return@withContext RefreshResult.UpToDate
         lastRefresh = System.currentTimeMillis()
         try {
             val conn = URL(REMOTE_URL).openConnection() as HttpURLConnection
+            conn.useCaches = false
             conn.connectTimeout = 10_000
             conn.readTimeout = 20_000
             val text = conn.inputStream.bufferedReader().use { it.readText() }
-            val remote = parse(text) ?: return@withContext
-            if (remote.version <= file.version) return@withContext
+            val remote = parse(text) ?: return@withContext RefreshResult.Failed
+            if (remote.version <= file.version) return@withContext RefreshResult.UpToDate
             cacheFile.writeText(text)
             current = remote
+            RefreshResult.Updated
         } catch (_: Exception) {
             // Offline: keep what we have.
+            RefreshResult.Failed
         }
     }
 
