@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The desktop icon's logo (a TV with a tick) on the 108 dp adaptive grid, inside the 66 dp safe zone. -->
+<!-- The desktop icon's glyph (widescreen TV + clean sparkle) on the 108 dp adaptive grid, inside the 66 dp safe zone. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <group android:scaleX="2.3" android:scaleY="2.3" android:translateX="26.4" android:translateY="25.25">
+    <group android:translateX="19.12" android:translateY="19.12" android:scaleX="0.0681" android:scaleY="0.0681">
+        <!-- Widescreen TV silhouette -->
         <path
-            android:pathData="M3,5 H21 V16 H3 Z M8,20 H16 M12,16 V20 M9,9.5 L11,11.5 L15,7.5"
-            android:strokeColor="#FFFFFF" android:strokeWidth="1.6"
-            android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" />
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.45"
+            android:pathData="M 210,242 L 814,242 A 46,46 0 0,1 860,288 L 860,614 A 46,46 0 0,1 814,660 L 210,660 A 46,46 0 0,1 164,614 L 164,288 A 46,46 0 0,1 210,242 Z
+                              M 466,652 L 558,652 L 558,724 L 466,724 Z
+                              M 358,714 L 666,714 A 26,26 0 0,1 692,740 A 26,26 0 0,1 666,766 L 358,766 A 26,26 0 0,1 332,740 A 26,26 0 0,1 358,714 Z" />
+        <!-- Clean 4-point sparkle + companion glint -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 493.2,269.6 Q 513.9,412.5 653.0,433.2 Q 513.9,453.9 493.2,596.8 Q 472.5,453.9 333.4,433.2 Q 472.5,412.5 493.2,269.6 Z
+                              M 641.7,277.2 Q 651.1,326.0 700.0,335.4 Q 651.1,344.8 641.7,393.7 Q 632.3,344.8 583.4,335.4 Q 632.3,326.0 641.7,277.2 Z" />
     </group>
 </vector>

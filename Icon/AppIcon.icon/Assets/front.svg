@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g transform="translate(512 452) scale(0.94) translate(-512 -512)" fill="#FFFFFF">
+    <path d="M 492 318
+             Q 514 470 662 492
+             Q 514 514 492 666
+             Q 470 514 322 492
+             Q 470 470 492 318 Z"/>
+    <path d="M 650 326
+             Q 660 378 712 388
+             Q 660 398 650 450
+             Q 640 398 588 388
+             Q 640 378 650 326 Z"/>
+  </g>
+</svg>
