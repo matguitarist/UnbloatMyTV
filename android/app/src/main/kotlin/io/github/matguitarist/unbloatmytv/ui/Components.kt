@@ -1,7 +1,7 @@
 package io.github.matguitarist.unbloatmytv.ui
 
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -28,12 +28,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.graphics.StrokeJoin
-import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
@@ -42,27 +39,18 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import io.github.matguitarist.unbloatmytv.R
 
-/** The app's logo: a TV with a tick, as on the desktop apps. */
+/** The app's logo: widescreen TV with clean sparkle, matching the launcher icon. */
 @Composable
 fun Logo(size: Dp = 44.dp) {
     Box(
-        Modifier.size(size).clip(RoundedCornerShape(size * 0.22f)).background(Color(0xFF2459D6)),
+        Modifier.size(size).clip(RoundedCornerShape(size * 0.22f)).background(Color(0xFF2470E0)),
         contentAlignment = Alignment.Center,
     ) {
-        Canvas(Modifier.size(size * 0.6f)) {
-            // Drawn on the desktop icon's 24-unit grid, content from x 3 to 21 and y 5 to 20.
-            val s = this.size.width / 18f
-            fun o(x: Float, y: Float) = Offset((x - 3f) * s, (y - 3.5f) * s)
-            val stroke = Stroke(width = 1.7f * s, cap = StrokeCap.Round, join = StrokeJoin.Round)
-            val p = Path().apply {
-                moveTo(o(3f, 5f).x, o(3f, 5f).y); lineTo(o(21f, 5f).x, o(21f, 5f).y)
-                lineTo(o(21f, 16f).x, o(21f, 16f).y); lineTo(o(3f, 16f).x, o(3f, 16f).y); close()
-                moveTo(o(8f, 20f).x, o(8f, 20f).y); lineTo(o(16f, 20f).x, o(16f, 20f).y)
-                moveTo(o(12f, 16f).x, o(12f, 16f).y); lineTo(o(12f, 20f).x, o(12f, 20f).y)
-                moveTo(o(9f, 9.5f).x, o(9f, 9.5f).y); lineTo(o(11f, 11.5f).x, o(11f, 11.5f).y); lineTo(o(15f, 7.5f).x, o(15f, 7.5f).y)
-            }
-            drawPath(p, Color.White, style = stroke)
-        }
+        Image(
+            painterResource(R.drawable.ic_launcher_foreground),
+            contentDescription = null,
+            modifier = Modifier.fillMaxSize().scale(1.42f),
+        )
     }
 }
 
