@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Not the release: amber hazard stripes behind the icon, so a debug or test copy is never taken for the real app. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#F5A623" android:pathData="M0,0h108v108h-108z" />
+    <path android:fillColor="#3A2A00" android:fillAlpha="0.55" android:pathData="M-108,0 L-96,0 L-204,108 L-216,108 Z M-84,0 L-72,0 L-180,108 L-192,108 Z M-60,0 L-48,0 L-156,108 L-168,108 Z M-36,0 L-24,0 L-132,108 L-144,108 Z M-12,0 L0,0 L-108,108 L-120,108 Z M12,0 L24,0 L-84,108 L-96,108 Z M36,0 L48,0 L-60,108 L-72,108 Z M60,0 L72,0 L-36,108 L-48,108 Z M84,0 L96,0 L-12,108 L-24,108 Z M108,0 L120,0 L12,108 L0,108 Z M132,0 L144,0 L36,108 L24,108 Z M156,0 L168,0 L60,108 L48,108 Z M180,0 L192,0 L84,108 L72,108 Z M204,0 L216,0 L108,108 L96,108 Z" />
+</vector>

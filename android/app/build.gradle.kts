@@ -30,6 +30,8 @@ android {
         val (major, minor, patch) = appVersion.split('.').map(String::toInt)
         versionCode = major * 10000 + minor * 100 + patch
         versionName = appVersion
+        // The release's name; the debug copy sets its own below.
+        manifestPlaceholders["appLabel"] = "@string/App_Name"
         // Phones and tablets are ARM; x86_64 covers Chromebooks and emulators. 32-bit x86 phones are long gone.
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }
@@ -49,6 +51,11 @@ android {
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
+        }
+        debug {
+            // Its own id, name and striped icon (src/debug/res), so a debug build never replaces or passes for the release.
+            applicationIdSuffix = ".debug"
+            manifestPlaceholders["appLabel"] = "UnbloatMyTV Debug"
         }
     }
 

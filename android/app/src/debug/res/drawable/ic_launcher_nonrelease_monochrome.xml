@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app's own monochrome mark over faint stripes (ic_launcher_nonrelease_stripes). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ic_launcher_nonrelease_stripes" />
+    <item android:drawable="@drawable/ic_launcher_foreground" />
+</layer-list>
