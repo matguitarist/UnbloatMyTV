@@ -80,6 +80,10 @@
     <string name="Info_TipLocked">Le bootloader est verrouillé et Android est vérifié à chaque démarrage : le téléviseur utilise son logiciel d\'origine, non modifié.</string>
     <string name="Info_TipUnlocked">Le bootloader est déverrouillé : le logiciel du téléviseur peut être remplacé, et les applications de streaming peuvent refuser la HD.</string>
     <string name="Info_TipNotVerified">Android n\'est pas le logiciel d\'origine du fabricant (démarrage validé : %1$s).</string>
+    <string name="Info_AdbAuth">Confirmation du débogage réseau</string>
+    <string name="Info_AdbAuthRequired">Requise (demande sur le téléviseur)</string>
+    <string name="Info_AdbAuthOpen">Ouvert (sans confirmation)</string>
+    <string name="Info_TipAdbOpen">Le débogage réseau accepte les connexions sans confirmation sur ce téléviseur. Désactivez le débogage USB et réseau quand vous avez terminé.</string>
     <string name="Info_BootTitle">Bootloader et démarrage validé</string>
     <string name="Info_Bootloader">Bootloader</string>
     <string name="Info_Locked">Verrouillé</string>
@@ -108,6 +112,7 @@
     <string name="Privacy_Removed">Retiré</string>
     <string name="Privacy_Failed">Impossible de le retirer à %1$s : %2$s</string>
     <string name="Privacy_None">Aucune application n\'a ces accès, en dehors de celles dont le téléviseur a besoin.</string>
+    <string name="Privacy_AcrFound">Reconnaissance de contenu (ACR) active dans : %1$s. L\'ACR observe ce qui passe à l\'écran avec un simple accès internet, sans avoir besoin du micro.</string>
     <string name="Privacy_Count">%1$s application(s)</string>
     <string name="Privacy_Yours">Installée par vous</string>
     <string name="Privacy_Preinstalled">Préinstallée</string>
@@ -305,6 +310,8 @@
     <string name="Apply_CheckNoHome">Aucun écran d\'accueil ne répond. Utilisez Restaurer pour annuler la dernière opération.</string>
     <string name="Apply_CheckNoInternet">Le téléviseur n\'accède pas à internet.</string>
     <string name="Apply_CheckNoDns">Le téléviseur est en ligne mais ne résout pas les noms. Annulez le changement de DNS depuis Restaurer.</string>
+    <string name="Apply_CheckStillEnabled">Toujours activées (ce téléviseur a refusé de les désactiver) : %1$s</string>
+    <string name="Choose_SetupWraithWifiWarn">Votre réseau Wi-Fi actuel appartient à l\'assistant de configuration. Oubliez puis rejoignez le Wi-Fi dans les réglages du téléviseur d\'abord, sinon le téléviseur se déconnectera.</string>
     <string name="Apply_DnsReverted">Les noms ne se résolvaient plus avec ce DNS, le réglage précédent a donc été remis.</string>
     <string name="Apply_LastStepTitle">Une dernière étape sur le téléviseur</string>
     <string name="Apply_LastStep">Désactivez le débogage une fois terminé. Tant qu\'il est activé, d\'autres appareils de votre réseau peuvent demander à contrôler le téléviseur. Cette application peut le faire pour vous, ou désactivez vous-même le Débogage USB (et le Débogage réseau) dans les Options pour les développeurs. Réactivez-le quand vous voulez réutiliser cette application.</string>

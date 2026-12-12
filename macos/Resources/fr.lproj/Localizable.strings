@@ -9,6 +9,7 @@
 "Apply_CheckNoHome" = "Aucun écran d'accueil ne répond. Utilisez Restaurer pour annuler la dernière opération.";
 "Apply_CheckNoInternet" = "Le téléviseur n'accède pas à internet.";
 "Apply_CheckOk" = "L'écran d'accueil s'ouvre, internet et la résolution de noms fonctionnent.";
+"Apply_CheckStillEnabled" = "Toujours activées (ce téléviseur a refusé de les désactiver) : %1$@";
 "Apply_DebugOffButton" = "Désactiver le débogage maintenant";
 "Apply_DebugOffDone" = "Le débogage est désactivé et l'application est déconnectée. Pour la réutiliser, réactivez le Débogage USB dans les Options pour les développeurs.";
 "Apply_DebugOffFailed" = "Le téléviseur répond toujours : cela n'a pas fonctionné sur ce modèle. Désactivez plutôt le Débogage USB dans les Options pour les développeurs du téléviseur.";
@@ -106,6 +107,7 @@
 "Choose_Saved" = "Choix enregistrés dans %1$@.";
 "Choose_Selected" = "%1$@ changements sélectionnés";
 "Choose_SelectedOne" = "1 changement sélectionné";
+"Choose_SetupWraithWifiWarn" = "Votre réseau Wi-Fi actuel appartient à l'assistant de configuration. Oubliez puis rejoignez le Wi-Fi dans les réglages du téléviseur d'abord, sinon le téléviseur se déconnectera.";
 "Choose_Storage" = "%1$@ Go de stockage libre";
 "Choose_Title" = "Choisissez ce qu'il faut désactiver";
 "Choose_UnknownCopy" = "Copier la liste";
@@ -199,6 +201,9 @@
 "Home_Text" = "L'écran d'accueil est la seule chose que cette application ne désactive jamais, car le téléviseur en a besoin. Si ses publicités et suggestions vous gênent encore, installez un autre écran d'accueil depuis le Play Store. Ils sont tous gratuits.";
 "Home_Title" = "Facultatif : un écran d'accueil sans publicité";
 "Info_AboutOpened" = "À propos est ouvert sur le téléviseur (Ma Fire TV sur Fire TV) : Mise à jour du système et Réinitialiser s'y trouvent, ou un niveau au-dessus.";
+"Info_AdbAuth" = "Confirmation du débogage réseau";
+"Info_AdbAuthOpen" = "Ouvert (sans confirmation)";
+"Info_AdbAuthRequired" = "Requise (demande sur le téléviseur)";
 "Info_Android" = "Android";
 "Info_AndroidValue" = "Android %1$@";
 "Info_BootText" = "Déverrouiller le bootloader efface le téléviseur et peut empêcher les applications de streaming de lire en HD. Cette application ne le fait pas.";
@@ -227,6 +232,7 @@
 "Info_SettingsOpened" = "Les paramètres sont ouverts sur le téléviseur.";
 "Info_SoftwareTitle" = "Logiciel";
 "Info_ThisMonth" = "ce mois-ci";
+"Info_TipAdbOpen" = "Le débogage réseau accepte les connexions sans confirmation sur ce téléviseur. Désactivez le débogage USB et réseau quand vous avez terminé.";
 "Info_TipLocked" = "Le bootloader est verrouillé et Android est vérifié à chaque démarrage : le téléviseur utilise son logiciel d'origine, non modifié.";
 "Info_TipNotVerified" = "Android n'est pas le logiciel d'origine du fabricant (démarrage validé : %1$@).";
 "Info_TipPatchOk" = "La dernière mise à jour de sécurité est récente.";
@@ -255,6 +261,7 @@
 "Mac_ShowInFinder" = "Afficher dans le Finder";
 "Mac_Steps" = "Étapes";
 "Mac_Tools" = "Outils";
+"Privacy_AcrFound" = "Reconnaissance de contenu (ACR) active dans : %1$@. L'ACR observe ce qui passe à l'écran avec un simple accès internet, sans avoir besoin du micro.";
 "Privacy_Count" = "%1$@ application(s)";
 "Privacy_Failed" = "Impossible de le retirer à %1$@ : %2$@";
 "Privacy_KindText_BgLocation" = "Peut savoir où est le téléviseur même quand l'application n'est pas ouverte. Retirer cet accès lui laisse la position pendant que vous l'utilisez.";

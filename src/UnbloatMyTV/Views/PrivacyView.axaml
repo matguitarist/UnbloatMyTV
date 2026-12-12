@@ -17,6 +17,9 @@
       <Border Classes="note">
         <TextBlock Text="{l:T Privacy_Note}" TextWrapping="Wrap" />
       </Border>
+      <Border Classes="warn" IsVisible="{Binding HasAcrWarning}">
+        <TextBlock Text="{Binding AcrWarning}" Foreground="{DynamicResource WarnFg}" TextWrapping="Wrap" />
+      </Border>
       <ProgressBar IsIndeterminate="True" IsVisible="{Binding IsLoading}" />
       <Border Classes="err" IsVisible="{Binding Error, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
         <TextBlock Text="{Binding Error}" Foreground="{DynamicResource ErrFg}" TextWrapping="Wrap" />

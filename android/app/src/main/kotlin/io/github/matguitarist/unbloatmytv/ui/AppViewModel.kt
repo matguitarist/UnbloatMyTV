@@ -561,9 +561,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             tick()
         }
 
-        // 4. Check the essentials: home screen, internet, name lookups.
+        // 4. Check the essentials: home screen, internet, name lookups, and that disabled apps stayed off.
         checkStep.state = StepState.Running
-        val problems = check(t)
+        val problems = check(t, backup)
         checkStep.detail = if (problems.isEmpty()) str(R.string.Apply_CheckOk) else problems.joinToString("\n")
         checkStep.state = if (problems.isEmpty()) StepState.Done else StepState.Failed
         if (problems.isNotEmpty()) problemCount++
@@ -573,13 +573,21 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         runCatching { device = TvDevice.load(t) }
     }
 
-    private suspend fun check(t: Tv): List<String> {
+    private suspend fun check(t: Tv, backup: Backup): List<String> {
         val problems = mutableListOf<String>()
         val home = t.shell("cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME")
         if ('/' !in home.output) problems += str(R.string.Apply_CheckNoHome)
         val ip = t.shell("ping -c 1 -W 3 8.8.8.8")
         if (" 0% packet loss" !in ip.output) problems += str(R.string.Apply_CheckNoInternet)
         else if ("PING " !in t.shell("ping -c 1 -W 3 connectivitycheck.gstatic.com").output) problems += str(R.string.Apply_CheckNoDns)
+        if (backup.disabledPackages.isNotEmpty()) {
+            val enabledNow = t.shell("pm list packages -e --user 0").output.lines().map { it.trim() }
+                .filter { it.startsWith("package:") }.map { it.removePrefix("package:") }.toSet()
+            if (enabledNow.isNotEmpty()) {
+                val stillOn = backup.disabledPackages.filter { it in enabledNow }.distinct()
+                if (stillOn.isNotEmpty()) problems += str(R.string.Apply_CheckStillEnabled, stillOn.joinToString(", "))
+            }
+        }
         return problems
     }
 

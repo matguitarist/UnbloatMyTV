@@ -21,6 +21,10 @@ public sealed class TvDevice
     public string HomePackage { get; init; } = "";
     /// <summary>Every app that can act as the home screen, not just the current one.</summary>
     public HashSet<string> HomeCapable { get; init; } = [];
+    /// <summary>Packages discovered on this TV that drive HDMI/AV inputs or open Settings.</summary>
+    public HashSet<string> DynamicProtected { get; init; } = [];
+    /// <summary>True when the current saved Wi-Fi network belongs to setupwraith.</summary>
+    public bool SetupWraithOwnsWifi { get; init; }
     public string InputMethodPackage { get; init; } = "";
     public string ScreensaverComponent { get; init; } = "";
     public bool SetupComplete { get; init; }
@@ -61,7 +65,7 @@ public sealed class TvDevice
 
     /// <summary>Packages that must never be disabled, whatever the catalog says.</summary>
     public bool IsProtected(string pkg) =>
-        pkg == HomePackage || HomeCapable.Contains(pkg) || pkg == InputMethodPackage || ProtectedPackages.Contains(pkg) ||
+        pkg == HomePackage || HomeCapable.Contains(pkg) || DynamicProtected.Contains(pkg) || pkg == InputMethodPackage || ProtectedPackages.Contains(pkg) ||
         (IsFireTv && FireProtectedPrefixes.Any(pkg.StartsWith) && !Catalog.IsListed(pkg));
 
     /// <summary>
@@ -72,13 +76,17 @@ public sealed class TvDevice
 
     private static readonly HashSet<string> ProtectedPackages =
     [
-        "android", "com.android.systemui", "com.android.settings", "com.android.tv.settings",
+        "android", "android.ext.services", "android.ext.shared",
+        "com.android.systemui", "com.android.settings", "com.android.tv.settings",
         "com.android.providers.settings", "com.android.providers.tv", "com.android.bluetooth",
         "com.android.shell", "com.android.packageinstaller", "com.google.android.packageinstaller",
         "com.google.android.gms", "com.google.android.gsf", "com.android.vending",
         "com.google.android.webview", "com.android.webview", "com.google.android.tvlauncher",
         "com.google.android.apps.tv.launcherx", "com.google.android.leanbacklauncher",
         "com.android.tv", "com.google.android.permissioncontroller", "com.android.permissioncontroller",
+        "com.google.android.modulemetadata", "com.android.modulemetadata",
+        "com.android.sdksandbox", "com.google.android.sdksandbox", "com.android.location.fused",
+        "com.cltv.mal", "com.mediatek.tis", "com.mediatek.tv.service", "com.mediatek.tv.agent",
         "com.google.android.inputmethod.latin", "com.android.inputdevices",
     ];
 
@@ -120,6 +128,25 @@ public sealed class TvDevice
         if (net.Output.Contains("type: Ethernet", StringComparison.OrdinalIgnoreCase)) network = NetworkKind.Ethernet;
         else if (net.Output.Contains("type: WIFI", StringComparison.OrdinalIgnoreCase)) network = NetworkKind.WiFi;
 
+        // Live safety check: protect whichever packages open HDMI/AV inputs, Settings, or serve TvInputService.
+        var handlers = await adb.ShellAsync(serial,
+            "cmd package query-activities --brief -a android.intent.action.VIEW -t vnd.android.cursor.item/channel 2>/dev/null; " +
+            "cmd package query-activities --brief -a android.settings.SETTINGS 2>/dev/null; " +
+            "pm query-services --components -a android.media.tv.TvInputService 2>/dev/null; true");
+        var dynamicProtected = handlers.Output.Split('\n')
+            .Select(l => l.Trim())
+            .Where(l => l.Contains('/') && !l.Contains('=') && !l.Contains(' '))
+            .Select(l => l[..l.IndexOf('/')])
+            .ToHashSet();
+
+        var enabled = await ListPackagesAsync(adb, serial, "-e");
+        var setupWraithOwnsWifi = false;
+        if (network == NetworkKind.WiFi && enabled.Contains("com.google.android.tungsten.setupwraith"))
+        {
+            var wifi = await adb.ShellAsync(serial, "dumpsys wifi | grep -o 'cname=[^ ]*' 2>/dev/null; true");
+            setupWraithOwnsWifi = wifi.Output.Contains("setupwraith", StringComparison.OrdinalIgnoreCase);
+        }
+
         return new TvDevice
         {
             Serial = serial,
@@ -134,12 +161,14 @@ public sealed class TvDevice
             Network = network,
             HomePackage = homePkg,
             HomeCapable = homeCapable,
+            DynamicProtected = dynamicProtected,
+            SetupWraithOwnsWifi = setupWraithOwnsWifi,
             InputMethodPackage = imePkg,
             ScreensaverComponent = dream.Output.Trim() is var d && d != "null" ? d : "",
             SetupComplete = setup.Output.Trim() == "1",
             StorageTotalMb = storage.TotalMb,
             StorageFreeMb = storage.FreeMb,
-            Enabled = await ListPackagesAsync(adb, serial, "-e"),
+            Enabled = enabled,
             Disabled = await ListPackagesAsync(adb, serial, "-d"),
             ThirdParty = await ListPackagesAsync(adb, serial, "-3"),
         };
@@ -159,8 +188,15 @@ public sealed class TvDevice
 
     private static async Task<HashSet<string>> ListPackagesAsync(AdbService adb, string serial, string flag)
     {
-        var r = await adb.ShellAsync(serial, $"pm list packages {flag}", 30000);
-        return r.Output.Split('\n')
+        var r = await adb.ShellAsync(serial, $"pm list packages {flag} --user 0", 30000);
+        var set = r.Output.Split('\n')
+            .Select(l => l.Trim())
+            .Where(l => l.StartsWith("package:"))
+            .Select(l => l["package:".Length..])
+            .ToHashSet();
+        if (set.Count > 0 || flag == "-d") return set;
+        var fallback = await adb.ShellAsync(serial, $"pm list packages {flag}", 30000);
+        return fallback.Output.Split('\n')
             .Select(l => l.Trim())
             .Where(l => l.StartsWith("package:"))
             .Select(l => l["package:".Length..])

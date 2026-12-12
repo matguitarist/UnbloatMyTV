@@ -179,7 +179,7 @@ public sealed partial class HomeScreenViewModel : ObservableObject
         var installed = new HashSet<string>();
         foreach (var l in Launchers)
         {
-            var r = await _main.Adb.ShellAsync(serial, $"pm list packages -e {l.Package}");
+            var r = await _main.Adb.ShellAsync(serial, $"pm list packages -e --user 0 {l.Package}");
             if (r.Output.Split('\n').Any(x => x.Trim() == "package:" + l.Package)) installed.Add(l.Package);
         }
         UpdateStates(installed);

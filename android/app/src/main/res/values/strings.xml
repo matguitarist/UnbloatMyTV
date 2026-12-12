@@ -80,6 +80,10 @@
     <string name="Info_TipLocked">The bootloader is locked and Android is checked at every start: the TV runs its original, unmodified software.</string>
     <string name="Info_TipUnlocked">The bootloader is unlocked: the TV\'s software can be replaced, and streaming apps may refuse to play in HD.</string>
     <string name="Info_TipNotVerified">Android isn\'t the maker\'s original software (verified boot: %1$s).</string>
+    <string name="Info_AdbAuth">Network debugging prompt</string>
+    <string name="Info_AdbAuthRequired">Required (prompts on TV)</string>
+    <string name="Info_AdbAuthOpen">Open (no prompt)</string>
+    <string name="Info_TipAdbOpen">Network debugging accepts connections without a prompt on this TV. Turn USB and network debugging off when you are done.</string>
     <string name="Info_BootTitle">Bootloader and verified boot</string>
     <string name="Info_Bootloader">Bootloader</string>
     <string name="Info_Locked">Locked</string>
@@ -108,6 +112,7 @@
     <string name="Privacy_Removed">Removed</string>
     <string name="Privacy_Failed">Couldn\'t remove it from %1$s: %2$s</string>
     <string name="Privacy_None">No app has these accesses, apart from the ones the TV needs.</string>
+    <string name="Privacy_AcrFound">Content recognition (ACR) active in: %1$s. ACR watches what is on screen using only internet access, without needing the microphone.</string>
     <string name="Privacy_Count">%1$s app(s)</string>
     <string name="Privacy_Yours">Installed by you</string>
     <string name="Privacy_Preinstalled">Preinstalled</string>
@@ -305,6 +310,8 @@
     <string name="Apply_CheckNoHome">No home screen answers. Use Restore to undo the last run.</string>
     <string name="Apply_CheckNoInternet">The TV can\'t reach the internet.</string>
     <string name="Apply_CheckNoDns">The TV is online but can\'t look up names. Undo the DNS change from Restore.</string>
+    <string name="Apply_CheckStillEnabled">Still enabled (this TV refused to turn them off): %1$s</string>
+    <string name="Choose_SetupWraithWifiWarn">Your current Wi-Fi network belongs to the Setup Wizard. Forget and rejoin Wi-Fi in TV Settings first, or disabling it will disconnect the TV.</string>
     <string name="Apply_DnsReverted">Names stopped resolving with this DNS, so the previous setting was put back.</string>
     <string name="Apply_LastStepTitle">One last step on the TV</string>
     <string name="Apply_LastStep">Turn debugging off once you are done. While it is on, other devices on your network can ask to control the TV. This app can do it for you, or turn off USB debugging (and Network debugging) yourself in Developer options. Turn it on again whenever you want to use this app.</string>

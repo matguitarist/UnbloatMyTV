@@ -12,6 +12,8 @@ public sealed class TvInfo
     public bool? BootloaderLocked { get; init; }
     /// <summary>"green" (original software, verified), "yellow" (own signing key), "orange" (unlocked), "red", or "".</summary>
     public string VerifiedBoot { get; init; } = "";
+    /// <summary>False when ro.adb.secure is 0 or unset (open ADB without an Allow prompt), true when 1, null if unreadable.</summary>
+    public bool? AdbSecure { get; init; }
 
     /// <summary>Whole months between the security patch and today; -1 if unknown.</summary>
     public int PatchAgeMonths(DateOnly today) => SecurityPatch is { } p
@@ -24,6 +26,7 @@ public sealed class TvInfo
         [
             "ro.build.version.release", "ro.build.display.id", "ro.build.version.security_patch",
             "ro.boot.flash.locked", "ro.boot.vbmeta.device_state", "ro.boot.verifiedbootstate",
+            "ro.adb.secure",
         ];
         var r = await adb.ShellAsync(serial, string.Join("; ", keys.Select(k => $"echo \"{k}=$(getprop {k})\"")));
         var props = r.Output.Split('\n')
@@ -38,6 +41,9 @@ public sealed class TvInfo
             "0" => false,
             _ => P("ro.boot.vbmeta.device_state") switch { "locked" => true, "unlocked" => false, _ => (bool?)null },
         };
+        bool? adbSecure = props.ContainsKey("ro.adb.secure")
+            ? P("ro.adb.secure") switch { "1" => true, "0" or "" => false, _ => (bool?)null }
+            : null;
         return new TvInfo
         {
             AndroidVersion = P("ro.build.version.release"),
@@ -46,6 +52,7 @@ public sealed class TvInfo
                 CultureInfo.InvariantCulture, DateTimeStyles.None, out var d) ? d : null,
             BootloaderLocked = locked,
             VerifiedBoot = P("ro.boot.verifiedbootstate"),
+            AdbSecure = adbSecure,
         };
     }
 }

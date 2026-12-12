@@ -205,8 +205,10 @@ fun PrivacyScreen(m: PrivacyModel) {
     PageColumn {
         ToolHeader(stringResource(R.string.Privacy_Title), stringResource(R.string.Privacy_Lead), m.loading, m::refresh)
         Banner(stringResource(R.string.Privacy_Note))
+        if (m.acrPackages.isNotEmpty())
+            Banner(stringResource(R.string.Privacy_AcrFound, m.acrPackages.joinToString(", ")), PillKind.Warn)
         if (m.status.isNotEmpty()) ErrorBanner(m.status)
-        if (!m.loading && m.groups.isEmpty()) Banner(stringResource(R.string.Privacy_None), PillKind.Ok)
+        if (!m.loading && m.groups.isEmpty() && m.acrPackages.isEmpty()) Banner(stringResource(R.string.Privacy_None), PillKind.Ok)
 
         m.groups.forEach { g ->
             val key = g.kind.key

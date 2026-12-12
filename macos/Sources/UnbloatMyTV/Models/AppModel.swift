@@ -591,9 +591,9 @@ final class ApplyModel {
             tick()
         }
 
-        // 4. Check the essentials: home screen, internet, name lookups.
+        // 4. Check the essentials: home screen, internet, name lookups, and that disabled apps stayed off.
         checkStep.state = .running
-        let problems = await check()
+        let problems = await check(backup)
         checkStep.detail = problems.isEmpty ? L("Apply_CheckOk") : problems.joined(separator: "\n")
         checkStep.state = problems.isEmpty ? .done : .failed
         if !problems.isEmpty { problemCount += 1 }
@@ -642,7 +642,7 @@ final class ApplyModel {
         return false
     }
 
-    private func check() async -> [String] {
+    private func check(_ backup: Backup) async -> [String] {
         guard let adb = app?.adb else { return [] }
         let serial = device.serial
         var problems: [String] = []
@@ -651,6 +651,20 @@ final class ApplyModel {
         if !ip.output.contains(" 0% packet loss") { problems.append(L("Apply_CheckNoInternet")) }
         else if !(await adb.shell(serial, "ping -c 1 -W 3 connectivitycheck.gstatic.com", timeout: 10)).output.contains("PING ") {
             problems.append(L("Apply_CheckNoDns"))
+        }
+        if !backup.disabledPackages.isEmpty {
+            let en = await adb.shell(serial, "pm list packages -e --user 0", timeout: 30)
+            let enabledNow = Set(en.output.components(separatedBy: "\n")
+                .map { $0.trimmingCharacters(in: .whitespaces) }
+                .filter { $0.hasPrefix("package:") }
+                .map { String($0.dropFirst("package:".count)) })
+            if !enabledNow.isEmpty {
+                var seen = Set<String>()
+                let stillOn = backup.disabledPackages.filter { enabledNow.contains($0) && seen.insert($0).inserted }
+                if !stillOn.isEmpty {
+                    problems.append(L("Apply_CheckStillEnabled", stillOn.joined(separator: ", ")))
+                }
+            }
         }
         return problems
     }
@@ -873,7 +887,7 @@ final class HomeScreenModel {
         currentHome = await TvDevice.currentHome(Adb.shared, serial: device.serial)
         var installed = Set<String>()
         for l in launchers {
-            let r = await Adb.shared.shell(device.serial, "pm list packages -e \(l.package)")
+            let r = await Adb.shared.shell(device.serial, "pm list packages -e --user 0 \(l.package)")
             if r.output.split(separator: "\n").contains(where: { $0.trimmingCharacters(in: .whitespaces) == "package:" + l.package }) {
                 installed.insert(l.package)
             }

@@ -225,11 +225,14 @@ public static class Catalog
             foreach (var pkg in matches)
             {
                 if (dev.IsProtected(pkg) || !used.Add(pkg)) continue;
+                var warn = pkg == "com.google.android.tungsten.setupwraith" && dev.SetupWraithOwnsWifi
+                    ? new LocText(Strings.En["Choose_SetupWraithWifiWarn"], Strings.Fr["Choose_SetupWraithWifiWarn"])
+                    : def.Warning is null ? null : L(def.Warning);
                 groups[def.Group].Tweaks.Add(new PackageTweak
                 {
                     Id = "pkg:" + pkg, GroupId = def.Group, Package = pkg, Recommended = def.Recommended,
                     TitleText = L(def.Name), DescriptionText = L(def.Description),
-                    WarningText = def.Warning is null ? null : L(def.Warning),
+                    WarningText = warn,
                 });
             }
         }

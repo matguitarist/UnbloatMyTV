@@ -172,9 +172,15 @@ object Catalog {
             else dev.enabled.filter { it.startsWith(def.prefix!!) }.sorted()
             for (pkg in matches) {
                 if (dev.isProtected(pkg) || !used.add(pkg)) continue
+                val warn = if (pkg == "com.google.android.tungsten.setupwraith" && dev.setupWraithOwnsWifi) {
+                    LocText(
+                        "Your current Wi-Fi network belongs to the Setup Wizard. Forget and rejoin Wi-Fi in TV Settings first, or disabling it will disconnect the TV.",
+                        "Votre réseau Wi-Fi actuel appartient à l'assistant de configuration. Oubliez puis rejoignez le Wi-Fi dans les réglages du téléviseur d'abord, sinon le téléviseur se déconnectera.",
+                    )
+                } else def.warning?.let(::l)
                 groups.getValue(def.group).tweaks += PackageTweak(
                     id = "pkg:$pkg", groupId = def.group, recommended = def.recommended,
-                    title = l(def.name), description = l(def.description), warning = def.warning?.let(::l), pkg = pkg,
+                    title = l(def.name), description = l(def.description), warning = warn, pkg = pkg,
                 )
             }
         }

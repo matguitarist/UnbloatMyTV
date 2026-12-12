@@ -75,9 +75,12 @@ struct PrivacyView: View {
     var body: some View {
         PageLayout(title: L("Privacy_Title"), subtitle: L("Privacy_Lead")) {
             Note(text: L("Privacy_Note"))
+            if !privacy.acrPackages.isEmpty {
+                Note(text: L("Privacy_AcrFound", privacy.acrPackages.joined(separator: ", ")), kind: .warning)
+            }
             if privacy.isLoading { ProgressView().controlSize(.small) }
             if !privacy.status.isEmpty { Note(text: privacy.status, kind: .error) }
-            if !privacy.isLoading && privacy.groups.isEmpty { Note(text: L("Privacy_None"), kind: .success) }
+            if !privacy.isLoading && privacy.groups.isEmpty && privacy.acrPackages.isEmpty { Note(text: L("Privacy_None"), kind: .success) }
 
             ForEach(privacy.groups) { g in
                 Card(title: L("Privacy_Kind_" + g.kind.key), systemImage: Self.icon(g.kind.key)) {

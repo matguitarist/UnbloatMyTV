@@ -84,7 +84,9 @@ class TvInfoModel(private val vm: AppViewModel) {
         get() {
             val i = info ?: return emptyList()
             val locked = when (i.bootloaderLocked) { true -> str(R.string.Info_Locked); false -> str(R.string.Info_Unlocked); null -> str(R.string.Info_Unknown) }
-            return listOf(InfoRow(str(R.string.Info_Bootloader), locked), InfoRow(str(R.string.Info_Verified), verifiedText(i.verifiedBoot)))
+            val rows = mutableListOf(InfoRow(str(R.string.Info_Bootloader), locked), InfoRow(str(R.string.Info_Verified), verifiedText(i.verifiedBoot)))
+            i.adbSecure?.let { rows += InfoRow(str(R.string.Info_AdbAuth), str(if (it) R.string.Info_AdbAuthRequired else R.string.Info_AdbAuthOpen)) }
+            return rows
         }
 
     val tips: List<Tip>
@@ -103,6 +105,7 @@ class TvInfoModel(private val vm: AppViewModel) {
                 i.verifiedBoot !in setOf("", "green") -> tips += Tip(str(R.string.Info_TipNotVerified, verifiedText(i.verifiedBoot)), PillKind.Warn)
                 i.bootloaderLocked == true && i.verifiedBoot == "green" -> tips += Tip(str(R.string.Info_TipLocked), PillKind.Ok)
             }
+            if (i.adbSecure == false) tips += Tip(str(R.string.Info_TipAdbOpen), PillKind.Warn)
             return tips
         }
 
@@ -232,6 +235,7 @@ class AccessGroup(val kind: AccessKind, val rows: List<AccessRow>)
 class PrivacyModel(private val vm: AppViewModel) {
     var loading by mutableStateOf(false); private set
     var groups by mutableStateOf<List<AccessGroup>>(emptyList()); private set
+    var acrPackages by mutableStateOf<List<String>>(emptyList()); private set
     var status by mutableStateOf(""); private set
     /** One backup per visit, started on the first removal. */
     private var backup: Backup? = null
@@ -244,6 +248,7 @@ class PrivacyModel(private val vm: AppViewModel) {
         vm.viewModelScope.launch {
             loading = true
             val all = runCatching { Privacy.read(tv, dev) }.getOrDefault(emptyList())
+            acrPackages = runCatching { Privacy.readAcrPackages(tv, dev) }.getOrDefault(emptyList())
             fun name(a: AppAccess) = Catalog.nameOf(a.pkg) ?: a.pkg
             groups = Privacy.kinds.mapNotNull { kind ->
                 val rows = all.filter { it.kind == kind }

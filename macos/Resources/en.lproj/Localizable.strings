@@ -9,6 +9,7 @@
 "Apply_CheckNoHome" = "No home screen answers. Use Restore to undo the last run.";
 "Apply_CheckNoInternet" = "The TV can't reach the internet.";
 "Apply_CheckOk" = "Home screen opens, internet and name lookups work.";
+"Apply_CheckStillEnabled" = "Still enabled (this TV refused to turn them off): %1$@";
 "Apply_DebugOffButton" = "Turn off debugging now";
 "Apply_DebugOffDone" = "Debugging is off and this app is disconnected. To use it again, turn USB debugging back on in Developer options.";
 "Apply_DebugOffFailed" = "The TV is still answering, so this didn't work on this model. Turn off USB debugging in Developer options on the TV instead.";
@@ -106,6 +107,7 @@
 "Choose_Saved" = "Choices saved to %1$@.";
 "Choose_Selected" = "%1$@ changes selected";
 "Choose_SelectedOne" = "1 change selected";
+"Choose_SetupWraithWifiWarn" = "Your current Wi-Fi network belongs to the Setup Wizard. Forget and rejoin Wi-Fi in TV Settings first, or disabling it will disconnect the TV.";
 "Choose_Storage" = "%1$@ GB storage free";
 "Choose_Title" = "Choose what to turn off";
 "Choose_UnknownCopy" = "Copy the list";
@@ -199,6 +201,9 @@
 "Home_Text" = "The home screen is the one thing this app never turns off, because the TV needs one. If its ads and suggestions still bother you, install another home screen from the Play Store. All of these are free.";
 "Home_Title" = "Optional: a home screen without ads";
 "Info_AboutOpened" = "About is open on the TV (My Fire TV on Fire TV): System update and Reset are in it, or one level up.";
+"Info_AdbAuth" = "Network debugging prompt";
+"Info_AdbAuthOpen" = "Open (no prompt)";
+"Info_AdbAuthRequired" = "Required (prompts on TV)";
 "Info_Android" = "Android";
 "Info_AndroidValue" = "Android %1$@";
 "Info_BootText" = "Unlocking the bootloader erases the TV and can stop streaming apps from playing in HD. This app doesn't do it.";
@@ -227,6 +232,7 @@
 "Info_SettingsOpened" = "Settings are open on the TV.";
 "Info_SoftwareTitle" = "Software";
 "Info_ThisMonth" = "this month";
+"Info_TipAdbOpen" = "Network debugging accepts connections without a prompt on this TV. Turn USB and network debugging off when you are done.";
 "Info_TipLocked" = "The bootloader is locked and Android is checked at every start: the TV runs its original, unmodified software.";
 "Info_TipNotVerified" = "Android isn't the maker's original software (verified boot: %1$@).";
 "Info_TipPatchOk" = "The last security update is recent.";
@@ -255,6 +261,7 @@
 "Mac_ShowInFinder" = "Show in Finder";
 "Mac_Steps" = "Steps";
 "Mac_Tools" = "Tools";
+"Privacy_AcrFound" = "Content recognition (ACR) active in: %1$@. ACR watches what is on screen using only internet access, without needing the microphone.";
 "Privacy_Count" = "%1$@ app(s)";
 "Privacy_Failed" = "Couldn't remove it from %1$@: %2$@";
 "Privacy_KindText_BgLocation" = "Can see where the TV is even when the app isn't open. Removing this keeps location while you use the app.";

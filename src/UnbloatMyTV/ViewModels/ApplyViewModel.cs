@@ -168,9 +168,9 @@ public sealed partial class ApplyViewModel(MainViewModel main, TvDevice device, 
             Tick();
         }
 
-        // 4. Check the essentials: home screen, internet, name lookups.
+        // 4. Check the essentials: home screen, internet, name lookups, and that disabled apps stayed off.
         checkStep.State = StepState.Running;
-        var problems = await CheckAsync();
+        var problems = await CheckAsync(backup);
         checkStep.Detail = problems.Count == 0 ? Loc.Get("Apply_CheckOk") : string.Join("\n", problems);
         checkStep.State = problems.Count == 0 ? StepState.Done : StepState.Failed;
         if (problems.Count > 0) ProblemCount++;
@@ -240,7 +240,7 @@ public sealed partial class ApplyViewModel(MainViewModel main, TvDevice device, 
         return false;
     }
 
-    private async Task<List<string>> CheckAsync()
+    private async Task<List<string>> CheckAsync(Backup backup)
     {
         var serial = _device.Serial;
         var problems = new List<string>();
@@ -255,6 +255,22 @@ public sealed partial class ApplyViewModel(MainViewModel main, TvDevice device, 
         {
             var dns = await Main.Adb.ShellAsync(serial, "ping -c 1 -W 3 connectivitycheck.gstatic.com", 10000);
             if (!dns.Output.Contains("PING ")) problems.Add(Loc.Get("Apply_CheckNoDns"));
+        }
+
+        if (backup.DisabledPackages.Count > 0)
+        {
+            var en = await Main.Adb.ShellAsync(serial, "pm list packages -e --user 0", 30000);
+            var enabledNow = en.Output.Split('\n')
+                .Select(l => l.Trim())
+                .Where(l => l.StartsWith("package:"))
+                .Select(l => l["package:".Length..])
+                .ToHashSet();
+            if (enabledNow.Count > 0)
+            {
+                var stillOn = backup.DisabledPackages.Where(enabledNow.Contains).Distinct().ToList();
+                if (stillOn.Count > 0)
+                    problems.Add(Loc.Format("Apply_CheckStillEnabled", string.Join(", ", stillOn)));
+            }
         }
         return problems;
     }

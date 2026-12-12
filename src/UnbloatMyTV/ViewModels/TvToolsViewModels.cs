@@ -83,6 +83,8 @@ public sealed partial class TvInfoViewModel : PageViewModel
         Boot.Add(new InfoRow(Loc.Get("Info_Bootloader"),
             i.BootloaderLocked switch { true => Loc.Get("Info_Locked"), false => Loc.Get("Info_Unlocked"), _ => unknown }));
         Boot.Add(new InfoRow(Loc.Get("Info_Verified"), VerifiedText(i.VerifiedBoot)));
+        if (i.AdbSecure is { } adbSec)
+            Boot.Add(new InfoRow(Loc.Get("Info_AdbAuth"), Loc.Get(adbSec ? "Info_AdbAuthRequired" : "Info_AdbAuthOpen")));
 
         // TVs get fewer updates than phones: a year without one is when to worry.
         if (age >= 12) Tips.Add(new HealthTip(Loc.Format("Info_TipPatchVeryOld", age), TipKind.Warn));
@@ -91,6 +93,7 @@ public sealed partial class TvInfoViewModel : PageViewModel
         if (i.BootloaderLocked == false) Tips.Add(new HealthTip(Loc.Get("Info_TipUnlocked"), TipKind.Warn));
         else if (i.VerifiedBoot is not ("" or "green")) Tips.Add(new HealthTip(Loc.Format("Info_TipNotVerified", VerifiedText(i.VerifiedBoot)), TipKind.Warn));
         else if (i.BootloaderLocked == true && i.VerifiedBoot == "green") Tips.Add(new HealthTip(Loc.Get("Info_TipLocked"), TipKind.Ok));
+        if (i.AdbSecure == false) Tips.Add(new HealthTip(Loc.Get("Info_TipAdbOpen"), TipKind.Warn));
     }
 
     private static string VerifiedText(string state) => state switch
@@ -218,8 +221,12 @@ public sealed partial class PrivacyViewModel : PageViewModel
     [ObservableProperty] private string _status = "";
     [ObservableProperty] private bool _statusIsError;
 
+    private List<string> _acrPackages = [];
+    public string AcrWarning => _acrPackages.Count > 0 ? Loc.Format("Privacy_AcrFound", string.Join(", ", _acrPackages)) : "";
+    public bool HasAcrWarning => _acrPackages.Count > 0;
+
     public ObservableCollection<AccessGroup> Groups { get; } = [];
-    public bool IsEmpty => !IsLoading && Error.Length == 0 && Groups.Count == 0;
+    public bool IsEmpty => !IsLoading && Error.Length == 0 && Groups.Count == 0 && _acrPackages.Count == 0;
 
     /// <summary>One backup per visit, started on the first removal.</summary>
     private Backup? _backup;
@@ -234,6 +241,7 @@ public sealed partial class PrivacyViewModel : PageViewModel
     public override void OnLanguageChanged()
     {
         foreach (var g in Groups) g.Refresh();
+        OnPropertyChanged(nameof(AcrWarning));
     }
 
     [RelayCommand]
@@ -242,7 +250,17 @@ public sealed partial class PrivacyViewModel : PageViewModel
         IsLoading = true;
         Error = "";
         Groups.Clear();
-        try { Show(await Privacy.ReadAsync(Main.Adb, Device)); }
+        _acrPackages = [];
+        OnPropertyChanged(nameof(AcrWarning));
+        OnPropertyChanged(nameof(HasAcrWarning));
+        try
+        {
+            var access = await Privacy.ReadAsync(Main.Adb, Device);
+            _acrPackages = await Privacy.ReadAcrPackagesAsync(Main.Adb, Device);
+            OnPropertyChanged(nameof(AcrWarning));
+            OnPropertyChanged(nameof(HasAcrWarning));
+            Show(access);
+        }
         catch (Exception ex) { Error = ex.Message; }
         finally
         {

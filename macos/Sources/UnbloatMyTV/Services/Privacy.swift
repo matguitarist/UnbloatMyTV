@@ -68,6 +68,22 @@ enum Privacy {
         return result
     }
 
+    /// Enabled packages carrying ACR (Automatic Content Recognition) receivers, such as Samba TV or Inscape.
+    static func readAcrPackages(_ adb: Adb, device dev: TvDevice) async -> [String] {
+        let r = await adb.shell(dev.serial, "dumpsys package r | grep -iE 'samba|inscape|alphonso|\\.acr' 2>/dev/null; true", timeout: 20)
+        var pkgs = Set<String>()
+        let pattern = try? NSRegularExpression(pattern: #"\b([A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z0-9_]+)+)/[A-Za-z0-9_.$]+"#)
+        for line in r.output.components(separatedBy: "\n") {
+            let range = NSRange(line.startIndex..<line.endIndex, in: line)
+            if let m = pattern?.firstMatch(in: line, range: range),
+               let r1 = Range(m.range(at: 1), in: line) {
+                let pkg = String(line[r1])
+                if dev.enabled.contains(pkg) { pkgs.insert(pkg) }
+            }
+        }
+        return pkgs.sorted()
+    }
+
     /// Nil when it worked, else the TV's error.
     static func revoke(_ adb: Adb, serial: String, package: String, permission: String) async -> String? {
         let r = await adb.shell(serial, "pm revoke --user 0 \(package) \(permission)")

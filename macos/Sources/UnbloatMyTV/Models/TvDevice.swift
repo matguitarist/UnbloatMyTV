@@ -18,6 +18,10 @@ struct TvDevice: Sendable {
     var homePackage = ""
     /// Every app that can act as the home screen, not just the current one.
     var homeCapable: Set<String> = []
+    /// Packages discovered on this TV that drive HDMI/AV inputs or open Settings.
+    var dynamicProtected: Set<String> = []
+    /// True when the current saved Wi-Fi network belongs to setupwraith.
+    var setupWraithOwnsWifi = false
     var inputMethodPackage = ""
     var screensaverComponent = ""
     var setupComplete = false
@@ -53,7 +57,7 @@ struct TvDevice: Sendable {
 
     /// Packages that must never be disabled, whatever the catalog says.
     @MainActor func isProtected(_ pkg: String) -> Bool {
-        pkg == homePackage || homeCapable.contains(pkg) || pkg == inputMethodPackage || Self.protectedPackages.contains(pkg)
+        pkg == homePackage || homeCapable.contains(pkg) || dynamicProtected.contains(pkg) || pkg == inputMethodPackage || Self.protectedPackages.contains(pkg)
             || (isFireTv && Self.fireProtectedPrefixes.contains { pkg.hasPrefix($0) } && !Catalog.isListed(pkg))
     }
 
@@ -62,13 +66,17 @@ struct TvDevice: Sendable {
     static let fireProtectedPrefixes = ["com.amazon.", "amazon.", "android.amazon.", "com.fireos.", "com.ivona."]
 
     static let protectedPackages: Set<String> = [
-        "android", "com.android.systemui", "com.android.settings", "com.android.tv.settings",
+        "android", "android.ext.services", "android.ext.shared",
+        "com.android.systemui", "com.android.settings", "com.android.tv.settings",
         "com.android.providers.settings", "com.android.providers.tv", "com.android.bluetooth",
         "com.android.shell", "com.android.packageinstaller", "com.google.android.packageinstaller",
         "com.google.android.gms", "com.google.android.gsf", "com.android.vending",
         "com.google.android.webview", "com.android.webview", "com.google.android.tvlauncher",
         "com.google.android.apps.tv.launcherx", "com.google.android.leanbacklauncher",
         "com.android.tv", "com.google.android.permissioncontroller", "com.android.permissioncontroller",
+        "com.google.android.modulemetadata", "com.android.modulemetadata",
+        "com.android.sdksandbox", "com.google.android.sdksandbox", "com.android.location.fused",
+        "com.cltv.mal", "com.mediatek.tis", "com.mediatek.tv.service", "com.mediatek.tv.agent",
         "com.google.android.inputmethod.latin", "com.android.inputdevices",
     ]
 
@@ -111,7 +119,21 @@ struct TvDevice: Sendable {
         let net = await adb.shell(serial, "dumpsys connectivity | grep -E 'NetworkAgentInfo.*CONNECTED/CONNECTED'").output.lowercased()
         d.network = net.contains("type: ethernet") ? .ethernet : net.contains("type: wifi") ? .wifi : .unknown
 
+        // Live safety check: protect whichever packages open HDMI/AV inputs, Settings, or serve TvInputService.
+        let handlers = await adb.shell(serial,
+            "cmd package query-activities --brief -a android.intent.action.VIEW -t vnd.android.cursor.item/channel 2>/dev/null; " +
+            "cmd package query-activities --brief -a android.settings.SETTINGS 2>/dev/null; " +
+            "pm query-services --components -a android.media.tv.TvInputService 2>/dev/null; true")
+        d.dynamicProtected = Set(handlers.output.components(separatedBy: "\n")
+            .map { $0.trimmingCharacters(in: .whitespaces) }
+            .filter { $0.contains("/") && !$0.contains("=") && !$0.contains(" ") }
+            .map { String($0.split(separator: "/")[0]) })
+
         d.enabled = await listPackages(adb, serial: serial, flag: "-e")
+        if d.network == .wifi && d.enabled.contains("com.google.android.tungsten.setupwraith") {
+            let wifi = await adb.shell(serial, "dumpsys wifi | grep -o 'cname=[^ ]*' 2>/dev/null; true").output
+            d.setupWraithOwnsWifi = wifi.localizedCaseInsensitiveContains("setupwraith")
+        }
         d.disabled = await listPackages(adb, serial: serial, flag: "-d")
         d.thirdParty = await listPackages(adb, serial: serial, flag: "-3")
         return d
@@ -135,8 +157,14 @@ struct TvDevice: Sendable {
     }
 
     private static func listPackages(_ adb: Adb, serial: String, flag: String) async -> Set<String> {
-        let r = await adb.shell(serial, "pm list packages \(flag)", timeout: 30)
-        return Set(r.output.components(separatedBy: "\n")
+        let r = await adb.shell(serial, "pm list packages \(flag) --user 0", timeout: 30)
+        let set = Set(r.output.components(separatedBy: "\n")
+            .map { $0.trimmingCharacters(in: .whitespaces) }
+            .filter { $0.hasPrefix("package:") }
+            .map { String($0.dropFirst("package:".count)) })
+        if !set.isEmpty || flag == "-d" { return set }
+        let fallback = await adb.shell(serial, "pm list packages \(flag)", timeout: 30)
+        return Set(fallback.output.components(separatedBy: "\n")
             .map { $0.trimmingCharacters(in: .whitespaces) }
             .filter { $0.hasPrefix("package:") }
             .map { String($0.dropFirst("package:".count)) })

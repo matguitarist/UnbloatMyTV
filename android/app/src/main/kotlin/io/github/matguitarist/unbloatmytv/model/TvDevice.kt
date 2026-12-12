@@ -20,6 +20,10 @@ data class TvDevice(
     val homePackage: String = "",
     /** Every app that can act as the home screen, not just the current one. */
     val homeCapable: Set<String> = emptySet(),
+    /** Packages discovered on this TV that drive HDMI/AV inputs or open Settings. */
+    val dynamicProtected: Set<String> = emptySet(),
+    /** True when the current saved Wi-Fi network belongs to setupwraith. */
+    val setupWraithOwnsWifi: Boolean = false,
     val inputMethodPackage: String = "",
     val screensaverComponent: String = "",
     val setupComplete: Boolean = false,
@@ -45,7 +49,7 @@ data class TvDevice(
 
     /** Packages that must never be disabled, whatever the catalog says. */
     fun isProtected(pkg: String): Boolean =
-        pkg == homePackage || pkg in homeCapable || pkg == inputMethodPackage || pkg in PROTECTED ||
+        pkg == homePackage || pkg in homeCapable || pkg in dynamicProtected || pkg == inputMethodPackage || pkg in PROTECTED ||
             (isFireTv && FIRE_PROTECTED_PREFIXES.any { pkg.startsWith(it) } && !Catalog.isListed(pkg))
 
     companion object {
@@ -64,13 +68,17 @@ data class TvDevice(
         private val FIRE_PROTECTED_PREFIXES = listOf("com.amazon.", "amazon.", "android.amazon.", "com.fireos.", "com.ivona.")
 
         private val PROTECTED = setOf(
-            "android", "com.android.systemui", "com.android.settings", "com.android.tv.settings",
+            "android", "android.ext.services", "android.ext.shared",
+            "com.android.systemui", "com.android.settings", "com.android.tv.settings",
             "com.android.providers.settings", "com.android.providers.tv", "com.android.bluetooth",
             "com.android.shell", "com.android.packageinstaller", "com.google.android.packageinstaller",
             "com.google.android.gms", "com.google.android.gsf", "com.android.vending",
             "com.google.android.webview", "com.android.webview", "com.google.android.tvlauncher",
             "com.google.android.apps.tv.launcherx", "com.google.android.leanbacklauncher",
             "com.android.tv", "com.google.android.permissioncontroller", "com.android.permissioncontroller",
+            "com.google.android.modulemetadata", "com.android.modulemetadata",
+            "com.android.sdksandbox", "com.google.android.sdksandbox", "com.android.location.fused",
+            "com.cltv.mal", "com.mediatek.tis", "com.mediatek.tv.service", "com.mediatek.tv.agent",
             "com.google.android.inputmethod.latin", "com.android.inputdevices",
         )
 
@@ -102,6 +110,19 @@ data class TvDevice(
                 else -> NetworkKind.Unknown
             }
 
+            // Live safety check: protect whichever packages open HDMI/AV inputs, Settings, or serve TvInputService.
+            val dynamicProtected = tv.shell(
+                "cmd package query-activities --brief -a android.intent.action.VIEW -t vnd.android.cursor.item/channel 2>/dev/null; " +
+                    "cmd package query-activities --brief -a android.settings.SETTINGS 2>/dev/null; " +
+                    "pm query-services --components -a android.media.tv.TvInputService 2>/dev/null; true"
+            ).output.lines().map { it.trim() }
+                .filter { '/' in it && '=' !in it && ' ' !in it }
+                .map { it.substringBefore('/') }.toSet()
+
+            val enabled = listPackages(tv, "-e")
+            val setupWraithOwnsWifi = network == NetworkKind.WiFi && "com.google.android.tungsten.setupwraith" in enabled &&
+                tv.shell("dumpsys wifi | grep -o 'cname=[^ ]*' 2>/dev/null; true").output.contains("setupwraith", ignoreCase = true)
+
             return TvDevice(
                 serial = tv.serial,
                 manufacturer = prop(0), brand = prop(1), model = prop(2), serialNo = prop(3),
@@ -111,11 +132,13 @@ data class TvDevice(
                 network = network,
                 homePackage = if ('/' in homeLine) homeLine.substringBefore('/').trim() else "",
                 homeCapable = homeCapable,
+                dynamicProtected = dynamicProtected,
+                setupWraithOwnsWifi = setupWraithOwnsWifi,
                 inputMethodPackage = if ('/' in ime) ime.substringBefore('/') else "",
                 screensaverComponent = dream.takeIf { it != "null" }.orEmpty(),
                 setupComplete = setup == "1",
                 storageTotalMb = storage.first, storageFreeMb = storage.second,
-                enabled = listPackages(tv, "-e"),
+                enabled = enabled,
                 disabled = listPackages(tv, "-d"),
                 thirdParty = listPackages(tv, "-3"),
             )
@@ -131,8 +154,12 @@ data class TvDevice(
             return if (total != null && free != null) total / 1024 to free / 1024 else 0L to 0L
         }
 
-        private suspend fun listPackages(tv: Tv, flag: String): Set<String> =
-            tv.shell("pm list packages $flag").output.lines().map { it.trim() }
+        private suspend fun listPackages(tv: Tv, flag: String): Set<String> {
+            val set = tv.shell("pm list packages $flag --user 0").output.lines().map { it.trim() }
                 .filter { it.startsWith("package:") }.map { it.removePrefix("package:") }.toSet()
+            if (set.isNotEmpty() || flag == "-d") return set
+            return tv.shell("pm list packages $flag").output.lines().map { it.trim() }
+                .filter { it.startsWith("package:") }.map { it.removePrefix("package:") }.toSet()
+        }
     }
 }

@@ -20,6 +20,8 @@ data class TvInfo(
     val bootloaderLocked: Boolean? = null,
     /** "green" (original software, verified), "yellow" (own signing key), "orange" (unlocked), "red", or "". */
     val verifiedBoot: String = "",
+    /** False when ro.adb.secure is 0 or unset (open ADB without an Allow prompt), true when 1, null if unreadable. */
+    val adbSecure: Boolean? = null,
 ) {
     /** Whole months between the security patch and today; -1 if unknown. */
     fun patchAgeMonths(today: LocalDate = LocalDate.now()): Int =
@@ -30,6 +32,7 @@ data class TvInfo(
             val keys = listOf(
                 "ro.build.version.release", "ro.build.display.id", "ro.build.version.security_patch",
                 "ro.boot.flash.locked", "ro.boot.vbmeta.device_state", "ro.boot.verifiedbootstate",
+                "ro.adb.secure",
             )
             val out = tv.shell(keys.joinToString("; ") { "echo \"$it=\$(getprop $it)\"" }).output
             val props = out.lines().filter { '=' in it }.associate { it.substringBefore('=').trim() to it.substringAfter('=').trim() }
@@ -39,12 +42,16 @@ data class TvInfo(
                 "0" -> false
                 else -> when (p("ro.boot.vbmeta.device_state")) { "locked" -> true; "unlocked" -> false; else -> null }
             }
+            val adbSecure = if ("ro.adb.secure" in props) {
+                when (p("ro.adb.secure")) { "1" -> true; "0", "" -> false; else -> null }
+            } else null
             return TvInfo(
                 androidVersion = p("ro.build.version.release"),
                 buildId = p("ro.build.display.id"),
                 securityPatch = runCatching { LocalDate.parse(p("ro.build.version.security_patch")) }.getOrNull(),
                 bootloaderLocked = locked,
                 verifiedBoot = p("ro.boot.verifiedbootstate"),
+                adbSecure = adbSecure,
             )
         }
     }
@@ -160,6 +167,14 @@ object Privacy {
             }
         }
         return result
+    }
+
+    /** Enabled packages carrying ACR (Automatic Content Recognition) receivers, such as Samba TV or Inscape. */
+    suspend fun readAcrPackages(tv: Tv, dev: TvDevice): List<String> {
+        val out = tv.shell("dumpsys package r | grep -iE 'samba|inscape|alphonso|\\.acr' 2>/dev/null; true").output
+        val re = Regex("""\b([A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z0-9_]+)+)/[A-Za-z0-9_.$]+""")
+        return out.lines().mapNotNull { re.find(it)?.groupValues?.get(1) }
+            .filter { it in dev.enabled }.distinct().sorted()
     }
 
     /** Null when it worked, else the TV's error. */

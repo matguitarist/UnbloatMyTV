@@ -66,6 +66,20 @@ public static partial class Privacy
         return result;
     }
 
+    /// <summary>Enabled packages carrying ACR (Automatic Content Recognition) receivers, such as Samba TV or Inscape.</summary>
+    public static async Task<List<string>> ReadAcrPackagesAsync(AdbService adb, TvDevice dev)
+    {
+        var r = await adb.ShellAsync(dev.Serial, "dumpsys package r | grep -iE 'samba|inscape|alphonso|\\.acr' 2>/dev/null; true", 20000);
+        var pkgs = new HashSet<string>();
+        foreach (var raw in r.Output.Split('\n'))
+        {
+            var m = ComponentPkg().Match(raw);
+            if (m.Success && dev.Enabled.Contains(m.Groups[1].Value))
+                pkgs.Add(m.Groups[1].Value);
+        }
+        return pkgs.OrderBy(p => p).ToList();
+    }
+
     /// <returns>Null when it worked, else the TV's error.</returns>
     public static async Task<string?> RevokeAsync(AdbService adb, string serial, string pkg, string permission)
     {
@@ -75,4 +89,5 @@ public static partial class Privacy
 
     [GeneratedRegex(@"\n    User 0:(.*?)(?=\n    User \d+:|\z)", RegexOptions.Singleline)] private static partial Regex User0();
     [GeneratedRegex(@"android\.permission\.(\w+): granted=true(?:, flags=\[([^\]]*)\])?")] private static partial Regex Granted();
+    [GeneratedRegex(@"\b([A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z0-9_]+)+)/[A-Za-z0-9_.$]+")] private static partial Regex ComponentPkg();
 }

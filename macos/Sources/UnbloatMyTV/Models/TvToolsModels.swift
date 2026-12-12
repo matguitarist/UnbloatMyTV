@@ -61,10 +61,14 @@ final class TvInfoModel {
     var boot: [InfoRow] {
         guard let i = info else { return [] }
         let locked = i.bootloaderLocked.map { $0 ? L("Info_Locked") : L("Info_Unlocked") } ?? L("Info_Unknown")
-        return [
+        var rows = [
             InfoRow(label: L("Info_Bootloader"), value: locked),
             InfoRow(label: L("Info_Verified"), value: Self.verifiedText(i.verifiedBoot)),
         ]
+        if let adbSec = i.adbSecure {
+            rows.append(InfoRow(label: L("Info_AdbAuth"), value: L(adbSec ? "Info_AdbAuthRequired" : "Info_AdbAuthOpen")))
+        }
+        return rows
     }
 
     var tips: [HealthTip] {
@@ -78,6 +82,7 @@ final class TvInfoModel {
         if i.bootloaderLocked == false { tips.append(HealthTip(text: L("Info_TipUnlocked"), kind: .warn)) }
         else if !["", "green"].contains(i.verifiedBoot) { tips.append(HealthTip(text: L("Info_TipNotVerified", Self.verifiedText(i.verifiedBoot)), kind: .warn)) }
         else if i.bootloaderLocked == true && i.verifiedBoot == "green" { tips.append(HealthTip(text: L("Info_TipLocked"), kind: .ok)) }
+        if i.adbSecure == false { tips.append(HealthTip(text: L("Info_TipAdbOpen"), kind: .warn)) }
         return tips
     }
 
@@ -176,6 +181,7 @@ final class PrivacyModel {
     let device: TvDevice
     var isLoading = false
     var groups: [AccessGroup] = []
+    var acrPackages: [String] = []
     var status = ""
     /// One backup per visit, started on the first removal.
     private var backup: Backup?
@@ -188,6 +194,7 @@ final class PrivacyModel {
     func refresh() async {
         isLoading = true
         let all = await Privacy.read(Adb.shared, device: device)
+        acrPackages = await Privacy.readAcrPackages(Adb.shared, device: device)
         func name(_ a: AppAccess) -> String { Catalog.name(of: a.package) ?? a.package }
         groups = Privacy.kinds.compactMap { kind in
             let rows = all.filter { $0.kind == kind }

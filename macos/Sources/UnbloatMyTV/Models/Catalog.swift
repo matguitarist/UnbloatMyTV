@@ -142,9 +142,14 @@ enum Catalog {
             if let id = def.id { matches = dev.enabled.contains(id) ? [id] : [] }
             else { matches = dev.enabled.filter { $0.hasPrefix(def.prefix!) }.sorted() }
             for pkg in matches where !dev.isProtected(pkg) && used.insert(pkg).inserted {
+                let warn: LocText? = (pkg == "com.google.android.tungsten.setupwraith" && dev.setupWraithOwnsWifi)
+                    ? LocText(
+                        en: "Your current Wi-Fi network belongs to the Setup Wizard. Forget and rejoin Wi-Fi in TV Settings first, or disabling it will disconnect the TV.",
+                        fr: "Votre réseau Wi-Fi actuel appartient à l'assistant de configuration. Oubliez puis rejoignez le Wi-Fi dans les réglages du téléviseur d'abord, sinon le téléviseur se déconnectera.")
+                    : def.warning
                 groups[def.group]?.tweaks.append(Tweak(
                     id: "pkg:" + pkg, groupId: def.group, recommended: def.recommended ?? false,
-                    title: def.name, description: def.description, warning: def.warning, kind: .package(pkg)))
+                    title: def.name, description: def.description, warning: warn, kind: .package(pkg)))
             }
         }
 
