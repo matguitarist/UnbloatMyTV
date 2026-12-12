@@ -1,7 +1,7 @@
 {
   "// schema": "Bump 'version' on every change: apps download this file from GitHub and use it when it is newer than their own copy. Bump 'schema' only for changes older apps can't read.",
   "schema": 1,
-  "version": 15,
+  "version": 16,
   "groups": [
     {
       "id": "telemetry",
@@ -5229,6 +5229,53 @@
         "en": "Runtime for Alexa media playback on Fire TV.",
         "fr": "Moteur de lecture multimédia pour Alexa sur Fire TV."
       }
+    },
+    {
+      "id": "com.google.android.tts",
+      "group": "google",
+      "recommended": false,
+      "name": {
+        "en": "Google text-to-speech",
+        "fr": "Synthèse vocale Google"
+      },
+      "description": {
+        "en": "Reads text aloud for accessibility and spoken feedback (~50 MB RAM).",
+        "fr": "Lit le texte à haute voix pour l'accessibilité et les réponses vocales (~50 Mo de RAM)."
+      },
+      "warning": {
+        "en": "Turn back on if you use TalkBack or spoken accessibility feedback.",
+        "fr": "Réactivez-la si vous utilisez TalkBack ou la lecture vocale d'accessibilité."
+      }
+    },
+    {
+      "id": "com.android.soundpicker",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Ringtone and sound picker",
+        "fr": "Sélecteur de sonneries"
+      },
+      "description": {
+        "en": "Phone ringtone and notification sound chooser; unused on a TV.",
+        "fr": "Sélecteur de sonneries de téléphone, inutile sur un téléviseur."
+      }
+    },
+    {
+      "id": "com.android.companiondevicemanager",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Companion device pairing",
+        "fr": "Appairage d'appareils compagnons"
+      },
+      "description": {
+        "en": "System pairing dialogs for companion accessories.",
+        "fr": "Fenêtres système d'appairage pour accessoires compagnons."
+      },
+      "warning": {
+        "en": "Leave on if you pair watches or companion accessories with the TV.",
+        "fr": "Laissez activé si vous appairez une montre ou un accessoire compagnon au téléviseur."
+      }
     }
   ],
   "// names": "Readable names for system parts shown on the Health page. Never offered.",
@@ -5601,6 +5648,14 @@
     {
       "id": "com.google.android.permissioncontroller",
       "why": "Google permission controller; required to boot."
+    },
+    {
+      "id": "com.broadcom.nrdphelper",
+      "why": "Broadcom SoC HDMI-CEC and Netflix helper running under android.uid.system."
+    },
+    {
+      "id": "com.broadcom.dnyhelper",
+      "why": "Broadcom SoC media helper running under android.media."
     }
   ],
   "settings": [
