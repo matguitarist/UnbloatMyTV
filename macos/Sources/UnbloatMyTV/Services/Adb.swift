@@ -1,3 +1,4 @@
+import DownloadKit
 import Foundation
 
 struct AdbResult: Sendable {
@@ -202,25 +203,13 @@ final class Once: @unchecked Sendable {
 /// File download with progress.
 enum Downloader {
     static func download(_ url: URL, to destination: URL, progress: @escaping @Sendable (Double) -> Void) async throws {
-        try await withCheckedThrowingContinuation { (cont: CheckedContinuation<Void, Error>) in
-            var observation: NSKeyValueObservation?
-            let task = URLSession.shared.downloadTask(with: url) { tmp, response, error in
-                observation?.invalidate()
-                observation = nil
-                if let error { cont.resume(throwing: error); return }
-                guard let tmp, let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
-                    cont.resume(throwing: AppError.message("HTTP \((response as? HTTPURLResponse)?.statusCode ?? 0)"))
-                    return
-                }
-                // The temporary file is deleted when this handler returns, so move it now.
-                do {
-                    try? FileManager.default.removeItem(at: destination)
-                    try FileManager.default.moveItem(at: tmp, to: destination)
-                    cont.resume()
-                } catch { cont.resume(throwing: error) }
+        do {
+            try await Download.file(url, to: destination) { p in
+                progress(p.fraction ?? 0)
             }
-            observation = task.progress.observe(\.fractionCompleted) { p, _ in progress(p.fractionCompleted) }
-            task.resume()
+        } catch let error as DownloadError {
+            if let status = error.status { throw AppError.message("HTTP \(status)") }
+            throw AppError.message(error.localizedDescription)
         }
     }
 }

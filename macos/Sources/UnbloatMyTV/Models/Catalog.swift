@@ -1,3 +1,4 @@
+import DownloadKit
 import Foundation
 
 /// Builds the list of choices for one TV from shared/catalog.json: the copy in the app bundle, or a
@@ -94,8 +95,7 @@ enum Catalog {
     @MainActor static func refreshFromGitHub() async {
         guard Date().timeIntervalSince(lastRefresh) >= 60 else { return }
         lastRefresh = Date()
-        guard let (data, response) = try? await URLSession.shared.data(from: remoteURL),
-              (response as? HTTPURLResponse)?.statusCode == 200,
+        guard let data = try? await Download.data(from: remoteURL, options: DownloadOptions(retry: .none)),
               let remote = parse(data), remote.version > current.version else { return }
         AppPaths.ensureDataDir()
         try? data.write(to: cacheURL, options: .atomic)

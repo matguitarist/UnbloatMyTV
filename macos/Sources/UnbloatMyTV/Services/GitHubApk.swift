@@ -1,37 +1,27 @@
-import CryptoKit
+import DownloadKit
 import Foundation
 
 /// Downloads the .apk of a project's latest GitHub release, checked against the SHA-256 that
 /// GitHub publishes for the file. A file without a checksum is refused.
 enum GitHubApk {
-    private struct Release: Decodable {
-        struct Asset: Decodable {
-            let name: String
-            let browser_download_url: URL
-            let digest: String?
-        }
-        let assets: [Asset]
-    }
-
     /// The verified .apk, in a temporary folder the caller deletes.
     static func downloadLatest(_ repo: String) async throws -> URL {
-        var request = URLRequest(url: URL(string: "https://api.github.com/repos/\(repo)/releases/latest")!)
-        request.setValue("application/vnd.github+json", forHTTPHeaderField: "Accept")
-        let (data, _) = try await URLSession.shared.data(for: request)
-        let release = try JSONDecoder().decode(Release.self, from: data)
+        let parts = repo.split(separator: "/", maxSplits: 1)
+        guard parts.count == 2 else { throw AppError.message("invalid repo") }
+        let release = try await GitHubRelease.latest(owner: String(parts[0]), repo: String(parts[1]))
         guard let asset = release.assets.first(where: { $0.name.lowercased().hasSuffix(".apk") }) else {
             throw AppError.message("no .apk in the latest release")
         }
-        guard let digest = asset.digest, digest.hasPrefix("sha256:") else { throw AppError.message("no checksum") }
+        guard let sha256 = asset.sha256 else { throw AppError.message("no checksum") }
 
-        let folder = FileManager.default.temporaryDirectory.appendingPathComponent("unbloatmytv-\(UUID().uuidString)")
-        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        let folder = try Download.temporaryFolder(prefix: "unbloatmytv")
         let apk = folder.appendingPathComponent(asset.name)
         do {
-            try await Downloader.download(asset.browser_download_url, to: apk, progress: { _ in })
-            let hash = SHA256.hash(data: try Data(contentsOf: apk)).map { String(format: "%02x", $0) }.joined()
-            guard hash == digest.dropFirst("sha256:".count).lowercased() else { throw AppError.message("checksum") }
+            try await Download.file(asset.url, to: apk, sha256: sha256)
             return apk
+        } catch DownloadError.checksumMismatch {
+            try? FileManager.default.removeItem(at: folder)
+            throw AppError.message("checksum")
         } catch {
             try? FileManager.default.removeItem(at: folder)
             throw error
