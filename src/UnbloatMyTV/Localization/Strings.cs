@@ -272,6 +272,11 @@ public static class Strings
         ["Connect_RecentTitle"] = "Used before",
         ["Connect_RecentText"] = "TVs this PC connected to before. Debugging must still be on for them.",
 
+        ["Choose_Search"] = "Search by name or package",
+        ["Choose_NoMatch"] = "Nothing here matches “{0}”.",
+        ["Choose_File"] = "Save or load choices",
+        ["Choose_GroupOpen"] = "open",
+        ["Choose_GroupClosed"] = "closed",
         ["Choose_Title"] = "Choose what to turn off",
         ["Choose_Lead"] = "Only things found on this TV are listed. Recommended choices are already ticked and don't change how you watch TV.",
         ["Choose_Recommended"] = "Tick recommended",
@@ -649,6 +654,11 @@ public static class Strings
         ["Connect_RecentTitle"] = "Déjà utilisés",
         ["Connect_RecentText"] = "Les téléviseurs auxquels ce PC s'est déjà connecté. Le débogage doit toujours y être activé.",
 
+        ["Choose_Search"] = "Rechercher par nom ou paquet",
+        ["Choose_NoMatch"] = "Rien ne correspond à « {0} ».",
+        ["Choose_File"] = "Enregistrer ou charger des choix",
+        ["Choose_GroupOpen"] = "ouvert",
+        ["Choose_GroupClosed"] = "fermé",
         ["Choose_Title"] = "Choisissez ce qu'il faut désactiver",
         ["Choose_Lead"] = "Seuls les éléments trouvés sur ce téléviseur sont listés. Les choix recommandés sont déjà cochés et ne changent pas votre façon de regarder la télé.",
         ["Choose_Recommended"] = "Cocher les recommandés",

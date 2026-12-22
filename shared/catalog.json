@@ -1,7 +1,7 @@
 {
   "// schema": "Bump 'version' on every change: apps download this file from GitHub and use it when it is newer than their own copy. Bump 'schema' only for changes older apps can't read.",
   "schema": 1,
-  "version": 16,
+  "version": 17,
   "groups": [
     {
       "id": "telemetry",
@@ -5275,6 +5275,5547 @@
       "warning": {
         "en": "Leave on if you pair watches or companion accessories with the TV.",
         "fr": "Laissez activé si vous appairez une montre ou un accessoire compagnon au téléviseur."
+      }
+    },
+    {
+      "id": "au.net.abc.iview",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "ABC iview",
+        "fr": "ABC iview"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp3814",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "TV5Monde",
+        "fr": "TV5Monde"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.apple.atve.sony.appletv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Apple TV (Sony)",
+        "fr": "Apple TV (Sony)"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.graymatrix.did",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "ZEE5",
+        "fr": "ZEE5"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.tencent.qqlivei18n",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "WeTV",
+        "fr": "WeTV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.espn.score_center",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "ESPN",
+        "fr": "ESPN"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp5225",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Filmbox Live",
+        "fr": "Filmbox Live"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.mgmedia.androidApp",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "CHILI",
+        "fr": "CHILI"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.pandora.android.atv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Pandora",
+        "fr": "Pandora"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.tiktok.tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "TikTok",
+        "fr": "TikTok"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp4655",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Deezer",
+        "fr": "Deezer"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.netease.cloudmusic.tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "NetEase Cloud Music",
+        "fr": "NetEase Cloud Music"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.instagram.airwave",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Instagram for TV",
+        "fr": "Instagram pour TV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.xiaomitv.sonyliv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "SonyLIV (old partner copy)",
+        "fr": "SonyLIV (ancienne copie partenaire)"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "tunein.player",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "TuneIn",
+        "fr": "TuneIn"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp4771",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Divan.TV",
+        "fr": "Divan.TV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp4768",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "France 24",
+        "fr": "France 24"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.ju.miguvideoTV.cmcc",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Migu Video",
+        "fr": "Migu Video"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.crunchyroll.crunchyroid",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Crunchyroll",
+        "fr": "Crunchyroll"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.cbs.ca",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Paramount+",
+        "fr": "Paramount+"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.sonyliv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "SonyLIV",
+        "fr": "SonyLIV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.mxtech.videoplayer.television",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "MX Player TV",
+        "fr": "MX Player TV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.tubitv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Tubi",
+        "fr": "Tubi"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "in.startv.hotstar",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hotstar",
+        "fr": "Hotstar"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "air.com.vudu.air.DownloaderTablet",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Fandango at Home (Vudu)",
+        "fr": "Fandango at Home (Vudu)"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.mercadolibre.android.mplay_tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Mercado Play",
+        "fr": "Mercado Play"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp1984",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Dailymotion",
+        "fr": "Dailymotion"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp4546",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Megogo",
+        "fr": "Megogo"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp5512",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Fishing TV",
+        "fr": "Fishing TV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp1814",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "ARTE",
+        "fr": "ARTE"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp5326",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Toon Goggles",
+        "fr": "Toon Goggles"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.android.fitness",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Fitness Buddy",
+        "fr": "Fitness Buddy"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp4836",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Social TV",
+        "fr": "Social TV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.foxsports.videogo",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "FOX Sports",
+        "fr": "FOX Sports"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.crackle.androidtv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Crackle",
+        "fr": "Crackle"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "air.ITVMobilePlayer",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "ITVX",
+        "fr": "ITVX"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.vimeo.android.videoapp",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Vimeo",
+        "fr": "Vimeo"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.vk.tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "VK Video",
+        "fr": "VK Video"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp3463",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Videociety",
+        "fr": "Videociety"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.imdbtv.livingroom",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "IMDb TV / Freevee",
+        "fr": "IMDb TV / Freevee"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.haystack.android",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Haystack News",
+        "fr": "Haystack News"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.viacom18.tv.voot",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Voot",
+        "fr": "Voot"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.hulu.plus",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hulu",
+        "fr": "Hulu"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "net.aljazeera.english",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Al Jazeera English",
+        "fr": "Al Jazeera English"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.taiwanmobile.myVideotv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "myVideo",
+        "fr": "myVideo"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.android.mgstv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Mango TV",
+        "fr": "Mango TV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.tencent.qqmusictv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "QQ Music TV",
+        "fr": "QQ Music TV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.appgeneration.itunerfree",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "iTuner Radio",
+        "fr": "iTuner Radio"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "ru.more.play",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "More.TV",
+        "fr": "More.TV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.pokemontv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Pokémon TV",
+        "fr": "Pokémon TV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.aajtak.firetv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Aaj Tak",
+        "fr": "Aaj Tak"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.gaana.fire_tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Gaana",
+        "fr": "Gaana"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.adultswim.firetv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Adult Swim",
+        "fr": "Adult Swim"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.itv.youviewandroidlauncher",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "ITV (YouView)",
+        "fr": "ITV (YouView)"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "it.mediaset.infinitytv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Mediaset Infinity",
+        "fr": "Mediaset Infinity"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "ca.bellmedia.cravetv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Crave",
+        "fr": "Crave"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.sling",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Sling TV",
+        "fr": "Sling TV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.fox.foxone",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "FOX One",
+        "fr": "FOX One"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.upst.hayu",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "hayu",
+        "fr": "hayu"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.canal.android.canal",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Canal+",
+        "fr": "Canal+"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "tv.sweet.tvplayer",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Sweet TV",
+        "fr": "Sweet TV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "tv.okko.androidtv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Okko",
+        "fr": "Okko"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "ru.rt.video.app.tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Wink",
+        "fr": "Wink"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "in.startv.hotstar.dplus.tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Disney+ Hotstar",
+        "fr": "Disney+ Hotstar"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.discovery.dplay",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "discovery+",
+        "fr": "discovery+"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.pbskids.video",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "PBS Kids",
+        "fr": "PBS Kids"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.litv.cable.home",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "LiTV",
+        "fr": "LiTV"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "br.com.claro.now.smarttvclient",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Claro TV+",
+        "fr": "Claro TV+"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "video.laminar.tv.chaupal.android",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Chaupal",
+        "fr": "Chaupal"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.zee5.xiaomiTV",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "ZEE5 (Xiaomi)",
+        "fr": "ZEE5 (Xiaomi)"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.firestick.shemaroome",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "ShemarooMe",
+        "fr": "ShemarooMe"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.kugou.tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Kugou Music",
+        "fr": "Kugou Music"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.abclocal.kabc.news",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "ABC7 Los Angeles",
+        "fr": "ABC7 Los Angeles"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "fi.mtv.svod",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "MTV Katsomo",
+        "fr": "MTV Katsomo"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.netflix.mediaclient",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Netflix (phone version)",
+        "fr": "Netflix (version téléphone)"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp20004410",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Couchplay Games",
+        "fr": "Couchplay Games"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "org.droidtv.nettvapp4932",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Free Games by PlayWorks",
+        "fr": "Free Games by PlayWorks"
+      },
+      "description": {
+        "en": "Streaming app.",
+        "fr": "Application de streaming."
+      }
+    },
+    {
+      "id": "com.gameloft.android.HEP.GloftANHP",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Gameloft game",
+        "fr": "Jeu Gameloft"
+      },
+      "description": {
+        "en": "Preinstalled game.",
+        "fr": "Jeu préinstallé."
+      }
+    },
+    {
+      "id": "com.vectorunit.purple.googleplay",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Beach Buggy Racing 2",
+        "fr": "Beach Buggy Racing 2"
+      },
+      "description": {
+        "en": "Preinstalled game.",
+        "fr": "Jeu préinstallé."
+      }
+    },
+    {
+      "id": "com.joxdev.orbia",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Orbia",
+        "fr": "Orbia"
+      },
+      "description": {
+        "en": "Preinstalled game.",
+        "fr": "Jeu préinstallé."
+      }
+    },
+    {
+      "id": "com.yodo1.crossyroad",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Crossy Road",
+        "fr": "Crossy Road"
+      },
+      "description": {
+        "en": "Preinstalled game.",
+        "fr": "Jeu préinstallé."
+      }
+    },
+    {
+      "id": "com.secretexit.turbodismount",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Turbo Dismount",
+        "fr": "Turbo Dismount"
+      },
+      "description": {
+        "en": "Preinstalled game.",
+        "fr": "Jeu préinstallé."
+      }
+    },
+    {
+      "id": "com.fgol.HungrySharkEvolution",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hungry Shark Evolution",
+        "fr": "Hungry Shark Evolution"
+      },
+      "description": {
+        "en": "Preinstalled game.",
+        "fr": "Jeu préinstallé."
+      }
+    },
+    {
+      "id": "com.pomelogames.MarsGame",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Mars: Mars",
+        "fr": "Mars: Mars"
+      },
+      "description": {
+        "en": "Preinstalled game.",
+        "fr": "Jeu préinstallé."
+      }
+    },
+    {
+      "id": "com.doodle.turboracing3d",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Turbo Racing 3D",
+        "fr": "Turbo Racing 3D"
+      },
+      "description": {
+        "en": "Preinstalled game.",
+        "fr": "Jeu préinstallé."
+      }
+    },
+    {
+      "id": "com.tcl.gamecenter",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "TCL game center",
+        "fr": "Centre de jeux TCL"
+      },
+      "description": {
+        "en": "Preinstalled game.",
+        "fr": "Jeu préinstallé."
+      }
+    },
+    {
+      "id": "com.itwgame.mota.nearme.gamecenter",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Preinstalled game center",
+        "fr": "Centre de jeux préinstallé"
+      },
+      "description": {
+        "en": "Preinstalled game.",
+        "fr": "Jeu préinstallé."
+      }
+    },
+    {
+      "id": "com.coocaa.app_browser",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Coocaa browser",
+        "fr": "Navigateur Coocaa"
+      },
+      "description": {
+        "en": "Web browser added by the maker.",
+        "fr": "Navigateur web ajouté par le fabricant."
+      }
+    },
+    {
+      "id": "com.vewd.core.browser",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Vewd browser",
+        "fr": "Navigateur Vewd"
+      },
+      "description": {
+        "en": "Web browser added by the maker.",
+        "fr": "Navigateur web ajouté par le fabricant."
+      }
+    },
+    {
+      "id": "com.android.browser",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Old Android browser",
+        "fr": "Ancien navigateur Android"
+      },
+      "description": {
+        "en": "Web browser added by the maker.",
+        "fr": "Navigateur web ajouté par le fabricant."
+      }
+    },
+    {
+      "id": "com.emotn.browser",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Emotn browser",
+        "fr": "Navigateur Emotn"
+      },
+      "description": {
+        "en": "Web browser added by the maker.",
+        "fr": "Navigateur web ajouté par le fabricant."
+      }
+    },
+    {
+      "id": "com.internet.tvbrowser",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "TV browser",
+        "fr": "Navigateur TV"
+      },
+      "description": {
+        "en": "Web browser added by the maker.",
+        "fr": "Navigateur web ajouté par le fabricant."
+      }
+    },
+    {
+      "id": "com.qjy.browser",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Preinstalled web browser",
+        "fr": "Navigateur web préinstallé"
+      },
+      "description": {
+        "en": "Web browser added by the maker.",
+        "fr": "Navigateur web ajouté par le fabricant."
+      }
+    },
+    {
+      "id": "com.jio.web.androidtv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "JioPages",
+        "fr": "JioPages"
+      },
+      "description": {
+        "en": "Web browser added by the maker.",
+        "fr": "Navigateur web ajouté par le fabricant."
+      }
+    },
+    {
+      "id": "com.seraphic.browser",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hisense browser",
+        "fr": "Navigateur Hisense"
+      },
+      "description": {
+        "en": "Web browser added by the maker.",
+        "fr": "Navigateur web ajouté par le fabricant."
+      }
+    },
+    {
+      "id": "com.opera.sdk.example",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Opera TV browser",
+        "fr": "Navigateur Opera TV"
+      },
+      "description": {
+        "en": "Web browser added by the maker.",
+        "fr": "Navigateur web ajouté par le fabricant."
+      }
+    },
+    {
+      "id": "com.sony.dtv.networkapp.wifidirect",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Sony screen mirroring",
+        "fr": "Recopie d'écran Sony"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.xiaomi.wfdsinkhelperservice",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Xiaomi Miracast helper",
+        "fr": "Assistant Miracast Xiaomi"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "screnmirroring.com",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Screen mirroring (Miracast)",
+        "fr": "Recopie d'écran (Miracast)"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.homwee.multiscreenshare",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Homwee screen mirroring",
+        "fr": "Recopie d'écran Homwee"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.homwee.mmp.screenshare",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Homwee screen sharing",
+        "fr": "Partage d'écran Homwee"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.creative.fastscreen.tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "FastCast",
+        "fr": "FastCast"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.softwinner.miracastReceiver",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Miracast receiver (Allwinner)",
+        "fr": "Récepteur Miracast (Allwinner)"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.apps.scast",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "SCast",
+        "fr": "SCast"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.ionitech.airscreen",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "AirScreen",
+        "fr": "AirScreen"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.apowersoft.mirror.tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "ApowerMirror",
+        "fr": "ApowerMirror"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.droidlogic.miracast",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Miracast receiver (Amlogic)",
+        "fr": "Récepteur Miracast (Amlogic)"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.android.toofifi",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Toofifi cast hub",
+        "fr": "Centre de diffusion Toofifi"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.instantbits.cast.receiver",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Web Video Cast",
+        "fr": "Web Video Cast"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.mphotool.dlna",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "DLNA receiver",
+        "fr": "Récepteur DLNA"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.heytap.optvmiracastservice",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "OnePlus Miracast",
+        "fr": "OnePlus Miracast"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.xiaomi.miplay",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Xiaomi MiPlay",
+        "fr": "Xiaomi MiPlay"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.waxrain.airplaydmr",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "AirPin",
+        "fr": "AirPin"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.htc.samescreen",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "HTC screen sharing",
+        "fr": "Partage d'écran HTC"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.ecloud.eairplay",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "EShare AirPlay",
+        "fr": "EShare AirPlay"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.ecloud.eshare.server",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "EShare",
+        "fr": "EShare"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.realtek.miracast",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Cast2Display (Realtek)",
+        "fr": "Cast2Display (Realtek)"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.vt.tv.dlna",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "DLNA player (Vestel/Hisense)",
+        "fr": "Lecteur DLNA (Hisense)"
+      },
+      "description": {
+        "en": "Receives the screen of a phone or computer.",
+        "fr": "Reçoit l'écran d'un téléphone ou d'un ordinateur."
+      },
+      "warning": {
+        "en": "Screen mirroring from phones stops. Google Cast is separate and keeps working.",
+        "fr": "La recopie d'écran depuis un téléphone s'arrête. Google Cast est séparé et continue de fonctionner."
+      }
+    },
+    {
+      "id": "com.tcl.airplay2",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "AirPlay (TCL)",
+        "fr": "AirPlay (TCL)"
+      },
+      "description": {
+        "en": "Lets an iPhone, iPad or Mac show things on the TV with AirPlay.",
+        "fr": "Permet à un iPhone, un iPad ou un Mac d'afficher du contenu sur le téléviseur avec AirPlay."
+      },
+      "warning": {
+        "en": "AirPlay stops working.",
+        "fr": "AirPlay ne fonctionne plus."
+      }
+    },
+    {
+      "id": "com.mediatek.AirplayAPK",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "AirPlay (MediaTek)",
+        "fr": "AirPlay (MediaTek)"
+      },
+      "description": {
+        "en": "Lets an iPhone, iPad or Mac show things on the TV with AirPlay.",
+        "fr": "Permet à un iPhone, un iPad ou un Mac d'afficher du contenu sur le téléviseur avec AirPlay."
+      },
+      "warning": {
+        "en": "AirPlay stops working.",
+        "fr": "AirPlay ne fonctionne plus."
+      }
+    },
+    {
+      "id": "com.mediatek.airplaydaemon",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "AirPlay service (MediaTek)",
+        "fr": "Service AirPlay (MediaTek)"
+      },
+      "description": {
+        "en": "Lets an iPhone, iPad or Mac show things on the TV with AirPlay.",
+        "fr": "Permet à un iPhone, un iPad ou un Mac d'afficher du contenu sur le téléviseur avec AirPlay."
+      },
+      "warning": {
+        "en": "AirPlay stops working.",
+        "fr": "AirPlay ne fonctionne plus."
+      }
+    },
+    {
+      "id": "com.sony.dtv.airplayapp",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "AirPlay (Sony)",
+        "fr": "AirPlay (Sony)"
+      },
+      "description": {
+        "en": "Lets an iPhone, iPad or Mac show things on the TV with AirPlay.",
+        "fr": "Permet à un iPhone, un iPad ou un Mac d'afficher du contenu sur le téléviseur avec AirPlay."
+      },
+      "warning": {
+        "en": "AirPlay stops working.",
+        "fr": "AirPlay ne fonctionne plus."
+      }
+    },
+    {
+      "id": "com.apple.airplay.amazon.airplay",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "AirPlay (Fire TV)",
+        "fr": "AirPlay (Fire TV)"
+      },
+      "description": {
+        "en": "Lets an iPhone, iPad or Mac show things on the TV with AirPlay.",
+        "fr": "Permet à un iPhone, un iPad ou un Mac d'afficher du contenu sur le téléviseur avec AirPlay."
+      },
+      "warning": {
+        "en": "AirPlay stops working.",
+        "fr": "AirPlay ne fonctionne plus."
+      }
+    },
+    {
+      "id": "com.xiaomi.mitv.karaoke.service",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Xiaomi karaoke",
+        "fr": "Karaoké Xiaomi"
+      },
+      "description": {
+        "en": "Karaoke and its microphone.",
+        "fr": "Le karaoké et son micro."
+      }
+    },
+    {
+      "id": "com.realtek.karaoke.userguide",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Karaoke guide",
+        "fr": "Guide du karaoké"
+      },
+      "description": {
+        "en": "Karaoke and its microphone.",
+        "fr": "Le karaoké et son micro."
+      }
+    },
+    {
+      "id": "com.realtek.kara",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Realtek karaoke",
+        "fr": "Karaoké Realtek"
+      },
+      "description": {
+        "en": "Karaoke and its microphone.",
+        "fr": "Le karaoké et son micro."
+      }
+    },
+    {
+      "id": "com.audiocn.karaoke.global.micmanager",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Karaoke microphone (global)",
+        "fr": "Micro karaoké (international)"
+      },
+      "description": {
+        "en": "Karaoke and its microphone.",
+        "fr": "Le karaoké et son micro."
+      }
+    },
+    {
+      "id": "com.audiocn.karaoke.micmanager",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Karaoke microphone",
+        "fr": "Micro karaoké"
+      },
+      "description": {
+        "en": "Karaoke and its microphone.",
+        "fr": "Le karaoké et son micro."
+      }
+    },
+    {
+      "id": "com.bajintech.karaok",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Karaoke app",
+        "fr": "Application de karaoké"
+      },
+      "description": {
+        "en": "Karaoke and its microphone.",
+        "fr": "Le karaoké et son micro."
+      }
+    },
+    {
+      "id": "com.tcl.audioplayer",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "TCL music player",
+        "fr": "Lecteur de musique TCL"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.tcl.imageplayer",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "TCL photo viewer",
+        "fr": "Visionneuse de photos TCL"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.tcl.videoplayer",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "TCL video player",
+        "fr": "Lecteur vidéo TCL"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.android.music",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Android music player",
+        "fr": "Lecteur de musique Android"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.apps.usbmediaplayer",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "USB media player",
+        "fr": "Lecteur USB"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.mediatek.wwtv.mediaplayer",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "MediaTek media player",
+        "fr": "Lecteur multimédia MediaTek"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.rtk.mediabrowser",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Realtek media browser",
+        "fr": "Navigateur multimédia Realtek"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "org.videolan.vlc",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "VLC",
+        "fr": "VLC"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.homwee.mmp.fileexplorer",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Homwee media player",
+        "fr": "Lecteur multimédia Homwee"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.homwee.mmp.imageplayer",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Homwee photo viewer",
+        "fr": "Visionneuse de photos Homwee"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.sony.dtv.osat.album",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Sony photo viewer",
+        "fr": "Album photo Sony"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.sony.dtv.osat.video",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Sony video player",
+        "fr": "Lecteur vidéo Sony"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.tianci.localmedia",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Skyworth media player",
+        "fr": "Lecteur multimédia Skyworth"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.vt.tv.mediacenter",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Media center (Hisense)",
+        "fr": "Centre multimédia (Hisense)"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.jamdeo.tv.mediacenter",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hisense media center",
+        "fr": "Centre multimédia Hisense"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.softwinner.TvdVideo",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Allwinner video player",
+        "fr": "Lecteur vidéo Allwinner"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.mxtech.videoplayer.ad",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "MX Player",
+        "fr": "MX Player"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.heytap.tv.gallery3d",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "OnePlus gallery",
+        "fr": "Galerie OnePlus"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.hisilicon.dlna.dmp",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "DLNA player (HiSilicon)",
+        "fr": "Lecteur DLNA (HiSilicon)"
+      },
+      "description": {
+        "en": "Plays files from a USB drive or the home network.",
+        "fr": "Lit les fichiers d'une clé USB ou du réseau de la maison."
+      },
+      "warning": {
+        "en": "Turn off only if you use another player, such as VLC.",
+        "fr": "À désactiver seulement si vous utilisez un autre lecteur, comme VLC."
+      }
+    },
+    {
+      "id": "com.alphainventor.filemanager",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "File Manager +",
+        "fr": "Gestionnaire de fichiers +"
+      },
+      "description": {
+        "en": "Browses files on the TV and USB drives.",
+        "fr": "Parcourt les fichiers du téléviseur et des clés USB."
+      },
+      "warning": {
+        "en": "Turn off only if you use another file manager.",
+        "fr": "À désactiver seulement si vous utilisez un autre gestionnaire de fichiers."
+      }
+    },
+    {
+      "id": "com.mobisystems.fileman",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "File Commander",
+        "fr": "File Commander"
+      },
+      "description": {
+        "en": "Browses files on the TV and USB drives.",
+        "fr": "Parcourt les fichiers du téléviseur et des clés USB."
+      },
+      "warning": {
+        "en": "Turn off only if you use another file manager.",
+        "fr": "À désactiver seulement si vous utilisez un autre gestionnaire de fichiers."
+      }
+    },
+    {
+      "id": "com.softwinner.TvdFileManager",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Allwinner file manager",
+        "fr": "Gestionnaire de fichiers Allwinner"
+      },
+      "description": {
+        "en": "Browses files on the TV and USB drives.",
+        "fr": "Parcourt les fichiers du téléviseur et des clés USB."
+      },
+      "warning": {
+        "en": "Turn off only if you use another file manager.",
+        "fr": "À désactiver seulement si vous utilisez un autre gestionnaire de fichiers."
+      }
+    },
+    {
+      "id": "com.heytap.tv.filebrowser",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "OnePlus file manager",
+        "fr": "Gestionnaire de fichiers OnePlus"
+      },
+      "description": {
+        "en": "Browses files on the TV and USB drives.",
+        "fr": "Parcourt les fichiers du téléviseur et des clés USB."
+      },
+      "warning": {
+        "en": "Turn off only if you use another file manager.",
+        "fr": "À désactiver seulement si vous utilisez un autre gestionnaire de fichiers."
+      }
+    },
+    {
+      "id": "com.cxinventor.file.explorer",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Cx File Explorer",
+        "fr": "Cx File Explorer"
+      },
+      "description": {
+        "en": "Browses files on the TV and USB drives.",
+        "fr": "Parcourt les fichiers du téléviseur et des clés USB."
+      },
+      "warning": {
+        "en": "Turn off only if you use another file manager.",
+        "fr": "À désactiver seulement si vous utilisez un autre gestionnaire de fichiers."
+      }
+    },
+    {
+      "id": "com.sdt.producttest",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Skyworth factory test",
+        "fr": "Test d'usine Skyworth"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.xgimi.atvwifiverify",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "XGIMI Wi-Fi factory test",
+        "fr": "Test Wi-Fi d'usine XGIMI"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.oem.qa",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Box factory test",
+        "fr": "Test d'usine du boîtier"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.hisense.autotest",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Hisense factory test",
+        "fr": "Test d'usine Hisense"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.at.factory.factorymanager",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "HKC factory test",
+        "fr": "Test d'usine HKC"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.at.factory.androidtvaidlservice",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "HKC factory test service",
+        "fr": "Service de test d'usine HKC"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.mediatek.testpq",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "MediaTek picture test",
+        "fr": "Test d'image MediaTek"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.utsmta.app",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "USB factory test",
+        "fr": "Test d'usine USB"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.softwinner.agingdragonbox",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Allwinner burn-in test",
+        "fr": "Test de rodage Allwinner"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.softwinner.dragonbox",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Allwinner factory test",
+        "fr": "Test d'usine Allwinner"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.softwinner.dragonatt",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Allwinner factory tool",
+        "fr": "Outil d'usine Allwinner"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.nes.dvb.playtest",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "TV reception factory test",
+        "fr": "Test d'usine de la réception TV"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.cvte.tv.at",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "CVTE factory test",
+        "fr": "Test d'usine CVTE"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.htc.hyk_test",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Projector factory test",
+        "fr": "Test d'usine du projecteur"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.nvidia.factorysyschecker",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "NVIDIA factory check",
+        "fr": "Vérification d'usine NVIDIA"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.nvidia.inputviewer",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "NVIDIA input test",
+        "fr": "Test des entrées NVIDIA"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.realtek.factorytools",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Realtek factory tools",
+        "fr": "Outils d'usine Realtek"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.duokan.factorytest",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Xiaomi factory test",
+        "fr": "Test d'usine Xiaomi"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.skyworth.testtime",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Skyworth test timer",
+        "fr": "Minuterie de test Skyworth"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.stm",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "STM feature test",
+        "fr": "Test de fonctions STM"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.stm.factorytest",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "STM factory test",
+        "fr": "Test d'usine STM"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.cvte.factory.at",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "CVTE automatic test",
+        "fr": "Test automatique CVTE"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.konka.factory.at",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Konka factory test",
+        "fr": "Test d'usine Konka"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.gaochuang.factory.at",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Gaochuang factory test",
+        "fr": "Test d'usine Gaochuang"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.cvte.tv.hkcfac",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "HKC factory automatic test",
+        "fr": "Test automatique d'usine HKC"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.dangs.factorytest",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Dangbei factory test",
+        "fr": "Test d'usine Dangbei"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.iflytek.mictest",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Microphone factory test",
+        "fr": "Test d'usine du micro"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "com.ktc.serialport",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "KTC factory serial tool",
+        "fr": "Outil série d'usine KTC"
+      },
+      "description": {
+        "en": "Test tool used at the factory. Not used once the TV is sold.",
+        "fr": "Outil de test utilisé en usine. Inutile une fois le téléviseur vendu."
+      }
+    },
+    {
+      "id": "mediatek.factorymenu.ui",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "MediaTek factory menu",
+        "fr": "Menu d'usine MediaTek"
+      },
+      "description": {
+        "en": "Hidden service menu for the factory and repair shops.",
+        "fr": "Menu de service caché pour l'usine et les réparateurs."
+      },
+      "warning": {
+        "en": "A repair shop may need it. It can hold picture settings on a few models.",
+        "fr": "Un réparateur peut en avoir besoin. Il contient des réglages d'image sur quelques modèles."
+      }
+    },
+    {
+      "id": "com.vt.factory",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Hisense factory menu",
+        "fr": "Menu d'usine Hisense"
+      },
+      "description": {
+        "en": "Hidden service menu for the factory and repair shops.",
+        "fr": "Menu de service caché pour l'usine et les réparateurs."
+      },
+      "warning": {
+        "en": "A repair shop may need it. It can hold picture settings on a few models.",
+        "fr": "Un réparateur peut en avoir besoin. Il contient des réglages d'image sur quelques modèles."
+      }
+    },
+    {
+      "id": "com.xgimi.minitvfactory",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "XGIMI factory menu",
+        "fr": "Menu d'usine XGIMI"
+      },
+      "description": {
+        "en": "Hidden service menu for the factory and repair shops.",
+        "fr": "Menu de service caché pour l'usine et les réparateurs."
+      },
+      "warning": {
+        "en": "A repair shop may need it. It can hold picture settings on a few models.",
+        "fr": "Un réparateur peut en avoir besoin. Il contient des réglages d'image sur quelques modèles."
+      }
+    },
+    {
+      "id": "com.smartdevice.factory",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Skyworth factory service",
+        "fr": "Service d'usine Skyworth"
+      },
+      "description": {
+        "en": "Hidden service menu for the factory and repair shops.",
+        "fr": "Menu de service caché pour l'usine et les réparateurs."
+      },
+      "warning": {
+        "en": "A repair shop may need it. It can hold picture settings on a few models.",
+        "fr": "Un réparateur peut en avoir besoin. Il contient des réglages d'image sur quelques modèles."
+      }
+    },
+    {
+      "id": "com.ktc.tv.factory",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "KTC factory service",
+        "fr": "Service d'usine KTC"
+      },
+      "description": {
+        "en": "Hidden service menu for the factory and repair shops.",
+        "fr": "Menu de service caché pour l'usine et les réparateurs."
+      },
+      "warning": {
+        "en": "A repair shop may need it. It can hold picture settings on a few models.",
+        "fr": "Un réparateur peut en avoir besoin. Il contient des réglages d'image sur quelques modèles."
+      }
+    },
+    {
+      "id": "ktc.factorymenu.ui",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "KTC factory menu",
+        "fr": "Menu d'usine KTC"
+      },
+      "description": {
+        "en": "Hidden service menu for the factory and repair shops.",
+        "fr": "Menu de service caché pour l'usine et les réparateurs."
+      },
+      "warning": {
+        "en": "A repair shop may need it. It can hold picture settings on a few models.",
+        "fr": "Un réparateur peut en avoir besoin. Il contient des réglages d'image sur quelques modèles."
+      }
+    },
+    {
+      "id": "com.cvte.tv.fac.menu",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "CVTE factory menu",
+        "fr": "Menu d'usine CVTE"
+      },
+      "description": {
+        "en": "Hidden service menu for the factory and repair shops.",
+        "fr": "Menu de service caché pour l'usine et les réparateurs."
+      },
+      "warning": {
+        "en": "A repair shop may need it. It can hold picture settings on a few models.",
+        "fr": "Un réparateur peut en avoir besoin. Il contient des réglages d'image sur quelques modèles."
+      }
+    },
+    {
+      "id": "kgzn.factorymenu.ui",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "KGZN factory menu",
+        "fr": "Menu d'usine KGZN"
+      },
+      "description": {
+        "en": "Hidden service menu for the factory and repair shops.",
+        "fr": "Menu de service caché pour l'usine et les réparateurs."
+      },
+      "warning": {
+        "en": "A repair shop may need it. It can hold picture settings on a few models.",
+        "fr": "Un réparateur peut en avoir besoin. Il contient des réglages d'image sur quelques modèles."
+      }
+    },
+    {
+      "id": "tpv.factorymenu.ui",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "TPV factory menu",
+        "fr": "Menu d'usine TPV"
+      },
+      "description": {
+        "en": "Hidden service menu for the factory and repair shops.",
+        "fr": "Menu de service caché pour l'usine et les réparateurs."
+      },
+      "warning": {
+        "en": "A repair shop may need it. It can hold picture settings on a few models.",
+        "fr": "Un réparateur peut en avoir besoin. Il contient des réglages d'image sur quelques modèles."
+      }
+    },
+    {
+      "id": "com.mediatek.tv.factory",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "MediaTek TV diagnostics",
+        "fr": "Diagnostic TV MediaTek"
+      },
+      "description": {
+        "en": "Hidden service menu for the factory and repair shops.",
+        "fr": "Menu de service caché pour l'usine et les réparateurs."
+      },
+      "warning": {
+        "en": "A repair shop may need it. It can hold picture settings on a few models.",
+        "fr": "Un réparateur peut en avoir besoin. Il contient des réglages d'image sur quelques modèles."
+      }
+    },
+    {
+      "id": "com.nvidia.stats",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "NVIDIA usage statistics",
+        "fr": "Statistiques d'utilisation NVIDIA"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.nvidia.feedback",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "NVIDIA feedback",
+        "fr": "Commentaires NVIDIA"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.nvidia.diagtools",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "NVIDIA log collector",
+        "fr": "Collecte de journaux NVIDIA"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.xiaomi.tvqs.overseas.y24",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Xiaomi quality statistics",
+        "fr": "Statistiques de qualité Xiaomi"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "tv.alphonso.alphonso_eula",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Alphonso ad tracking",
+        "fr": "Pistage publicitaire Alphonso"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "ru.sberdevices.survey",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Sber surveys",
+        "fr": "Sondages Sber"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "ru.sberdevices.bugreporter",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Sber bug reporter",
+        "fr": "Signalement de bugs Sber"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.tcl.tvhealthcheck",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "TCL diagnostics upload",
+        "fr": "Envoi de diagnostics TCL"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.xiaomi.mitv.csi",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Xiaomi satisfaction survey",
+        "fr": "Sondage de satisfaction Xiaomi"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.heytap.tv.remotediagnosing",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "OnePlus remote diagnostics",
+        "fr": "Diagnostic à distance OnePlus"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.mstar.netflixobserver",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Netflix usage measurement",
+        "fr": "Mesure d'utilisation de Netflix"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.sdt.deviceinfo",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Skyworth device reporter",
+        "fr": "Rapport d'appareil Skyworth"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.nes.bugreportsender",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "NES bug reports",
+        "fr": "Rapports de bugs NES"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.nes.tvbugtracker",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "NES bug tracker",
+        "fr": "Suivi de bugs NES"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.sony.dtv.duid.generator",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Sony device ID generator",
+        "fr": "Générateur d'identifiant Sony"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.sharplabs.dmt.aas.analyticsservice",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Sharp analytics",
+        "fr": "Statistiques Sharp"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.haier.activeuser",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Haier usage upload",
+        "fr": "Envoi d'utilisation Haier"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.htc.eventuploadservice",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Projector usage upload",
+        "fr": "Envoi d'utilisation du projecteur"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.yandex.android.advid",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Yandex advertising ID",
+        "fr": "Identifiant publicitaire Yandex"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "timvision.telemetry",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "TIMVISION telemetry",
+        "fr": "Télémétrie TIMVISION"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.softwinner.awlogsettings",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Allwinner log capture",
+        "fr": "Capture de journaux Allwinner"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "fr.freebox.fbxstats",
+      "group": "telemetry",
+      "recommended": false,
+      "name": {
+        "en": "Freebox usage statistics",
+        "fr": "Statistiques d'utilisation Freebox"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.tongji.cesu",
+      "group": "telemetry",
+      "recommended": false,
+      "name": {
+        "en": "Usage statistics agent",
+        "fr": "Agent de statistiques"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.verizon.tv.ams",
+      "group": "telemetry",
+      "recommended": false,
+      "name": {
+        "en": "Verizon event recorder",
+        "fr": "Enregistreur d'événements Verizon"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.skyworth.device",
+      "group": "telemetry",
+      "recommended": false,
+      "name": {
+        "en": "Skyworth device and location report",
+        "fr": "Rapport d'appareil et de position Skyworth"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.hisense.prism",
+      "group": "telemetry",
+      "recommended": false,
+      "name": {
+        "en": "Hisense viewing analytics",
+        "fr": "Statistiques de visionnage Hisense"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "net.oneplus.odm",
+      "group": "telemetry",
+      "recommended": false,
+      "name": {
+        "en": "OnePlus analytics",
+        "fr": "Statistiques OnePlus"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.sony.dtv.lastaccess",
+      "group": "telemetry",
+      "recommended": false,
+      "name": {
+        "en": "Sony usage agent",
+        "fr": "Agent d'utilisation Sony"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.sony.dtv.sonyloglevelsettingvnd",
+      "group": "telemetry",
+      "recommended": true,
+      "name": {
+        "en": "Sony log level service",
+        "fr": "Service de journaux Sony"
+      },
+      "description": {
+        "en": "Collects how the TV is used, or its logs, and sends them to the maker.",
+        "fr": "Collecte l'utilisation du téléviseur, ou ses journaux, et les envoie au fabricant."
+      }
+    },
+    {
+      "id": "com.google.android.ext.adservices.api",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Google ad services",
+        "fr": "Services publicitaires Google"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.google.android.adservices.api",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Google ad services",
+        "fr": "Services publicitaires Google"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.android.ext.adservices.api",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Android ad services",
+        "fr": "Services publicitaires Android"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.google.android.ondevicepersonalization.services",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Ad personalisation",
+        "fr": "Personnalisation des publicités"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.google.android.federatedcompute",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Ad measurement on the device",
+        "fr": "Mesure publicitaire sur l'appareil"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.cvte.wonder.cloud.service",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "CVTE ad service",
+        "fr": "Service publicitaire CVTE"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.cvte.gaia.ad.service",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "CVTE ad service",
+        "fr": "Service publicitaire CVTE"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.apps.mk.wd",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Hidden ad clicker",
+        "fr": "Cliqueur de publicités caché"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.xgimi.adservice",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "XGIMI ad service",
+        "fr": "Service publicitaire XGIMI"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.benq.notification",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "BenQ promotions",
+        "fr": "Promotions BenQ"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.sony.dtv.sonyshelf",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "Sony recommendation row",
+        "fr": "Rangée de recommandations Sony"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      },
+      "warning": {
+        "en": "On some TVs it also supplies the Inputs and Wi-Fi buttons of the home screen.",
+        "fr": "Sur certains téléviseurs, il fournit aussi les boutons Entrées et Wi-Fi de l'écran d'accueil."
+      }
+    },
+    {
+      "id": "com.sony.dtv.irbrecommendation",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Sony recommendations",
+        "fr": "Recommandations Sony"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.sony.dtv.woprecommendation",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Sony “What's on” suggestions",
+        "fr": "Suggestions Sony « En ce moment »"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.sony.dtv.indiametarecommendation",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Sony India recommendations",
+        "fr": "Recommandations Sony Inde"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.sony.dtv.bravialifehack",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Sony tips cards",
+        "fr": "Cartes de conseils Sony"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "co.sensara.tv.mitv",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Sensara sponsored TV guide",
+        "fr": "Guide TV sponsorisé Sensara"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.sdt.customization",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "Skyworth home rows",
+        "fr": "Rangées d'accueil Skyworth"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      },
+      "warning": {
+        "en": "On some TVs it also supplies the Inputs and Wi-Fi buttons of the home screen.",
+        "fr": "Sur certains téléviseurs, il fournit aussi les boutons Entrées et Wi-Fi de l'écran d'accueil."
+      }
+    },
+    {
+      "id": "com.mediatek.wwtv.tvrecommendation",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "MediaTek recommendations",
+        "fr": "Recommandations MediaTek"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.nvidia.factorybundling",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "NVIDIA accessory offers",
+        "fr": "Offres d'accessoires NVIDIA"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.nvidia.shield.welcome",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "NVIDIA welcome promotion",
+        "fr": "Promotion de bienvenue NVIDIA"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.nvidia.shield.registration",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "NVIDIA product registration",
+        "fr": "Enregistrement du produit NVIDIA"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.smartdevice.speedchannels",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Skyworth recommended channels",
+        "fr": "Chaînes recommandées Skyworth"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "ru.sberdevices.smarthome.promo",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Sber smart home promotion",
+        "fr": "Promotion maison connectée Sber"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.jd.smartservicetwo",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "JD shopping service",
+        "fr": "Service d'achat JD"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.tcl.tshop",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "TCL shop",
+        "fr": "Boutique TCL"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.pptv.tvbuy",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "PPTV shopping",
+        "fr": "Achats PPTV"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.dstv.ad1",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "DStv ad app",
+        "fr": "Application publicitaire DStv"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.zeasn.deviceportal.asdprovider.skyworth_hisi352",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "Zeasn ad service",
+        "fr": "Service publicitaire Zeasn"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.grundig.tv.channel",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "Grundig Channel",
+        "fr": "Chaîne Grundig"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.beko.tv.channel",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "Beko Channel",
+        "fr": "Chaîne Beko"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.arcelik.tvcarehub",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "Arçelik TV Care Hub",
+        "fr": "TV Care Hub Arçelik"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.fqcx.welcome",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "Full-screen promotion at start",
+        "fr": "Promotion plein écran au démarrage"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.amazon.csm.htmlruntime",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Amazon promotions viewer",
+        "fr": "Affichage des promotions Amazon"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "jp.sony.mybravia",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "My BRAVIA promotions",
+        "fr": "Promotions My BRAVIA"
+      },
+      "description": {
+        "en": "Shows or fetches ads, sponsored rows or promotions.",
+        "fr": "Affiche ou télécharge des publicités, des rangées sponsorisées ou des promotions."
+      }
+    },
+    {
+      "id": "com.haier.tv.downloadapk",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Haier silent installer",
+        "fr": "Installateur silencieux Haier"
+      },
+      "description": {
+        "en": "Installs apps in the background without asking.",
+        "fr": "Installe des applications en arrière-plan sans demander."
+      }
+    },
+    {
+      "id": "com.esaba.downloader",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "SABA background downloader",
+        "fr": "Téléchargeur en arrière-plan SABA"
+      },
+      "description": {
+        "en": "Installs apps in the background without asking.",
+        "fr": "Installe des applications en arrière-plan sans demander."
+      }
+    },
+    {
+      "id": "com.technicolor.app.ota",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "Technicolor partner app installer",
+        "fr": "Installateur d'applications partenaires Technicolor"
+      },
+      "description": {
+        "en": "Installs apps in the background without asking.",
+        "fr": "Installe des applications en arrière-plan sans demander."
+      }
+    },
+    {
+      "id": "com.sony.dtv.shopsettings",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Sony shop settings",
+        "fr": "Réglages magasin Sony"
+      },
+      "description": {
+        "en": "Demo mode for TVs on display in a shop.",
+        "fr": "Mode démo pour les téléviseurs exposés en magasin."
+      }
+    },
+    {
+      "id": "com.smartdevice.demonow",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Skyworth shop demo",
+        "fr": "Démo de magasin Skyworth"
+      },
+      "description": {
+        "en": "Demo mode for TVs on display in a shop.",
+        "fr": "Mode démo pour les téléviseurs exposés en magasin."
+      }
+    },
+    {
+      "id": "com.apps.esticker3",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Shop sticker overlay",
+        "fr": "Autocollant de magasin"
+      },
+      "description": {
+        "en": "Demo mode for TVs on display in a shop.",
+        "fr": "Mode démo pour les téléviseurs exposés en magasin."
+      }
+    },
+    {
+      "id": "com.gitvdemo.video",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "GITV demo reel",
+        "fr": "Vidéo de démo GITV"
+      },
+      "description": {
+        "en": "Demo mode for TVs on display in a shop.",
+        "fr": "Mode démo pour les téléviseurs exposés en magasin."
+      }
+    },
+    {
+      "id": "jp.co.sharp.av.android.storedemoapplication",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Sharp shop demo",
+        "fr": "Démo de magasin Sharp"
+      },
+      "description": {
+        "en": "Demo mode for TVs on display in a shop.",
+        "fr": "Mode démo pour les téléviseurs exposés en magasin."
+      }
+    },
+    {
+      "id": "jp.co.sharp.av.android.asia.epoplauncher",
+      "group": "ads",
+      "recommended": false,
+      "name": {
+        "en": "Sharp shop display",
+        "fr": "Affichage magasin Sharp"
+      },
+      "description": {
+        "en": "Demo mode for TVs on display in a shop.",
+        "fr": "Mode démo pour les téléviseurs exposés en magasin."
+      }
+    },
+    {
+      "id": "com.vt.tv.b2b",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Hisense hotel mode",
+        "fr": "Mode hôtel Hisense"
+      },
+      "description": {
+        "en": "Hotel and business mode.",
+        "fr": "Mode hôtel et entreprise."
+      },
+      "warning": {
+        "en": "Leave on if the TV belongs to a hotel or a company.",
+        "fr": "Laissez activé si le téléviseur appartient à un hôtel ou à une entreprise."
+      }
+    },
+    {
+      "id": "com.hisense.tv.b2b",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Hisense business mode",
+        "fr": "Mode entreprise Hisense"
+      },
+      "description": {
+        "en": "Hotel and business mode.",
+        "fr": "Mode hôtel et entreprise."
+      },
+      "warning": {
+        "en": "Leave on if the TV belongs to a hotel or a company.",
+        "fr": "Laissez activé si le téléviseur appartient à un hôtel ou à une entreprise."
+      }
+    },
+    {
+      "id": "com.hisense.hotelmode",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Hisense hotel mode (older)",
+        "fr": "Mode hôtel Hisense (ancien)"
+      },
+      "description": {
+        "en": "Hotel and business mode.",
+        "fr": "Mode hôtel et entreprise."
+      },
+      "warning": {
+        "en": "Leave on if the TV belongs to a hotel or a company.",
+        "fr": "Laissez activé si le téléviseur appartient à un hôtel ou à une entreprise."
+      }
+    },
+    {
+      "id": "com.panasonic.hotelmode",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Panasonic hotel mode",
+        "fr": "Mode hôtel Panasonic"
+      },
+      "description": {
+        "en": "Hotel and business mode.",
+        "fr": "Mode hôtel et entreprise."
+      },
+      "warning": {
+        "en": "Leave on if the TV belongs to a hotel or a company.",
+        "fr": "Laissez activé si le téléviseur appartient à un hôtel ou à une entreprise."
+      }
+    },
+    {
+      "id": "com.sony.dtv.b2b.deviceadminsettings",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Sony business administration",
+        "fr": "Administration entreprise Sony"
+      },
+      "description": {
+        "en": "Hotel and business mode.",
+        "fr": "Mode hôtel et entreprise."
+      },
+      "warning": {
+        "en": "Leave on if the TV belongs to a hotel or a company.",
+        "fr": "Laissez activé si le téléviseur appartient à un hôtel ou à une entreprise."
+      }
+    },
+    {
+      "id": "com.sony.dtv.b2b.adminpassword",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Sony business password",
+        "fr": "Mot de passe entreprise Sony"
+      },
+      "description": {
+        "en": "Hotel and business mode.",
+        "fr": "Mode hôtel et entreprise."
+      },
+      "warning": {
+        "en": "Leave on if the TV belongs to a hotel or a company.",
+        "fr": "Laissez activé si le téléviseur appartient à un hôtel ou à une entreprise."
+      }
+    },
+    {
+      "id": "com.meetingroom",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Meeting room mode",
+        "fr": "Mode salle de réunion"
+      },
+      "description": {
+        "en": "Hotel and business mode.",
+        "fr": "Mode hôtel et entreprise."
+      },
+      "warning": {
+        "en": "Leave on if the TV belongs to a hotel or a company.",
+        "fr": "Laissez activé si le téléviseur appartient à un hôtel ou à une entreprise."
+      }
+    },
+    {
+      "id": "com.vestel.tv.eib",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Vestel user guide",
+        "fr": "Guide d'utilisation Vestel"
+      },
+      "description": {
+        "en": "User guide stored on the TV. The same guide is on the maker's website.",
+        "fr": "Guide d'utilisation enregistré sur le téléviseur. Le même guide est sur le site du fabricant."
+      }
+    },
+    {
+      "id": "com.haier.emanual9603",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Haier user guide",
+        "fr": "Guide d'utilisation Haier"
+      },
+      "description": {
+        "en": "User guide stored on the TV. The same guide is on the maker's website.",
+        "fr": "Guide d'utilisation enregistré sur le téléviseur. Le même guide est sur le site du fabricant."
+      }
+    },
+    {
+      "id": "com.haier.emanual",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Haier user guide (older)",
+        "fr": "Guide d'utilisation Haier (ancien)"
+      },
+      "description": {
+        "en": "User guide stored on the TV. The same guide is on the maker's website.",
+        "fr": "Guide d'utilisation enregistré sur le téléviseur. Le même guide est sur le site du fabricant."
+      }
+    },
+    {
+      "id": "umc.com.emanual",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Sharp user guide",
+        "fr": "Guide d'utilisation Sharp"
+      },
+      "description": {
+        "en": "User guide stored on the TV. The same guide is on the maker's website.",
+        "fr": "Guide d'utilisation enregistré sur le téléviseur. Le même guide est sur le site du fabricant."
+      }
+    },
+    {
+      "id": "com.oneplus.tv.userguide",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "OnePlus user guide",
+        "fr": "Guide d'utilisation OnePlus"
+      },
+      "description": {
+        "en": "User guide stored on the TV. The same guide is on the maker's website.",
+        "fr": "Guide d'utilisation enregistré sur le téléviseur. Le même guide est sur le site du fabricant."
+      }
+    },
+    {
+      "id": "com.vt.tv.mobiledeviceconnectiontips",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Phone connection tips",
+        "fr": "Conseils de connexion du téléphone"
+      },
+      "description": {
+        "en": "User guide stored on the TV. The same guide is on the maker's website.",
+        "fr": "Guide d'utilisation enregistré sur le téléviseur. Le même guide est sur le site du fabricant."
+      }
+    },
+    {
+      "id": "com.cvte.ui.help.unit2k17",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "CVTE user guide",
+        "fr": "Guide d'utilisation CVTE"
+      },
+      "description": {
+        "en": "User guide stored on the TV. The same guide is on the maker's website.",
+        "fr": "Guide d'utilisation enregistré sur le téléviseur. Le même guide est sur le site du fabricant."
+      }
+    },
+    {
+      "id": "com.hx.usermanual",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "HX user guide",
+        "fr": "Guide d'utilisation HX"
+      },
+      "description": {
+        "en": "User guide stored on the TV. The same guide is on the maker's website.",
+        "fr": "Guide d'utilisation enregistré sur le téléviseur. Le même guide est sur le site du fabricant."
+      }
+    },
+    {
+      "id": "com.vt.alexa",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Alexa (Hisense, older)",
+        "fr": "Alexa (Hisense, ancien)"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.hisense.alexa",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Alexa (Hisense)",
+        "fr": "Alexa (Hisense)"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.homwee.alexacontrol",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Alexa (Homwee)",
+        "fr": "Alexa (Homwee)"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.xiaomi.amazon.alexa",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Alexa (Xiaomi)",
+        "fr": "Alexa (Xiaomi)"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.keylab.speech.view.vidaa",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "VIDAA voice screen",
+        "fr": "Écran vocal VIDAA"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.keylab.speech.core.vidaa",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "VIDAA voice service",
+        "fr": "Service vocal VIDAA"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.xiaomi.voicecontrol",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Xiaomi voice control",
+        "fr": "Commande vocale Xiaomi"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.xiaomi.wakeupservice",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Xiaomi wake word",
+        "fr": "Mot d'activation Xiaomi"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.hisense.tv.aivirtualassistant",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Hisense virtual assistant",
+        "fr": "Assistant virtuel Hisense"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.hisense.msvoicetome",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Hisense voice service",
+        "fr": "Service vocal Hisense"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.hispeech.ai.area",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "HiSpeech voice service",
+        "fr": "Service vocal HiSpeech"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.tcl.walleve",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "TCL voice engine",
+        "fr": "Moteur vocal TCL"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.heytap.speechassist.tv",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "OnePlus voice assistant",
+        "fr": "Assistant vocal OnePlus"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.iflytek.xiri",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "iFlytek voice assistant",
+        "fr": "Assistant vocal iFlytek"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.skyworth.aimanager",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Skyworth far-field microphone",
+        "fr": "Micro longue portée Skyworth"
+      },
+      "description": {
+        "en": "The maker's own voice assistant or microphone service.",
+        "fr": "L'assistant vocal ou le service de micro du fabricant."
+      },
+      "warning": {
+        "en": "The maker's voice commands stop. Google Assistant is separate.",
+        "fr": "Les commandes vocales du fabricant s'arrêtent. L'Assistant Google est séparé."
+      }
+    },
+    {
+      "id": "com.htc.screensaver",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Projector screensaver",
+        "fr": "Économiseur du projecteur"
+      },
+      "description": {
+        "en": "Screensaver added by the maker.",
+        "fr": "Économiseur d'écran ajouté par le fabricant."
+      },
+      "warning": {
+        "en": "If it is your screensaver now, choose another one first.",
+        "fr": "Si c'est votre économiseur actuel, choisissez-en d'abord un autre."
+      }
+    },
+    {
+      "id": "com.xgimi.atmosphere",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "XGIMI ambient screensaver",
+        "fr": "Économiseur d'ambiance XGIMI"
+      },
+      "description": {
+        "en": "Screensaver added by the maker.",
+        "fr": "Économiseur d'écran ajouté par le fabricant."
+      },
+      "warning": {
+        "en": "If it is your screensaver now, choose another one first.",
+        "fr": "Si c'est votre économiseur actuel, choisissez-en d'abord un autre."
+      }
+    },
+    {
+      "id": "com.xgimi.screensaver",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "XGIMI screensaver",
+        "fr": "Économiseur XGIMI"
+      },
+      "description": {
+        "en": "Screensaver added by the maker.",
+        "fr": "Économiseur d'écran ajouté par le fabricant."
+      },
+      "warning": {
+        "en": "If it is your screensaver now, choose another one first.",
+        "fr": "Si c'est votre économiseur actuel, choisissez-en d'abord un autre."
+      }
+    },
+    {
+      "id": "com.xiaomi.mitv.hyper.screensaver",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Xiaomi HyperOS screensaver",
+        "fr": "Économiseur Xiaomi HyperOS"
+      },
+      "description": {
+        "en": "Screensaver added by the maker.",
+        "fr": "Économiseur d'écran ajouté par le fabricant."
+      },
+      "warning": {
+        "en": "If it is your screensaver now, choose another one first.",
+        "fr": "Si c'est votre économiseur actuel, choisissez-en d'abord un autre."
+      }
+    },
+    {
+      "id": "com.jio.screensaver",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Jio screensaver",
+        "fr": "Économiseur Jio"
+      },
+      "description": {
+        "en": "Screensaver added by the maker.",
+        "fr": "Économiseur d'écran ajouté par le fabricant."
+      },
+      "warning": {
+        "en": "If it is your screensaver now, choose another one first.",
+        "fr": "Si c'est votre économiseur actuel, choisissez-en d'abord un autre."
+      }
+    },
+    {
+      "id": "com.android.dreams.phototable",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Photo table screensaver",
+        "fr": "Économiseur table de photos"
+      },
+      "description": {
+        "en": "Screensaver added by the maker.",
+        "fr": "Économiseur d'écran ajouté par le fabricant."
+      },
+      "warning": {
+        "en": "If it is your screensaver now, choose another one first.",
+        "fr": "Si c'est votre économiseur actuel, choisissez-en d'abord un autre."
+      }
+    },
+    {
+      "id": "com.android.dreams.web",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Web page screensaver",
+        "fr": "Économiseur page web"
+      },
+      "description": {
+        "en": "Screensaver added by the maker.",
+        "fr": "Économiseur d'écran ajouté par le fabricant."
+      },
+      "warning": {
+        "en": "If it is your screensaver now, choose another one first.",
+        "fr": "Si c'est votre économiseur actuel, choisissez-en d'abord un autre."
+      }
+    },
+    {
+      "id": "com.amazon.tv.ftvambient",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Fire TV Ambient Experience",
+        "fr": "Fire TV Ambient Experience"
+      },
+      "description": {
+        "en": "Screensaver added by the maker.",
+        "fr": "Économiseur d'écran ajouté par le fabricant."
+      },
+      "warning": {
+        "en": "If it is your screensaver now, choose another one first.",
+        "fr": "Si c'est votre économiseur actuel, choisissez-en d'abord un autre."
+      }
+    },
+    {
+      "id": "com.sony.dtv.mysony",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "My Sony",
+        "fr": "My Sony"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.sony.dtv.notificationcenter",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "BRAVIA notifications",
+        "fr": "Notifications BRAVIA"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.nvidia.tegrazone3",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "NVIDIA Games",
+        "fr": "NVIDIA Games"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.nvidia.shieldbeta",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "SHIELD beta programme",
+        "fr": "Programme bêta SHIELD"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.nvidia.shield.beta",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "SHIELD beta programme",
+        "fr": "Programme bêta SHIELD"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.tianci.appstore",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Coocaa app store",
+        "fr": "Boutique d'applications Coocaa"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.htc.storeos",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Projector app store",
+        "fr": "Boutique d'applications du projecteur"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "cm.aptoidetv.pt",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Aptoide TV",
+        "fr": "Aptoide TV"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "cm.aptoidetv.pt.cvt_platform7",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Aptoide TV (preinstalled)",
+        "fr": "Aptoide TV (préinstallé)"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.mipt.store",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Skyworth app store",
+        "fr": "Boutique d'applications Skyworth"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.coocaa.guide",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Coocaa guide",
+        "fr": "Guide Coocaa"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.coocaa.educate",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Coocaa education channel",
+        "fr": "Chaîne éducative Coocaa"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.coocaa.os.thememanager",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Coocaa themes",
+        "fr": "Thèmes Coocaa"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.coocaa.os.customerservice",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Coocaa customer service",
+        "fr": "Service client Coocaa"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.tianci.family.photograph",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Family photo album",
+        "fr": "Album photo familial"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.hisense.tv.familyalbum",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hisense family album",
+        "fr": "Album familial Hisense"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.hisense.tv.familycloud",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hisense family cloud",
+        "fr": "Nuage familial Hisense"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.hisense.familymessage",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hisense family messages",
+        "fr": "Messages familiaux Hisense"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.hisense.tv.videochat.social",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hisense video chat",
+        "fr": "Appel vidéo Hisense"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.hisense.smartimages",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hisense smart images",
+        "fr": "Images intelligentes Hisense"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.hisense.nas.pt",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hisense NAS browser",
+        "fr": "Explorateur NAS Hisense"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.hisense.nasservice",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hisense NAS service",
+        "fr": "Service NAS Hisense"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.hisense.tv.protector",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hisense cleaner",
+        "fr": "Nettoyeur Hisense"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.vidaa.oemtabcontentprovider",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "VIDAA home tab",
+        "fr": "Onglet d'accueil VIDAA"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.vision.aibook",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "AI picture book",
+        "fr": "Livre d'images IA"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.speech.enchatroom",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "English chat room",
+        "fr": "Salon de discussion en anglais"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.google.android.apps.tachyon",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Google Meet",
+        "fr": "Google Meet"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.mobisystems.office",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "MobiSystems Office",
+        "fr": "MobiSystems Office"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.accuweather.android",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "AccuWeather",
+        "fr": "AccuWeather"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.xiaomi.tweather",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Xiaomi weather",
+        "fr": "Météo Xiaomi"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.xiaomi.mitv.health",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Xiaomi Health",
+        "fr": "Santé Xiaomi"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.mitv.alarmcenter",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Xiaomi reminders",
+        "fr": "Rappels Xiaomi"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.xgimi.doubanfm",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "XGIMI music radio",
+        "fr": "Radio musicale XGIMI"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.xgimi.msgcenter",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "XGIMI message center",
+        "fr": "Centre de messages XGIMI"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.tcl.weixin",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "WeChat for TCL TV",
+        "fr": "WeChat pour téléviseur TCL"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.tcl.vod",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "TCL video store",
+        "fr": "Vidéothèque TCL"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.tcl.tclmusic",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "TCL Music",
+        "fr": "TCL Music"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.apps.networkspeed",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Speed test",
+        "fr": "Test de vitesse"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.apps.timeclock",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "World clock",
+        "fr": "Horloge mondiale"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.mk.tv.timeclock",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "On-screen clock",
+        "fr": "Horloge à l'écran"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.android.calculator2",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Calculator",
+        "fr": "Calculatrice"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.android.deskclock",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Android clock",
+        "fr": "Horloge Android"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.android.soundrecorder",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Sound recorder",
+        "fr": "Enregistreur sonore"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "org.droidtv.twittershare",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Philips Twitter sharing",
+        "fr": "Partage Twitter Philips"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "org.droidtv.dropboxprovider",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Dropbox for Philips TV",
+        "fr": "Dropbox pour téléviseur Philips"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.phorus.playfi.tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "DTS Play-Fi",
+        "fr": "DTS Play-Fi"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.phorus.playfi.softap",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "DTS Play-Fi speaker setup",
+        "fr": "Configuration d'enceintes DTS Play-Fi"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "io.mimi.tvapp",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Mimi sound personalisation",
+        "fr": "Personnalisation du son Mimi"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "io.mimi.sdk.service",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Mimi sound service",
+        "fr": "Service sonore Mimi"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.salute.star",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Sber smart home",
+        "fr": "Maison connectée Sber"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "ru.sberdevices.starkidsroom.prod",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Sber kids room",
+        "fr": "Chambre d'enfants Sber"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "ru.sberdevices.starlivetv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Sber online channels",
+        "fr": "Chaînes en ligne Sber"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.heytap.tv.imagewall",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "OnePlus image wall",
+        "fr": "Mur d'images OnePlus"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.heytap.tv.assistant.oneplus",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "OnePlus TV manager",
+        "fr": "Gestionnaire TV OnePlus"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.haier.uhome.uplustv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Haier U+ smart home",
+        "fr": "Maison connectée Haier U+"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "it.hon.service",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Haier hOn service",
+        "fr": "Service Haier hOn"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.skyworth.smarthome_tv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Skyworth smart home",
+        "fr": "Maison connectée Skyworth"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.sony.dtv.smarthomesettings",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Sony “Works with Alexa” setup",
+        "fr": "Configuration Sony « compatible Alexa »"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.valvesoftware.steamlink",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Steam Link",
+        "fr": "Steam Link"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.limelight",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Moonlight",
+        "fr": "Moonlight"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.yablio.sendfilestotv",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Send Files to TV",
+        "fr": "Send Files to TV"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.vt.tv.singlelisten",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Bluetooth music from a phone",
+        "fr": "Musique Bluetooth du téléphone"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "com.hisense.singlelisten",
+      "group": "apps",
+      "recommended": false,
+      "name": {
+        "en": "Hisense Bluetooth music",
+        "fr": "Musique Bluetooth Hisense"
+      },
+      "description": {
+        "en": "Maker's app you can do without if you don't use it.",
+        "fr": "Application du fabricant dont vous pouvez vous passer si vous ne l'utilisez pas."
+      }
+    },
+    {
+      "id": "org.droidtv.control4sddp",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Control4 discovery",
+        "fr": "Découverte Control4"
+      },
+      "description": {
+        "en": "Home automation link (Control4).",
+        "fr": "Lien domotique (Control4)."
+      },
+      "warning": {
+        "en": "Leave on if a Control4 system drives the TV.",
+        "fr": "Laissez activé si un système Control4 pilote le téléviseur."
+      }
+    },
+    {
+      "id": "org.droidtv.control4UcService",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Control4 service",
+        "fr": "Service Control4"
+      },
+      "description": {
+        "en": "Home automation link (Control4).",
+        "fr": "Lien domotique (Control4)."
+      },
+      "warning": {
+        "en": "Leave on if a Control4 system drives the TV.",
+        "fr": "Laissez activé si un système Control4 pilote le téléviseur."
+      }
+    },
+    {
+      "id": "org.droidtv.control4adapterservice",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Control4 adapter",
+        "fr": "Adaptateur Control4"
+      },
+      "description": {
+        "en": "Home automation link (Control4).",
+        "fr": "Lien domotique (Control4)."
+      },
+      "warning": {
+        "en": "Leave on if a Control4 system drives the TV.",
+        "fr": "Laissez activé si un système Control4 pilote le téléviseur."
+      }
+    },
+    {
+      "id": "org.droidtv.control4app",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Control4",
+        "fr": "Control4"
+      },
+      "description": {
+        "en": "Home automation link (Control4).",
+        "fr": "Lien domotique (Control4)."
+      },
+      "warning": {
+        "en": "Leave on if a Control4 system drives the TV.",
+        "fr": "Laissez activé si un système Control4 pilote le téléviseur."
+      }
+    },
+    {
+      "id": "tv.mopa.ginga",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Ginga interactive TV (Brazil)",
+        "fr": "TV interactive Ginga (Brésil)"
+      },
+      "description": {
+        "en": "Interactive TV from the broadcaster (red button, catch-up).",
+        "fr": "TV interactive du diffuseur (bouton rouge, rattrapage)."
+      },
+      "warning": {
+        "en": "Leave on if you use the red button or catch-up on live channels.",
+        "fr": "Laissez activé si vous utilisez le bouton rouge ou le rattrapage sur les chaînes en direct."
+      }
+    },
+    {
+      "id": "com.mirakulo.astrotv.service",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Ginga interactive TV",
+        "fr": "TV interactive Ginga"
+      },
+      "description": {
+        "en": "Interactive TV from the broadcaster (red button, catch-up).",
+        "fr": "TV interactive du diffuseur (bouton rouge, rattrapage)."
+      },
+      "warning": {
+        "en": "Leave on if you use the red button or catch-up on live channels.",
+        "fr": "Laissez activé si vous utilisez le bouton rouge ou le rattrapage sur les chaînes en direct."
+      }
+    },
+    {
+      "id": "org.obs.mhegservice",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "MHEG interactive TV (UK, Ireland)",
+        "fr": "TV interactive MHEG (Royaume-Uni, Irlande)"
+      },
+      "description": {
+        "en": "Interactive TV from the broadcaster (red button, catch-up).",
+        "fr": "TV interactive du diffuseur (bouton rouge, rattrapage)."
+      },
+      "warning": {
+        "en": "Leave on if you use the red button or catch-up on live channels.",
+        "fr": "Laissez activé si vous utilisez le bouton rouge ou le rattrapage sur les chaînes en direct."
+      }
+    },
+    {
+      "id": "com.mediatek.tv.freeviewplay",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Freeview Play (UK)",
+        "fr": "Freeview Play (Royaume-Uni)"
+      },
+      "description": {
+        "en": "Interactive TV from the broadcaster (red button, catch-up).",
+        "fr": "TV interactive du diffuseur (bouton rouge, rattrapage)."
+      },
+      "warning": {
+        "en": "Leave on if you use the red button or catch-up on live channels.",
+        "fr": "Laissez activé si vous utilisez le bouton rouge ou le rattrapage sur les chaînes en direct."
+      }
+    },
+    {
+      "id": "com.seraphic.hbbtv.app",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "HbbTV",
+        "fr": "HbbTV"
+      },
+      "description": {
+        "en": "Interactive TV from the broadcaster (red button, catch-up).",
+        "fr": "TV interactive du diffuseur (bouton rouge, rattrapage)."
+      },
+      "warning": {
+        "en": "Leave on if you use the red button or catch-up on live channels.",
+        "fr": "Laissez activé si vous utilisez le bouton rouge ou le rattrapage sur les chaînes en direct."
+      }
+    },
+    {
+      "id": "com.sony.dtv.hbbtvplayer",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "HbbTV player (Sony)",
+        "fr": "Lecteur HbbTV (Sony)"
+      },
+      "description": {
+        "en": "Interactive TV from the broadcaster (red button, catch-up).",
+        "fr": "TV interactive du diffuseur (bouton rouge, rattrapage)."
+      },
+      "warning": {
+        "en": "Leave on if you use the red button or catch-up on live channels.",
+        "fr": "Laissez activé si vous utilisez le bouton rouge ou le rattrapage sur les chaînes en direct."
+      }
+    },
+    {
+      "id": "com.google.android.apps.pixelmigrate",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Data transfer to a new phone",
+        "fr": "Transfert de données vers un nouveau téléphone"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.google.android.carriersetup",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Mobile carrier setup",
+        "fr": "Configuration de l'opérateur mobile"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.android.simappdialog",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "SIM card messages",
+        "fr": "Messages de la carte SIM"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.android.cellbroadcastreceiver",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Mobile network alerts",
+        "fr": "Alertes du réseau mobile"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.android.providers.blockednumber",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Blocked phone numbers",
+        "fr": "Numéros de téléphone bloqués"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.android.wallpapercropper",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Wallpaper cropper",
+        "fr": "Recadrage du fond d'écran"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.android.wallpaperpicker",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Wallpaper picker",
+        "fr": "Choix du fond d'écran"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.android.bookmarkprovider",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Old browser bookmarks",
+        "fr": "Favoris de l'ancien navigateur"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.android.traceur",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "System tracing",
+        "fr": "Traçage système"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.android.onetimeinitializer",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "One-time setup",
+        "fr": "Configuration unique"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.google.android.printservice.recommendation",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Printer app suggestions",
+        "fr": "Suggestions d'applications d'impression"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.google.android.apps.searchlite.overlay",
+      "group": "extras",
+      "recommended": true,
+      "name": {
+        "en": "Google Go search",
+        "fr": "Recherche Google Go"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.android.protips",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Android tips",
+        "fr": "Conseils Android"
+      },
+      "description": {
+        "en": "Piece of Android a TV doesn't need.",
+        "fr": "Élément d'Android dont un téléviseur n'a pas besoin."
+      }
+    },
+    {
+      "id": "com.google.android.inputmethod.japanese",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Japanese keyboard",
+        "fr": "Clavier japonais"
+      },
+      "description": {
+        "en": "Extra keyboard for another language.",
+        "fr": "Clavier supplémentaire pour une autre langue."
+      },
+      "warning": {
+        "en": "Leave on if you type in this language.",
+        "fr": "Laissez activé si vous écrivez dans cette langue."
+      }
+    },
+    {
+      "id": "com.google.android.inputmethod.korean",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Korean keyboard",
+        "fr": "Clavier coréen"
+      },
+      "description": {
+        "en": "Extra keyboard for another language.",
+        "fr": "Clavier supplémentaire pour une autre langue."
+      },
+      "warning": {
+        "en": "Leave on if you type in this language.",
+        "fr": "Laissez activé si vous écrivez dans cette langue."
+      }
+    },
+    {
+      "id": "com.google.android.apps.inputmethod.zhuyin",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Zhuyin keyboard",
+        "fr": "Clavier zhuyin"
+      },
+      "description": {
+        "en": "Extra keyboard for another language.",
+        "fr": "Clavier supplémentaire pour une autre langue."
+      },
+      "warning": {
+        "en": "Leave on if you type in this language.",
+        "fr": "Laissez activé si vous écrivez dans cette langue."
+      }
+    },
+    {
+      "id": "org.liskovsoft.androidtv.rukeyboard",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Russian keyboard",
+        "fr": "Clavier russe"
+      },
+      "description": {
+        "en": "Extra keyboard for another language.",
+        "fr": "Clavier supplémentaire pour une autre langue."
+      },
+      "warning": {
+        "en": "Leave on if you type in this language.",
+        "fr": "Laissez activé si vous écrivez dans cette langue."
+      }
+    },
+    {
+      "id": "com.sohu.inputmethod.sogou.tv",
+      "group": "extras",
+      "recommended": false,
+      "name": {
+        "en": "Sogou keyboard",
+        "fr": "Clavier Sogou"
+      },
+      "description": {
+        "en": "Extra keyboard for another language.",
+        "fr": "Clavier supplémentaire pour une autre langue."
+      },
+      "warning": {
+        "en": "Leave on if you type in this language.",
+        "fr": "Laissez activé si vous écrivez dans cette langue."
+      }
+    },
+    {
+      "id": "com.cvte.haier.tv.appmanager",
+      "group": "ads",
+      "recommended": true,
+      "name": {
+        "en": "Haier app manager",
+        "fr": "Gestionnaire d'applications Haier"
+      },
+      "description": {
+        "en": "Part of the maker's app that turns disabled apps back on at every start.",
+        "fr": "Partie du fabricant qui réactive les applications désactivées à chaque démarrage."
       }
     }
   ],

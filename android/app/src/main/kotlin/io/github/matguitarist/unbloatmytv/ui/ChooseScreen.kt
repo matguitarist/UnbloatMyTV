@@ -18,8 +18,10 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Close
 import androidx.compose.material.icons.outlined.ExpandLess
 import androidx.compose.material.icons.outlined.ExpandMore
+import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.Shield
 import androidx.compose.material3.Button
 import androidx.compose.material3.Checkbox
@@ -29,6 +31,7 @@ import androidx.compose.material3.ExposedDropdownMenuBox
 import androidx.compose.material3.ExposedDropdownMenuDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.MenuAnchorType
 import androidx.compose.material3.OutlinedButton
@@ -58,6 +61,8 @@ import java.util.Locale
 fun ChooseScreen(vm: AppViewModel) {
     val dev = vm.device ?: return
     val count = vm.selectedCount
+    var search by rememberSaveable { mutableStateOf("") }
+    val shown = vm.groups.map { it to it.matching(search) }.filter { it.second.isNotEmpty() }
 
     Column(Modifier.fillMaxSize()) {
         LazyColumn(
@@ -94,9 +99,21 @@ fun ChooseScreen(vm: AppViewModel) {
                         OutlinedButton(onClick = vm::selectRecommended) { Text(stringResource(R.string.Choose_Recommended)) }
                         OutlinedButton(onClick = vm::selectNone) { Text(stringResource(R.string.Choose_None)) }
                     }
+                    OutlinedTextField(
+                        value = search, onValueChange = { search = it }, singleLine = true,
+                        placeholder = { Text(stringResource(R.string.Choose_Search)) },
+                        leadingIcon = { Icon(Icons.Outlined.Search, null) },
+                        trailingIcon = {
+                            if (search.isNotEmpty()) IconButton(onClick = { search = "" }) {
+                                Icon(Icons.Outlined.Close, stringResource(R.string.Common_Cancel))
+                            }
+                        },
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    if (shown.isEmpty() && search.isNotBlank()) Muted(stringResource(R.string.Choose_NoMatch, search))
                 }
             }
-            items(vm.groups, key = { it.id }) { g -> GroupCard(vm, g) }
+            items(shown, key = { it.first.id }) { (g, tweaks) -> GroupCard(vm, g, tweaks, search.isNotBlank()) }
         }
 
         // Always in sight: how many changes, the restart choice, and Apply.
@@ -165,14 +182,15 @@ private fun FireCard(vm: AppViewModel) {
 }
 
 @Composable
-private fun GroupCard(vm: AppViewModel, g: TweakGroup) {
+private fun GroupCard(vm: AppViewModel, g: TweakGroup, tweaks: List<Tweak>, searching: Boolean) {
     // The first groups (tracking, ads) start open; the rest are one tap away.
-    var open by rememberSaveable(g.id) { mutableStateOf(g.id in setOf("telemetry", "ads", "privacy", "performance")) }
+    var unfolded by rememberSaveable(g.id) { mutableStateOf(g.id in setOf("telemetry", "ads", "privacy", "performance")) }
+    val open = unfolded || searching // a search opens every group it finds something in
     vm.selectionVersion // recount when ticks change
     val ticked = g.tweaks.count { it.isSelected }
     AppCard(padding = PaddingValues(0.dp)) {
         Row(
-            Modifier.fillMaxWidth().clickable { open = !open }.padding(16.dp),
+            Modifier.fillMaxWidth().clickable(enabled = !searching) { unfolded = !unfolded }.padding(16.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
@@ -185,7 +203,7 @@ private fun GroupCard(vm: AppViewModel, g: TweakGroup) {
         }
         AnimatedVisibility(open) {
             Column {
-                g.tweaks.forEach { t ->
+                tweaks.forEach { t ->
                     HorizontalDivider(color = AppTheme.colors.divider)
                     TweakRow(vm, t)
                 }

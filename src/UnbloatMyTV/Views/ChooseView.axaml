@@ -113,6 +113,12 @@
             <Button Content="{l:T Choose_SaveChoices}" Command="{Binding SaveChoicesCommand}" Margin="0,0,10,8" />
             <Button Content="{l:T Choose_LoadChoices}" Command="{Binding LoadChoicesCommand}" Margin="0,0,10,8" />
           </WrapPanel>
+          <TextBox Text="{Binding Search, Mode=TwoWay}" Watermark="{l:T Choose_Search}" Width="420" HorizontalAlignment="Left">
+            <TextBox.KeyBindings>
+              <KeyBinding Gesture="Escape" Command="{Binding ClearSearchCommand}" />
+            </TextBox.KeyBindings>
+          </TextBox>
+          <TextBlock Classes="muted" Text="{Binding NoMatchText}" IsVisible="{Binding NothingMatches}" />
           <Border Classes="note" IsVisible="{Binding ChoicesStatus, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
             <TextBlock Classes="muted" Text="{Binding ChoicesStatus}" Foreground="{DynamicResource TextMain}" />
           </Border>
@@ -124,21 +130,24 @@
           </ItemsControl.ItemsPanel>
           <ItemsControl.ItemTemplate>
             <DataTemplate DataType="m:TweakGroup">
-              <StackPanel Spacing="10">
+              <StackPanel Spacing="10" IsVisible="{Binding IsShown}">
+                <Button Classes="fold" Command="{Binding ToggleCommand}">
                 <StackPanel Spacing="3">
                   <DockPanel>
+                    <Path Classes="chevron" Classes.open="{Binding ShowRows}" DockPanel.Dock="Left" Data="M2 1 L7 6 L2 11" />
                     <Border DockPanel.Dock="Right" Classes="pill count" VerticalAlignment="Bottom">
                       <TextBlock Text="{Binding CountText}" />
                     </Border>
                     <TextBlock Classes="h2" Text="{Binding Title}" />
                   </DockPanel>
-                  <TextBlock Classes="muted" Text="{Binding Description}" />
+                  <TextBlock Classes="muted" Text="{Binding Description}" Margin="19,0,0,0" />
                 </StackPanel>
-                <Border Classes="card" Padding="0">
+                </Button>
+                <Border Classes="card" Padding="0" IsVisible="{Binding ShowRows}">
                   <ItemsControl Classes="rows" ItemsSource="{Binding Tweaks}">
                     <ItemsControl.ItemTemplate>
                       <DataTemplate DataType="m:Tweak">
-                        <Border Classes="row">
+                        <Border Classes="row" IsVisible="{Binding IsShown}">
                           <StackPanel Spacing="8">
                             <CheckBox Classes="tweak" IsChecked="{Binding IsSelected}">
                               <StackPanel Spacing="3" Margin="4,0,0,0">

@@ -1,3 +1,4 @@
+import AppShellUpdates
 import SwiftUI
 
 @main
@@ -13,6 +14,7 @@ struct UnbloatMyTVApp: App {
                 .frame(minWidth: 860, minHeight: 600)
                 .task {
                     updater.isBusy = { [model] in model.isBusy }
+                    if Snapshot.run(model) { return }
                     await Catalog.refreshFromGitHub()
                 }
         }
@@ -20,9 +22,19 @@ struct UnbloatMyTVApp: App {
         .commands {
             CommandGroup(after: .appInfo) {
                 Button(L("Mac_CheckForUpdatesMenu")) { updater.checkForUpdates() }
-                    .disabled(!updater.canCheckForUpdates)
+                    .disabled(!updater.isAvailable || !updater.canCheckForUpdates)
             }
             CommandGroup(replacing: .newItem) {}
+        }
+
+        Settings {
+            Form {
+                LanguagePicker()
+                UpdatesSection()
+            }
+            .formStyle(.grouped)
+            .frame(width: 480)
+            .fixedSize(horizontal: false, vertical: true)
         }
     }
 }
@@ -104,7 +116,7 @@ struct Sidebar: View {
                 }
                 Divider()
                 HStack {
-                    Text("v\(AppUpdater.currentVersion)").font(.caption).foregroundStyle(.secondary)
+                    Text("v\(AppShell.version)").font(.caption).foregroundStyle(.secondary)
                     Spacer()
                     Button(L("Side_CheckUpdates")) { AppUpdater.shared.checkForUpdates() }
                         .buttonStyle(.link)

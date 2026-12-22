@@ -4,6 +4,7 @@ using System.Text.Json;
 using UnbloatMyTV.Localization;
 using UnbloatMyTV.Services;
 using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
 
 namespace UnbloatMyTV.Models;
 
@@ -13,6 +14,34 @@ public sealed partial class TweakGroup : ObservableObject
     public required LocText TitleText { get; init; }
     public required LocText DescriptionText { get; init; }
     public List<Tweak> Tweaks { get; } = [];
+
+    /// <summary>Folded or not, by a click on its title.</summary>
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ShowRows))]
+    private bool _isOpen = true;
+    /// <summary>False when a search finds nothing in this group.</summary>
+    [ObservableProperty] private bool _isShown = true;
+    /// <summary>A search opens every group it finds something in.</summary>
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ShowRows))]
+    private bool _isSearching;
+    public bool ShowRows => IsOpen || IsSearching;
+
+    [RelayCommand] private void Toggle() => IsOpen = !IsOpen;
+
+    /// <summary>Show only the choices whose name, description or package contains every word.</summary>
+    public void Filter(string search)
+    {
+        var words = search.Split(' ', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+        IsSearching = words.Length > 0;
+        foreach (var t in Tweaks)
+        {
+            var text = $"{t.Title} {t.Description} {t.Technical}";
+            t.IsShown = words.All(w => Loc.Culture.CompareInfo.IndexOf(text, w,
+                System.Globalization.CompareOptions.IgnoreCase | System.Globalization.CompareOptions.IgnoreNonSpace) >= 0);
+        }
+        IsShown = Tweaks.Any(t => t.IsShown);
+    }
 
     public string Title => TitleText.ToString();
     public string Description => DescriptionText.ToString();

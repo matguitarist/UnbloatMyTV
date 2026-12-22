@@ -128,6 +128,21 @@ var demoChoices = new ChoiceSet
 ChooseViewModel Choose(MainViewModel m, ChoiceSet? last) => new(m, tv) { LastChoices = last };
 Shot("choose-dark-en", ThemeVariant.Dark, "en", m => Choose(m, demoChoices), 1500);
 Shot("choose-dark-fr", ThemeVariant.Dark, "fr", m => Choose(m, null), 1500);
+Shot("choose-search-dark-en", ThemeVariant.Dark, "en", m =>
+{
+    var c = Choose(m, null);
+    c.Groups[0].IsOpen = false; // folded, opened again by the search
+    c.Search = "google";
+    if (!c.Groups.Any(g => g.IsShown) || c.NothingMatches) throw new Exception("the search finds nothing");
+    return c;
+}, 1000);
+Shot("choose-nomatch-dark-fr", ThemeVariant.Dark, "fr", m =>
+{
+    var c = Choose(m, null);
+    c.Groups[0].IsOpen = false;
+    c.Search = "zzz";
+    return c;
+});
 Shot("choose-full-dark-en", ThemeVariant.Dark, "en", m => Choose(m, null), 3400);
 Shot("apply-dark-en", ThemeVariant.Dark, "en", m =>
 {

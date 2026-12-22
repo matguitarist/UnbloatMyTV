@@ -114,18 +114,18 @@
   </Style>
 
   <!-- Secondary buttons: outlined, quieter than Fluent's grey fill -->
-  <Style Selector="Button:not(.accent):not(.link):not(.nav)">
+  <Style Selector="Button:not(.accent):not(.link):not(.nav):not(.fold)">
     <Setter Property="Background" Value="{DynamicResource CardBg}" />
     <Setter Property="BorderBrush" Value="{DynamicResource CardBorder}" />
     <Setter Property="BorderThickness" Value="1" />
     <Setter Property="Foreground" Value="{DynamicResource TextMain}" />
   </Style>
-  <Style Selector="Button:not(.accent):not(.link):not(.nav):pointerover /template/ ContentPresenter#PART_ContentPresenter">
+  <Style Selector="Button:not(.accent):not(.link):not(.nav):not(.fold):pointerover /template/ ContentPresenter#PART_ContentPresenter">
     <Setter Property="Background" Value="{DynamicResource AccentSoft}" />
     <Setter Property="BorderBrush" Value="{DynamicResource AccentFg}" />
     <Setter Property="Foreground" Value="{DynamicResource AccentFg}" />
   </Style>
-  <Style Selector="Button:not(.accent):not(.link):not(.nav):pressed /template/ ContentPresenter#PART_ContentPresenter">
+  <Style Selector="Button:not(.accent):not(.link):not(.nav):not(.fold):pressed /template/ ContentPresenter#PART_ContentPresenter">
     <Setter Property="Background" Value="{DynamicResource AccentSoft}" />
     <Setter Property="BorderBrush" Value="{DynamicResource AccentFg}" />
   </Style>
@@ -214,6 +214,31 @@
     <Setter Property="BorderBrush" Value="{DynamicResource CardBorder}" />
     <Setter Property="BorderThickness" Value="1" />
     <Setter Property="Foreground" Value="{DynamicResource TextMuted}" />
+  </Style>
+
+  <!-- Title of a group of choices: a click folds it -->
+  <Style Selector="Button.fold">
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="BorderThickness" Value="0" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="HorizontalAlignment" Value="Stretch" />
+    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+    <Setter Property="Cursor" Value="Hand" />
+  </Style>
+  <Style Selector="Button.fold:pointerover /template/ ContentPresenter#PART_ContentPresenter, Button.fold:pressed /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="Transparent" />
+  </Style>
+  <Style Selector="Path.chevron">
+    <Setter Property="Stroke" Value="{DynamicResource TextFaint}" />
+    <Setter Property="StrokeThickness" Value="1.7" />
+    <Setter Property="StrokeLineCap" Value="Round" />
+    <Setter Property="Width" Value="9" />
+    <Setter Property="Height" Value="12" />
+    <Setter Property="Margin" Value="0,0,10,0" />
+    <Setter Property="VerticalAlignment" Value="Center" />
+  </Style>
+  <Style Selector="Path.chevron.open">
+    <Setter Property="RenderTransform" Value="rotate(90deg)" />
   </Style>
 
   <Style Selector="CheckBox">

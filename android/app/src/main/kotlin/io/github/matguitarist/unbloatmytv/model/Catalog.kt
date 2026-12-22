@@ -14,6 +14,17 @@ import java.util.Locale
 /** A group of choices on the Choose page. */
 class TweakGroup(val id: String, val title: LocText, val description: LocText) {
     val tweaks = mutableListOf<Tweak>()
+
+    /** The choices whose name, description or package contains every word typed in the search field. */
+    fun matching(search: String): List<Tweak> {
+        fun plain(s: String) = java.text.Normalizer.normalize(s, java.text.Normalizer.Form.NFD).replace(Regex("\\p{M}+"), "").lowercase()
+        val words = plain(search).split(' ').filter { it.isNotBlank() }
+        if (words.isEmpty()) return tweaks
+        return tweaks.filter { t ->
+            val text = plain("${t.title.text} ${t.description.text} ${t.technical}")
+            words.all { it in text }
+        }
+    }
 }
 
 /**

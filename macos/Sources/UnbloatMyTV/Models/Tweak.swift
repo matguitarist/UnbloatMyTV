@@ -245,4 +245,14 @@ final class TweakGroup: Identifiable {
     }
 
     var countText: String { L("Choose_GroupCount", tweaks.filter(\.isSelected).count, tweaks.count) }
+
+    /// The choices whose name, description or package contains every word typed in the search field.
+    func matching(_ search: String) -> [Tweak] {
+        let words = search.split(separator: " ")
+        guard !words.isEmpty else { return tweaks }
+        return tweaks.filter { t in
+            let text = [t.title.text, t.description.text, t.technical].joined(separator: " ")
+            return words.allSatisfy { text.localizedStandardContains($0) }
+        }
+    }
 }

@@ -6,6 +6,9 @@ struct ChooseView: View {
     @Bindable var choose: ChooseModel
     @State private var exporting = false
     @State private var importing = false
+    @State private var search = ""
+    /// Groups the person folded.
+    @State private var closed: Set<String> = []
 
     var body: some View {
         Form {
@@ -94,35 +97,34 @@ struct ChooseView: View {
                     HStack {
                         Button(L("Choose_Recommended")) { choose.selectRecommended() }
                         Button(L("Choose_None")) { choose.selectNone() }
-                        Spacer()
-                        Button(L("Choose_SaveChoices")) { exporting = true }
-                        Button(L("Choose_LoadChoices")) { importing = true }
                     }
                     if !choose.choicesStatus.isEmpty { Note(text: choose.choicesStatus) }
                 }
                 .padding(.vertical, 4)
             }
 
-            ForEach(choose.groups) { group in
+            let shown = choose.groups.map { ($0, $0.matching(search)) }.filter { !$0.1.isEmpty }
+            ForEach(shown, id: \.0.id) { group, tweaks in
+                // A search opens every group it finds something in.
+                let isOpen = !search.isEmpty || !closed.contains(group.id)
                 Section {
-                    ForEach(group.tweaks) { tweak in
-                        TweakRow(tweak: tweak)
-                            .onChange(of: tweak.isSelected) { choose.enforceKeeps(tweak) }
-                            .onChange(of: tweak.selectedOption) { choose.enforceKeeps(tweak) }
+                    if isOpen {
+                        ForEach(tweaks) { tweak in
+                            TweakRow(tweak: tweak)
+                                .onChange(of: tweak.isSelected) { choose.enforceKeeps(tweak) }
+                                .onChange(of: tweak.selectedOption) { choose.enforceKeeps(tweak) }
+                        }
                     }
                 } header: {
-                    HStack(alignment: .firstTextBaseline) {
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text(group.title.text).font(.headline).foregroundStyle(.primary)
-                            Text(group.description.text).font(.callout).foregroundStyle(.secondary)
-                                .fixedSize(horizontal: false, vertical: true)
+                    GroupHeader(group: group, isOpen: isOpen, canClose: search.isEmpty) {
+                        withAnimation(.snappy(duration: 0.2)) {
+                            if closed.remove(group.id) == nil { closed.insert(group.id) }
                         }
-                        Spacer()
-                        Text(group.countText).font(.caption.monospacedDigit()).foregroundStyle(.secondary)
                     }
-                    .textCase(nil)
-                    .padding(.top, 8)
                 }
+            }
+            if shown.isEmpty, !search.isEmpty {
+                Section { ContentUnavailableView.search(text: search) }
             }
 
             // Help grow the catalog
@@ -145,6 +147,19 @@ struct ChooseView: View {
             }
         }
         .formStyle(.grouped)
+        .searchable(text: $search, placement: .toolbar, prompt: L("Choose_Search"))
+        .toolbar {
+            ToolbarItem {
+                Menu {
+                    Button(L("Choose_SaveChoices"), systemImage: "square.and.arrow.up") { exporting = true }
+                        .disabled(choose.selectedCount == 0)
+                    Button(L("Choose_LoadChoices"), systemImage: "square.and.arrow.down") { importing = true }
+                } label: {
+                    Label(L("Choose_File"), systemImage: "ellipsis.circle")
+                }
+                .help(L("Choose_File"))
+            }
+        }
         .safeAreaInset(edge: .bottom) {
             HStack(spacing: 16) {
                 VStack(alignment: .leading, spacing: 4) {
@@ -181,6 +196,38 @@ struct ChooseView: View {
     }
 }
 
+/// A group's name, what it is about and how many are ticked. A click folds or unfolds it.
+struct GroupHeader: View {
+    var group: TweakGroup
+    var isOpen: Bool
+    var canClose: Bool
+    var toggle: () -> Void
+
+    var body: some View {
+        Button(action: toggle) {
+            HStack(alignment: .firstTextBaseline, spacing: 8) {
+                Image(systemName: "chevron.right")
+                    .font(.caption.weight(.semibold)).foregroundStyle(.secondary)
+                    .rotationEffect(.degrees(isOpen ? 90 : 0))
+                    .opacity(canClose ? 1 : 0)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(group.title.text).font(.headline).foregroundStyle(.primary)
+                    Text(group.description.text).font(.callout).foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer()
+                Text(group.countText).font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+            }
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .disabled(!canClose)
+        .accessibilityValue(L(isOpen ? "Choose_GroupOpen" : "Choose_GroupClosed"))
+        .textCase(nil)
+        .padding(.top, 8)
+    }
+}
+
 struct TweakRow: View {
     @Bindable var tweak: Tweak
 
@@ -191,18 +238,10 @@ struct TweakRow: View {
                     HStack(spacing: 8) {
                         Text(tweak.title.text).font(.body.weight(.semibold))
                         if tweak.recommended {
-                            Text(L("Choose_RecommendedPill"))
-                                .font(.caption2.weight(.semibold))
-                                .foregroundStyle(.green)
-                                .padding(.horizontal, 6).padding(.vertical, 1)
-                                .background(.green.opacity(0.15), in: Capsule())
+                            Pill(text: L("Choose_RecommendedPill"))
                         }
                         if tweak.isDone {
-                            Text(L("Choose_DonePill"))
-                                .font(.caption2.weight(.semibold))
-                                .foregroundStyle(.green)
-                                .padding(.horizontal, 6).padding(.vertical, 1)
-                                .background(.green.opacity(0.15), in: Capsule())
+                            Pill(text: L("Choose_DonePill"))
                         }
                     }
                     Text(tweak.description.text).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
@@ -225,5 +264,17 @@ struct TweakRow: View {
             }
         }
         .padding(.vertical, 3)
+    }
+}
+
+/// A small green tag beside a name.
+struct Pill: View {
+    var text: String
+    var body: some View {
+        Text(text)
+            .font(.caption2.weight(.semibold))
+            .foregroundStyle(.green)
+            .padding(.horizontal, 6).padding(.vertical, 1)
+            .background(.green.opacity(0.15), in: Capsule())
     }
 }

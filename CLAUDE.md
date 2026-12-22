@@ -14,7 +14,8 @@ Shared rules for how every project is laid out and named:
 - `windows/` and `linux/` package the C# app for each system, into their `build/` folders.
 - `shared/catalog.json` the list of apps, used by every app and fetched live from `main`: raise its `version` with each change.
 - `helper/` the Java helper run on the TV; `umtv-helper.dex` is committed (building it needs the Android SDK).
-- `tools/` screenshots, string generators, test programs.
+- `tools/` screenshots, string generators, test programs. `tools/snap.sh` takes the Mac app's pages (light and dark, a made-up device) after `macos/build-app.sh`. `tools/tv-lists.py` finds packages the catalog lacks in the public TV lists and writes `docs/SUPPORTED-TVS.md`.
+- The Mac app uses my kits: AppShellKit (updates, language), ProcessKit (adb), ArchiveKit, DownloadKit, AppTestKit.
 - The app was called AndroidTVDebloater. Keep that name where installed copies rely on it: the Mac bundle ID, the data and backups folders, and the legacy release file names in CI.
 
 ## Build and check

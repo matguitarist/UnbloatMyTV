@@ -1,10 +1,11 @@
 UnbloatMyTV (formerly Android TV Debloater) includes package names and descriptions derived from the
-device lists of cleanyourtv (https://github.com/Gathin23/cleanyourtv), used under
-the following licence:
+device lists of cleanyourtv (https://github.com/Gathin23/cleanyourtv) and CleanMyTV
+(https://github.com/wingedpanther/cleanmytv), both used under the following licence:
 
 MIT License
 
-Copyright (c) 2026 Gathin
+Copyright (c) 2026 Gathin (cleanyourtv)
+Copyright (c) 2026 Vivek (CleanMyTV)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

@@ -261,6 +261,11 @@
     <string name="Connect_PairFailed">Pairing failed. Check the code; it changes each time.</string>
     <string name="Connect_RecentTitle">Used before</string>
     <string name="Connect_RecentText">TVs this phone connected to before. Debugging must still be on for them.</string>
+    <string name="Choose_Search">Search by name or package</string>
+    <string name="Choose_NoMatch">Nothing here matches “%1$s”.</string>
+    <string name="Choose_File">Save or load choices</string>
+    <string name="Choose_GroupOpen">open</string>
+    <string name="Choose_GroupClosed">closed</string>
     <string name="Choose_Title">Choose what to turn off</string>
     <string name="Choose_Lead">Only things found on this TV are listed. Recommended choices are already ticked and don\'t change how you watch TV.</string>
     <string name="Choose_Recommended">Tick recommended</string>

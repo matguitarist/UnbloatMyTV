@@ -36,6 +36,8 @@ public abstract partial class Tweak : ObservableObject
     [ObservableProperty] private TweakOption? _selectedOption;
     /// <summary>The TV is already set this way: shown with a check mark and not ticked.</summary>
     [ObservableProperty] private bool _isDone;
+    /// <summary>False while a search hides it.</summary>
+    [ObservableProperty] private bool _isShown = true;
 
     public string Title => TitleText.ToString();
     public string Description => DescriptionText.ToString();

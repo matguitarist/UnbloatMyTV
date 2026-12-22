@@ -83,7 +83,10 @@
 "Choose_Apply" = "Apply %1$@ changes";
 "Choose_ChangeTv" = "Change TV";
 "Choose_DonePill" = "✓ Already set";
+"Choose_File" = "Save or load choices";
+"Choose_GroupClosed" = "closed";
 "Choose_GroupCount" = "%1$@ of %2$@";
+"Choose_GroupOpen" = "open";
 "Choose_LastNo" = "No thanks";
 "Choose_LastText" = "%1$@ choices made on %2$@ (%3$@). Anything this TV doesn't have is skipped.";
 "Choose_LastTitle" = "Same choices as last time?";
@@ -94,6 +97,7 @@
 "Choose_NetEthernet" = "Ethernet cable";
 "Choose_NetUnknown" = "Network unknown";
 "Choose_NetWifi" = "Wi-Fi";
+"Choose_NoMatch" = "Nothing here matches “%1$@”.";
 "Choose_None" = "Untick all";
 "Choose_Ram" = "%1$@ GB memory";
 "Choose_Reboot" = "Restart the TV afterwards and check that everything works (recommended)";
@@ -105,6 +109,7 @@
 "Choose_ReturnedTitle" = "Some changes were undone";
 "Choose_SaveChoices" = "Save choices…";
 "Choose_Saved" = "Choices saved to %1$@.";
+"Choose_Search" = "Search by name or package";
 "Choose_Selected" = "%1$@ changes selected";
 "Choose_SelectedOne" = "1 change selected";
 "Choose_SetupWraithWifiWarn" = "Your current Wi-Fi network belongs to the Setup Wizard. Forget and rejoin Wi-Fi in TV Settings first, or disabling it will disconnect the TV.";

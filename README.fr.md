@@ -113,7 +113,8 @@ nouveau le débogage.
 
 Tout ce qui fonctionne sous **Android TV** ou **Google TV** : téléviseurs (Sony, TCL, Xiaomi,
 Philips, Hisense…), boîtiers et clés (Chromecast avec Google TV, NVIDIA Shield, Mi Box…) et les
-décodeurs Android TV loués par de nombreux opérateurs.
+décodeurs Android TV loués par de nombreux opérateurs. La liste connaît des applications vues sur
+[523 modèles de 151 marques](docs/SUPPORTED-TVS.md), signalés par leurs propriétaires.
 
 **Fire TV** (testé sur une Fire TV Stick 4K Max, Fire OS 7.6) : se connecte de la même façon. Fire OS refuse de désactiver certaines
 applications d'Amazon : l'application ne propose donc que les parties Amazon qu'on peut désactiver
@@ -160,7 +161,8 @@ Mac et Android, liste des applications (`shared/catalog.json`) et publication de
 ## Crédits
 
 Plusieurs entrées du catalogue proviennent des listes d'appareils de
-[cleanyourtv](https://github.com/Gathin23/cleanyourtv) (MIT). Voir [NOTICE](NOTICE).
+[cleanyourtv](https://github.com/Gathin23/cleanyourtv) et de
+[CleanMyTV](https://github.com/wingedpanther/cleanmytv) (tous deux MIT). Voir [NOTICE](NOTICE).
 
 ## Licence
 

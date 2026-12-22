@@ -27,6 +27,15 @@ public sealed partial class ChooseViewModel : PageViewModel
 
     [ObservableProperty] private string _choicesStatus = "";
 
+    /// <summary>What is typed in the search field.</summary>
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(NothingMatches), nameof(NoMatchText))]
+    private string _search = "";
+    partial void OnSearchChanging(string value) { foreach (var g in Groups) g.Filter(value ?? ""); }
+    [RelayCommand] private void ClearSearch() => Search = "";
+    public bool NothingMatches => Groups.All(g => !g.IsShown);
+    public string NoMatchText => Loc.Format("Choose_NoMatch", Search);
+
     /// <summary>Things earlier runs changed that are back (usually after a system update).</summary>
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(HasReturned), nameof(ReturnedText), nameof(ReturnedNames))]
@@ -163,6 +172,7 @@ public sealed partial class ChooseViewModel : PageViewModel
     public override void OnLanguageChanged()
     {
         foreach (var g in Groups) g.RefreshTexts();
+        OnPropertyChanged(nameof(NoMatchText));
         foreach (var name in new[]
                  {
                      nameof(SelectedText), nameof(ApplyText), nameof(AndroidText), nameof(RamText), nameof(StorageText),

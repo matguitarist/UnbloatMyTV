@@ -102,7 +102,8 @@ from the Connect page. When you are done, the last screen turns debugging off ag
 
 Anything running **Android TV** or **Google TV**: TVs (Sony, TCL, Xiaomi, Philips, Hisense…),
 streaming boxes and sticks (Chromecast with Google TV, NVIDIA Shield, Mi Box…) and the Android TV
-set-top boxes that many TV operators rent out.
+set-top boxes that many TV operators rent out. The list knows apps seen on
+[523 models from 151 brands](docs/SUPPORTED-TVS.md), as reported by their owners.
 
 **Fire TV** (tested on a Fire TV Stick 4K Max, Fire OS 7.6) connects the same way. Fire OS refuses
 to switch off some of Amazon's own apps, so the app only offers the Amazon parts known to switch off
@@ -175,7 +176,8 @@ message becomes the notes shown in the update window.
 ## Credits
 
 Several catalog entries come from the device lists contributed to
-[cleanyourtv](https://github.com/Gathin23/cleanyourtv) (MIT). See [NOTICE](NOTICE).
+[cleanyourtv](https://github.com/Gathin23/cleanyourtv) and
+[CleanMyTV](https://github.com/wingedpanther/cleanmytv) (both MIT). See [NOTICE](NOTICE).
 
 ## Licence
 

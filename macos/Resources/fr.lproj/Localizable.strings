@@ -83,7 +83,10 @@
 "Choose_Apply" = "Appliquer %1$@ changements";
 "Choose_ChangeTv" = "Changer de téléviseur";
 "Choose_DonePill" = "✓ Déjà réglé";
+"Choose_File" = "Enregistrer ou charger des choix";
+"Choose_GroupClosed" = "fermé";
 "Choose_GroupCount" = "%1$@ sur %2$@";
+"Choose_GroupOpen" = "ouvert";
 "Choose_LastNo" = "Non merci";
 "Choose_LastText" = "%1$@ choix faits sur %2$@ (%3$@). Ce que ce téléviseur n'a pas est ignoré.";
 "Choose_LastTitle" = "Les mêmes choix que la dernière fois ?";
@@ -94,6 +97,7 @@
 "Choose_NetEthernet" = "Câble Ethernet";
 "Choose_NetUnknown" = "Réseau inconnu";
 "Choose_NetWifi" = "Wi-Fi";
+"Choose_NoMatch" = "Rien ne correspond à « %1$@ ».";
 "Choose_None" = "Tout décocher";
 "Choose_Ram" = "%1$@ Go de mémoire";
 "Choose_Reboot" = "Redémarrer le téléviseur ensuite et vérifier que tout fonctionne (recommandé)";
@@ -105,6 +109,7 @@
 "Choose_ReturnedTitle" = "Certains changements ont été annulés";
 "Choose_SaveChoices" = "Enregistrer les choix…";
 "Choose_Saved" = "Choix enregistrés dans %1$@.";
+"Choose_Search" = "Rechercher par nom ou paquet";
 "Choose_Selected" = "%1$@ changements sélectionnés";
 "Choose_SelectedOne" = "1 changement sélectionné";
 "Choose_SetupWraithWifiWarn" = "Votre réseau Wi-Fi actuel appartient à l'assistant de configuration. Oubliez puis rejoignez le Wi-Fi dans les réglages du téléviseur d'abord, sinon le téléviseur se déconnectera.";

@@ -261,6 +261,11 @@
     <string name="Connect_PairFailed">L\'association a échoué. Vérifiez le code ; il change à chaque fois.</string>
     <string name="Connect_RecentTitle">Déjà utilisés</string>
     <string name="Connect_RecentText">Les téléviseurs auxquels ce téléphone s\'est déjà connecté. Le débogage doit toujours y être activé.</string>
+    <string name="Choose_Search">Rechercher par nom ou paquet</string>
+    <string name="Choose_NoMatch">Rien ne correspond à « %1$s ».</string>
+    <string name="Choose_File">Enregistrer ou charger des choix</string>
+    <string name="Choose_GroupOpen">ouvert</string>
+    <string name="Choose_GroupClosed">fermé</string>
     <string name="Choose_Title">Choisissez ce qu\'il faut désactiver</string>
     <string name="Choose_Lead">Seuls les éléments trouvés sur ce téléviseur sont listés. Les choix recommandés sont déjà cochés et ne changent pas votre façon de regarder la télé.</string>
     <string name="Choose_Recommended">Cocher les recommandés</string>
