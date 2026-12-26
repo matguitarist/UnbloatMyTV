@@ -1,5 +1,5 @@
 {
-  "originHash" : "f730b009c550d301094b5c0d8ed4986ee20a6376f5ca0f868c790600c1250bcd",
+  "originHash" : "69ef3c82a832beede2b906596299fdc64bf153dbe7e669b17d80b032e2a766a5",
   "pins" : [
     {
       "identity" : "appshellkit",
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/matguitarist/ArchiveKit",
       "state" : {
-        "revision" : "3fd8fb36c2a7582e400550bee2781c35e4991afb",
-        "version" : "0.4.0"
+        "revision" : "b9dbf53964db9a85df225c7aafa16d6b99d149f6",
+        "version" : "0.4.1"
       }
     },
     {
