@@ -11,7 +11,7 @@ let package = Package(
         // Snapshots of each page with a made-up device.
         .package(url: "https://github.com/matguitarist/AppTestKit", from: "0.4.0"),
         // Zips: checked paths, nothing half-written.
-        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.4.0"),
+        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.4.1"),
         // Runs adb and fastboot.
         .package(url: "https://github.com/matguitarist/ProcessKit", from: "0.5.0"),
         // Downloads with progress, resume, GitHub releases and SHA-256 checks.
